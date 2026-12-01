@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-11-28T18:49:12.166Z",
+    "generated": "2026-12-01T00:03:26.093Z",
     "builtBy": "scripts/build-scheme.js via lib/scoring.js",
     "seasons": [
       2026
@@ -16,11 +16,11 @@
       "Returns and defensive scores are not here. anyTd is rushing plus receiving, which is what an anytime-touchdown market on a skill player is usually written on, but not always: check the book before pricing against it."
     ],
     "build": {
-      "plays": 24313,
-      "playsInZone": 3763,
-      "twoPointAttemptsExcluded": 77,
+      "plays": 25730,
+      "playsInZone": 3989,
+      "twoPointAttemptsExcluded": 79,
       "playsWithoutYardline": 0,
-      "nonScrimmageRowsExcluded": 3041,
+      "nonScrimmageRowsExcluded": 3217,
       "scrimmageTypes": [
         "run",
         "pass",
@@ -53,9 +53,9 @@
           "recTd": 1,
           "anyTd": 2,
           "i5CarryShare": 0.182,
-          "rzCarryShare": 0.292,
+          "rzCarryShare": 0.275,
           "i5TargetShare": 0.045,
-          "rzTargetShare": 0.041,
+          "rzTargetShare": 0.038,
           "weeks": [
             {
               "week": 1,
@@ -140,7 +140,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.045,
-          "rzTargetShare": 0.095,
+          "rzTargetShare": 0.089,
           "weeks": [
             {
               "week": 1,
@@ -201,9 +201,9 @@
           "recTd": 1,
           "anyTd": 1,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.125,
-          "i5TargetShare": 1,
-          "rzTargetShare": 0.065,
+          "rzCarryShare": 0.104,
+          "i5TargetShare": 0.5,
+          "rzTargetShare": 0.059,
           "weeks": [
             {
               "week": 1,
@@ -263,10 +263,10 @@
           "rushTd": 1,
           "recTd": 0,
           "anyTd": 1,
-          "i5CarryShare": 0.286,
-          "rzCarryShare": 0.225,
+          "i5CarryShare": 0.2,
+          "rzCarryShare": 0.188,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.032,
+          "rzTargetShare": 0.029,
           "weeks": [
             {
               "week": 1,
@@ -327,18 +327,18 @@
         },
         "00-0040666": {
           "team": "LAC",
-          "gamesWithTouch": 9,
-          "i5Carries": 5,
-          "i10Carries": 13,
-          "rzCarries": 23,
+          "gamesWithTouch": 10,
+          "i5Carries": 7,
+          "i10Carries": 16,
+          "rzCarries": 30,
           "i5Targets": 0,
           "i10Targets": 0,
           "rzTargets": 0,
-          "rushTd": 4,
+          "rushTd": 5,
           "recTd": 0,
-          "anyTd": 4,
-          "i5CarryShare": 0.714,
-          "rzCarryShare": 0.575,
+          "anyTd": 5,
+          "i5CarryShare": 0.7,
+          "rzCarryShare": 0.625,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -440,25 +440,36 @@
               "rzTargets": 0,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 2,
+              "i10Carries": 3,
+              "rzCarries": 7,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 1,
+              "recTd": 0
             }
           ]
         },
         "00-0037263": {
           "team": "ARI",
-          "gamesWithTouch": 8,
+          "gamesWithTouch": 9,
           "i5Carries": 4,
-          "i10Carries": 8,
-          "rzCarries": 16,
+          "i10Carries": 9,
+          "rzCarries": 17,
           "i5Targets": 1,
           "i10Targets": 1,
-          "rzTargets": 7,
+          "rzTargets": 8,
           "rushTd": 0,
-          "recTd": 1,
-          "anyTd": 1,
+          "recTd": 2,
+          "anyTd": 2,
           "i5CarryShare": 0.364,
           "rzCarryShare": 0.333,
           "i5TargetShare": 0.045,
-          "rzTargetShare": 0.095,
+          "rzTargetShare": 0.101,
           "weeks": [
             {
               "week": 1,
@@ -547,25 +558,36 @@
               "rzTargets": 2,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 1,
+              "rzCarries": 1,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 1
             }
           ]
         },
         "00-0037744": {
           "team": "ARI",
-          "gamesWithTouch": 10,
+          "gamesWithTouch": 11,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 1,
           "i5Targets": 5,
-          "i10Targets": 13,
-          "rzTargets": 21,
+          "i10Targets": 14,
+          "rzTargets": 22,
           "rushTd": 0,
-          "recTd": 5,
-          "anyTd": 5,
+          "recTd": 6,
+          "anyTd": 6,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.021,
+          "rzCarryShare": 0.02,
           "i5TargetShare": 0.227,
-          "rzTargetShare": 0.284,
+          "rzTargetShare": 0.278,
           "weeks": [
             {
               "week": 1,
@@ -676,25 +698,36 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 1,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 1
             }
           ]
         },
         "00-0033885": {
           "team": "LAC",
-          "gamesWithTouch": 2,
+          "gamesWithTouch": 3,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
-          "i5Targets": 0,
-          "i10Targets": 0,
-          "rzTargets": 2,
+          "i5Targets": 1,
+          "i10Targets": 1,
+          "rzTargets": 3,
           "rushTd": 0,
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0,
-          "rzTargetShare": 0.065,
+          "i5TargetShare": 0.5,
+          "rzTargetShare": 0.088,
           "weeks": [
             {
               "week": 1,
@@ -717,6 +750,17 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 1,
+              "i10Targets": 1,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
@@ -735,7 +779,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.129,
+          "rzTargetShare": 0.118,
           "weeks": [
             {
               "week": 1,
@@ -1042,7 +1086,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.037,
+          "rzTargetShare": 0.034,
           "weeks": [
             {
               "week": 1,
@@ -1059,20 +1103,20 @@
         },
         "00-0036223": {
           "team": "IND",
-          "gamesWithTouch": 10,
-          "i5Carries": 16,
-          "i10Carries": 20,
-          "rzCarries": 34,
+          "gamesWithTouch": 11,
+          "i5Carries": 18,
+          "i10Carries": 22,
+          "rzCarries": 37,
           "i5Targets": 0,
           "i10Targets": 1,
-          "rzTargets": 2,
+          "rzTargets": 3,
           "rushTd": 6,
           "recTd": 0,
           "anyTd": 6,
-          "i5CarryShare": 0.762,
-          "rzCarryShare": 0.667,
+          "i5CarryShare": 0.692,
+          "rzCarryShare": 0.638,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.074,
+          "rzTargetShare": 0.103,
           "weeks": [
             {
               "week": 1,
@@ -1183,25 +1227,36 @@
               "rzTargets": 0,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 2,
+              "i10Carries": 2,
+              "rzCarries": 3,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
         "00-0032764": {
           "team": "BAL",
-          "gamesWithTouch": 10,
-          "i5Carries": 19,
-          "i10Carries": 28,
-          "rzCarries": 47,
+          "gamesWithTouch": 11,
+          "i5Carries": 21,
+          "i10Carries": 31,
+          "rzCarries": 52,
           "i5Targets": 0,
           "i10Targets": 0,
-          "rzTargets": 2,
+          "rzTargets": 3,
           "rushTd": 10,
           "recTd": 1,
           "anyTd": 11,
-          "i5CarryShare": 0.864,
-          "rzCarryShare": 0.81,
+          "i5CarryShare": 0.84,
+          "rzCarryShare": 0.8,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.049,
+          "rzTargetShare": 0.068,
           "weeks": [
             {
               "week": 1,
@@ -1312,6 +1367,17 @@
               "rzTargets": 1,
               "rushTd": 1,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 2,
+              "i10Carries": 3,
+              "rzCarries": 5,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
@@ -1327,8 +1393,8 @@
           "rushTd": 1,
           "recTd": 0,
           "anyTd": 1,
-          "i5CarryShare": 0.091,
-          "rzCarryShare": 0.086,
+          "i5CarryShare": 0.08,
+          "rzCarryShare": 0.077,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -1371,7 +1437,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.024,
+          "rzTargetShare": 0.023,
           "weeks": [
             {
               "week": 1,
@@ -1388,20 +1454,20 @@
         },
         "00-0034753": {
           "team": "BAL",
-          "gamesWithTouch": 5,
+          "gamesWithTouch": 6,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
-          "i5Targets": 2,
-          "i10Targets": 3,
-          "rzTargets": 8,
+          "i5Targets": 3,
+          "i10Targets": 4,
+          "rzTargets": 9,
           "rushTd": 0,
           "recTd": 1,
           "anyTd": 1,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.25,
-          "rzTargetShare": 0.195,
+          "i5TargetShare": 0.333,
+          "rzTargetShare": 0.205,
           "weeks": [
             {
               "week": 1,
@@ -1457,6 +1523,17 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 1,
+              "i10Targets": 1,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
@@ -1474,8 +1551,8 @@
           "anyTd": 0,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.125,
-          "rzTargetShare": 0.171,
+          "i5TargetShare": 0.111,
+          "rzTargetShare": 0.159,
           "weeks": [
             {
               "week": 1,
@@ -1549,7 +1626,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.333,
-          "rzTargetShare": 0.185,
+          "rzTargetShare": 0.172,
           "weeks": [
             {
               "week": 1,
@@ -1599,20 +1676,20 @@
         },
         "00-0040128": {
           "team": "IND",
-          "gamesWithTouch": 4,
+          "gamesWithTouch": 5,
           "i5Carries": 1,
           "i10Carries": 1,
           "rzCarries": 1,
           "i5Targets": 1,
           "i10Targets": 3,
-          "rzTargets": 5,
+          "rzTargets": 6,
           "rushTd": 1,
           "recTd": 2,
           "anyTd": 3,
-          "i5CarryShare": 0.048,
-          "rzCarryShare": 0.02,
+          "i5CarryShare": 0.038,
+          "rzCarryShare": 0.017,
           "i5TargetShare": 0.333,
-          "rzTargetShare": 0.185,
+          "rzTargetShare": 0.207,
           "weeks": [
             {
               "week": 1,
@@ -1657,6 +1734,17 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
@@ -1673,9 +1761,9 @@
           "recTd": 1,
           "anyTd": 3,
           "i5CarryShare": 0.375,
-          "rzCarryShare": 0.308,
+          "rzCarryShare": 0.286,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.048,
+          "rzTargetShare": 0.045,
           "weeks": [
             {
               "week": 1,
@@ -1983,9 +2071,9 @@
           "recTd": 4,
           "anyTd": 4,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.026,
+          "rzCarryShare": 0.024,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.167,
+          "rzTargetShare": 0.159,
           "weeks": [
             {
               "week": 1,
@@ -2199,7 +2287,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.024,
+          "rzTargetShare": 0.023,
           "weeks": [
             {
               "week": 1,
@@ -3162,18 +3250,18 @@
         },
         "00-0038611": {
           "team": "JAX",
-          "gamesWithTouch": 8,
-          "i5Carries": 6,
-          "i10Carries": 9,
-          "rzCarries": 13,
+          "gamesWithTouch": 9,
+          "i5Carries": 10,
+          "i10Carries": 13,
+          "rzCarries": 18,
           "i5Targets": 0,
           "i10Targets": 0,
           "rzTargets": 0,
-          "rushTd": 2,
+          "rushTd": 5,
           "recTd": 0,
-          "anyTd": 2,
-          "i5CarryShare": 0.429,
-          "rzCarryShare": 0.255,
+          "anyTd": 5,
+          "i5CarryShare": 0.5,
+          "rzCarryShare": 0.305,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -3264,25 +3352,36 @@
               "rzTargets": 0,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 4,
+              "i10Carries": 4,
+              "rzCarries": 5,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 3,
+              "recTd": 0
             }
           ]
         },
         "00-0041100": {
           "team": "JAX",
-          "gamesWithTouch": 3,
+          "gamesWithTouch": 4,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
-          "i5Targets": 1,
-          "i10Targets": 2,
-          "rzTargets": 4,
+          "i5Targets": 2,
+          "i10Targets": 4,
+          "rzTargets": 7,
           "rushTd": 0,
           "recTd": 2,
           "anyTd": 2,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.083,
-          "rzTargetShare": 0.073,
+          "i5TargetShare": 0.143,
+          "rzTargetShare": 0.109,
           "weeks": [
             {
               "week": 1,
@@ -3316,25 +3415,36 @@
               "rzTargets": 2,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 1,
+              "i10Targets": 2,
+              "rzTargets": 3,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
         "00-0038935": {
           "team": "JAX",
-          "gamesWithTouch": 5,
+          "gamesWithTouch": 6,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
           "i5Targets": 1,
           "i10Targets": 3,
-          "rzTargets": 5,
+          "rzTargets": 6,
           "rushTd": 0,
           "recTd": 2,
           "anyTd": 2,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.083,
-          "rzTargetShare": 0.091,
+          "i5TargetShare": 0.071,
+          "rzTargetShare": 0.094,
           "weeks": [
             {
               "week": 1,
@@ -3382,6 +3492,17 @@
             },
             {
               "week": 11,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
+            },
+            {
+              "week": 12,
               "i5Carries": 0,
               "i10Carries": 0,
               "rzCarries": 0,
@@ -3481,8 +3602,8 @@
           "anyTd": 4,
           "i5CarryShare": 0.75,
           "rzCarryShare": 0.55,
-          "i5TargetShare": 0.167,
-          "rzTargetShare": 0.148,
+          "i5TargetShare": 0.143,
+          "rzTargetShare": 0.138,
           "weeks": [
             {
               "week": 1,
@@ -3599,8 +3720,8 @@
           "anyTd": 0,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.333,
-          "rzTargetShare": 0.37,
+          "i5TargetShare": 0.286,
+          "rzTargetShare": 0.345,
           "weeks": [
             {
               "week": 1,
@@ -3694,20 +3815,20 @@
         },
         "00-0040715": {
           "team": "NYG",
-          "gamesWithTouch": 7,
+          "gamesWithTouch": 8,
           "i5Carries": 5,
           "i10Carries": 8,
-          "rzCarries": 20,
+          "rzCarries": 21,
           "i5Targets": 0,
           "i10Targets": 0,
           "rzTargets": 2,
           "rushTd": 4,
           "recTd": 0,
           "anyTd": 4,
-          "i5CarryShare": 0.357,
-          "rzCarryShare": 0.5,
+          "i5CarryShare": 0.313,
+          "rzCarryShare": 0.457,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.059,
+          "rzTargetShare": 0.053,
           "weeks": [
             {
               "week": 1,
@@ -3785,25 +3906,36 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 1,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
         "00-0037838": {
           "team": "NYG",
-          "gamesWithTouch": 7,
+          "gamesWithTouch": 8,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
           "i5Targets": 4,
-          "i10Targets": 4,
-          "rzTargets": 12,
+          "i10Targets": 5,
+          "rzTargets": 13,
           "rushTd": 0,
           "recTd": 5,
           "anyTd": 5,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.667,
-          "rzTargetShare": 0.353,
+          "rzTargetShare": 0.342,
           "weeks": [
             {
               "week": 1,
@@ -3877,6 +4009,17 @@
               "i10Carries": 0,
               "rzCarries": 0,
               "i5Targets": 1,
+              "i10Targets": 1,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
               "i10Targets": 1,
               "rzTargets": 1,
               "rushTd": 0,
@@ -4179,7 +4322,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.333,
-          "rzTargetShare": 0.353,
+          "rzTargetShare": 0.316,
           "weeks": [
             {
               "week": 1,
@@ -4284,7 +4427,7 @@
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.077,
+          "rzCarryShare": 0.071,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -4399,20 +4542,20 @@
         },
         "00-0035250": {
           "team": "NYG",
-          "gamesWithTouch": 2,
-          "i5Carries": 1,
-          "i10Carries": 1,
-          "rzCarries": 3,
+          "gamesWithTouch": 3,
+          "i5Carries": 2,
+          "i10Carries": 2,
+          "rzCarries": 6,
           "i5Targets": 0,
           "i10Targets": 1,
           "rzTargets": 2,
           "rushTd": 0,
           "recTd": 1,
           "anyTd": 1,
-          "i5CarryShare": 0.071,
-          "rzCarryShare": 0.075,
+          "i5CarryShare": 0.125,
+          "rzCarryShare": 0.13,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.059,
+          "rzTargetShare": 0.053,
           "weeks": [
             {
               "week": 1,
@@ -4430,6 +4573,17 @@
               "i5Carries": 1,
               "i10Carries": 1,
               "rzCarries": 2,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 0,
+              "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 1,
+              "i10Carries": 1,
+              "rzCarries": 3,
               "i5Targets": 0,
               "i10Targets": 0,
               "rzTargets": 0,
@@ -5056,7 +5210,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.026,
+          "rzTargetShare": 0.022,
           "weeks": [
             {
               "week": 1,
@@ -5465,20 +5619,20 @@
         },
         "00-0037525": {
           "team": "MIN",
-          "gamesWithTouch": 5,
-          "i5Carries": 1,
-          "i10Carries": 3,
-          "rzCarries": 7,
+          "gamesWithTouch": 6,
+          "i5Carries": 2,
+          "i10Carries": 7,
+          "rzCarries": 11,
           "i5Targets": 0,
           "i10Targets": 0,
           "rzTargets": 1,
-          "rushTd": 1,
+          "rushTd": 2,
           "recTd": 0,
-          "anyTd": 1,
-          "i5CarryShare": 0.25,
-          "rzCarryShare": 0.28,
+          "anyTd": 2,
+          "i5CarryShare": 0.286,
+          "rzCarryShare": 0.355,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.026,
+          "rzTargetShare": 0.022,
           "weeks": [
             {
               "week": 1,
@@ -5534,25 +5688,36 @@
               "rzTargets": 0,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 1,
+              "i10Carries": 4,
+              "rzCarries": 4,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 1,
+              "recTd": 0
             }
           ]
         },
         "00-0033293": {
           "team": "MIN",
-          "gamesWithTouch": 7,
-          "i5Carries": 3,
-          "i10Carries": 8,
-          "rzCarries": 17,
-          "i5Targets": 0,
-          "i10Targets": 0,
-          "rzTargets": 5,
-          "rushTd": 4,
+          "gamesWithTouch": 8,
+          "i5Carries": 5,
+          "i10Carries": 10,
+          "rzCarries": 19,
+          "i5Targets": 1,
+          "i10Targets": 1,
+          "rzTargets": 7,
+          "rushTd": 5,
           "recTd": 0,
-          "anyTd": 4,
-          "i5CarryShare": 0.75,
-          "rzCarryShare": 0.68,
-          "i5TargetShare": 0,
-          "rzTargetShare": 0.132,
+          "anyTd": 5,
+          "i5CarryShare": 0.714,
+          "rzCarryShare": 0.613,
+          "i5TargetShare": 0.111,
+          "rzTargetShare": 0.156,
           "weeks": [
             {
               "week": 1,
@@ -5630,25 +5795,36 @@
               "rzTargets": 0,
               "rushTd": 1,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 2,
+              "i10Carries": 2,
+              "rzCarries": 2,
+              "i5Targets": 1,
+              "i10Targets": 1,
+              "rzTargets": 2,
+              "rushTd": 1,
+              "recTd": 0
             }
           ]
         },
         "00-0035229": {
           "team": "MIN",
-          "gamesWithTouch": 5,
+          "gamesWithTouch": 6,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
-          "i5Targets": 1,
-          "i10Targets": 4,
-          "rzTargets": 9,
+          "i5Targets": 3,
+          "i10Targets": 6,
+          "rzTargets": 12,
           "rushTd": 0,
-          "recTd": 3,
-          "anyTd": 3,
+          "recTd": 4,
+          "anyTd": 4,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.25,
-          "rzTargetShare": 0.237,
+          "i5TargetShare": 0.333,
+          "rzTargetShare": 0.267,
           "weeks": [
             {
               "week": 1,
@@ -5704,6 +5880,17 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 2,
+              "i10Targets": 2,
+              "rzTargets": 3,
+              "rushTd": 0,
+              "recTd": 1
             }
           ]
         },
@@ -5772,20 +5959,20 @@
         },
         "00-0036322": {
           "team": "MIN",
-          "gamesWithTouch": 7,
+          "gamesWithTouch": 8,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
-          "i5Targets": 3,
-          "i10Targets": 4,
-          "rzTargets": 10,
+          "i5Targets": 4,
+          "i10Targets": 5,
+          "rzTargets": 11,
           "rushTd": 0,
           "recTd": 3,
           "anyTd": 3,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.75,
-          "rzTargetShare": 0.263,
+          "i5TargetShare": 0.444,
+          "rzTargetShare": 0.244,
           "weeks": [
             {
               "week": 1,
@@ -5860,6 +6047,17 @@
               "rzCarries": 0,
               "i5Targets": 0,
               "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 1,
+              "i10Targets": 1,
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
@@ -6186,7 +6384,7 @@
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0.067,
-          "rzCarryShare": 0.146,
+          "rzCarryShare": 0.143,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -6227,7 +6425,7 @@
           "recTd": 0,
           "anyTd": 3,
           "i5CarryShare": 0.2,
-          "rzCarryShare": 0.104,
+          "rzCarryShare": 0.102,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -6451,7 +6649,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.4,
-          "rzTargetShare": 0.154,
+          "rzTargetShare": 0.14,
           "weeks": [
             {
               "week": 1,
@@ -6534,9 +6732,9 @@
           "recTd": 0,
           "anyTd": 1,
           "i5CarryShare": 0.313,
-          "rzCarryShare": 0.205,
+          "rzCarryShare": 0.196,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.051,
+          "rzTargetShare": 0.049,
           "weeks": [
             {
               "week": 1,
@@ -6610,7 +6808,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.4,
-          "rzTargetShare": 0.333,
+          "rzTargetShare": 0.317,
           "weeks": [
             {
               "week": 1,
@@ -6704,7 +6902,7 @@
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.023,
+          "rzCarryShare": 0.022,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -6723,20 +6921,20 @@
         },
         "00-0033555": {
           "team": "NE",
-          "gamesWithTouch": 4,
+          "gamesWithTouch": 5,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
           "i5Targets": 1,
           "i10Targets": 1,
-          "rzTargets": 6,
+          "rzTargets": 7,
           "rushTd": 0,
-          "recTd": 0,
-          "anyTd": 0,
+          "recTd": 1,
+          "anyTd": 1,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.2,
-          "rzTargetShare": 0.154,
+          "rzTargetShare": 0.163,
           "weeks": [
             {
               "week": 1,
@@ -6781,6 +6979,17 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 1
             }
           ]
         },
@@ -7248,8 +7457,8 @@
           "anyTd": 4,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.2,
-          "rzTargetShare": 0.2,
+          "i5TargetShare": 0.118,
+          "rzTargetShare": 0.17,
           "weeks": [
             {
               "week": 1,
@@ -7321,20 +7530,20 @@
         },
         "00-0036973": {
           "team": "NO",
-          "gamesWithTouch": 4,
-          "i5Carries": 3,
-          "i10Carries": 4,
-          "rzCarries": 7,
+          "gamesWithTouch": 5,
+          "i5Carries": 8,
+          "i10Carries": 9,
+          "rzCarries": 13,
           "i5Targets": 0,
           "i10Targets": 0,
-          "rzTargets": 2,
+          "rzTargets": 3,
           "rushTd": 0,
           "recTd": 0,
           "anyTd": 0,
-          "i5CarryShare": 0.143,
-          "rzCarryShare": 0.149,
+          "i5CarryShare": 0.308,
+          "rzCarryShare": 0.245,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.044,
+          "rzTargetShare": 0.057,
           "weeks": [
             {
               "week": 1,
@@ -7379,6 +7588,17 @@
               "rzTargets": 0,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 5,
+              "i10Carries": 5,
+              "rzCarries": 6,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
@@ -7394,10 +7614,10 @@
           "rushTd": 2,
           "recTd": 0,
           "anyTd": 2,
-          "i5CarryShare": 0.238,
-          "rzCarryShare": 0.255,
+          "i5CarryShare": 0.192,
+          "rzCarryShare": 0.226,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.022,
+          "rzTargetShare": 0.019,
           "weeks": [
             {
               "week": 1,
@@ -7458,20 +7678,20 @@
         },
         "00-0039424": {
           "team": "NO",
-          "gamesWithTouch": 6,
+          "gamesWithTouch": 7,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
-          "i5Targets": 3,
-          "i10Targets": 5,
-          "rzTargets": 8,
+          "i5Targets": 7,
+          "i10Targets": 9,
+          "rzTargets": 12,
           "rushTd": 0,
-          "recTd": 3,
-          "anyTd": 3,
+          "recTd": 4,
+          "anyTd": 4,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.3,
-          "rzTargetShare": 0.178,
+          "i5TargetShare": 0.412,
+          "rzTargetShare": 0.226,
           "weeks": [
             {
               "week": 1,
@@ -7538,6 +7758,17 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 4,
+              "i10Targets": 4,
+              "rzTargets": 4,
+              "rushTd": 0,
+              "recTd": 1
             }
           ]
         },
@@ -7553,8 +7784,8 @@
           "rushTd": 2,
           "recTd": 0,
           "anyTd": 2,
-          "i5CarryShare": 0.333,
-          "rzCarryShare": 0.277,
+          "i5CarryShare": 0.269,
+          "rzCarryShare": 0.245,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -7640,8 +7871,8 @@
           "anyTd": 1,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.1,
-          "rzTargetShare": 0.2,
+          "i5TargetShare": 0.059,
+          "rzTargetShare": 0.17,
           "weeks": [
             {
               "week": 1,
@@ -7765,20 +7996,20 @@
         },
         "00-0035644": {
           "team": "NO",
-          "gamesWithTouch": 4,
+          "gamesWithTouch": 5,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
-          "i5Targets": 1,
-          "i10Targets": 5,
-          "rzTargets": 6,
+          "i5Targets": 2,
+          "i10Targets": 6,
+          "rzTargets": 7,
           "rushTd": 0,
           "recTd": 3,
           "anyTd": 3,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.1,
-          "rzTargetShare": 0.133,
+          "i5TargetShare": 0.118,
+          "rzTargetShare": 0.132,
           "weeks": [
             {
               "week": 1,
@@ -7823,23 +8054,34 @@
               "rzTargets": 2,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 1,
+              "i10Targets": 1,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
         "00-0038120": {
           "team": "NYJ",
-          "gamesWithTouch": 6,
-          "i5Carries": 4,
-          "i10Carries": 7,
-          "rzCarries": 16,
+          "gamesWithTouch": 7,
+          "i5Carries": 6,
+          "i10Carries": 10,
+          "rzCarries": 20,
           "i5Targets": 0,
           "i10Targets": 1,
           "rzTargets": 2,
           "rushTd": 1,
           "recTd": 1,
           "anyTd": 2,
-          "i5CarryShare": 0.4,
-          "rzCarryShare": 0.348,
+          "i5CarryShare": 0.462,
+          "rzCarryShare": 0.37,
           "i5TargetShare": 0,
           "rzTargetShare": 0.049,
           "weeks": [
@@ -7908,6 +8150,17 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 1
+            },
+            {
+              "week": 12,
+              "i5Carries": 2,
+              "i10Carries": 3,
+              "rzCarries": 4,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
@@ -7923,8 +8176,8 @@
           "rushTd": 1,
           "recTd": 0,
           "anyTd": 1,
-          "i5CarryShare": 0.1,
-          "rzCarryShare": 0.022,
+          "i5CarryShare": 0.077,
+          "rzCarryShare": 0.019,
           "i5TargetShare": 0.25,
           "rzTargetShare": 0.073,
           "weeks": [
@@ -7976,18 +8229,18 @@
         },
         "00-0039794": {
           "team": "NYJ",
-          "gamesWithTouch": 10,
+          "gamesWithTouch": 11,
           "i5Carries": 4,
-          "i10Carries": 4,
-          "rzCarries": 20,
+          "i10Carries": 5,
+          "rzCarries": 23,
           "i5Targets": 0,
           "i10Targets": 0,
           "rzTargets": 5,
           "rushTd": 1,
           "recTd": 0,
           "anyTd": 1,
-          "i5CarryShare": 0.4,
-          "rzCarryShare": 0.435,
+          "i5CarryShare": 0.308,
+          "rzCarryShare": 0.426,
           "i5TargetShare": 0,
           "rzTargetShare": 0.122,
           "weeks": [
@@ -8100,6 +8353,17 @@
               "rzTargets": 0,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 1,
+              "rzCarries": 3,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
@@ -8116,7 +8380,7 @@
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.043,
+          "rzCarryShare": 0.037,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -8146,20 +8410,20 @@
         },
         "00-0040170": {
           "team": "TEN",
-          "gamesWithTouch": 7,
+          "gamesWithTouch": 8,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
-          "i5Targets": 1,
-          "i10Targets": 3,
-          "rzTargets": 10,
+          "i5Targets": 2,
+          "i10Targets": 4,
+          "rzTargets": 11,
           "rushTd": 0,
-          "recTd": 1,
-          "anyTd": 1,
+          "recTd": 2,
+          "anyTd": 2,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.25,
-          "rzTargetShare": 0.278,
+          "i5TargetShare": 0.333,
+          "rzTargetShare": 0.289,
           "weeks": [
             {
               "week": 1,
@@ -8237,6 +8501,17 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 1,
+              "i10Targets": 1,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 1
             }
           ]
         },
@@ -8255,7 +8530,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.083,
+          "rzTargetShare": 0.079,
           "weeks": [
             {
               "week": 1,
@@ -8294,20 +8569,20 @@
         },
         "00-0031408": {
           "team": "SF",
-          "gamesWithTouch": 4,
+          "gamesWithTouch": 5,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
           "i5Targets": 3,
           "i10Targets": 4,
-          "rzTargets": 7,
+          "rzTargets": 8,
           "rushTd": 0,
           "recTd": 3,
           "anyTd": 3,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.375,
-          "rzTargetShare": 0.156,
+          "i5TargetShare": 0.333,
+          "rzTargetShare": 0.154,
           "weeks": [
             {
               "week": 1,
@@ -8352,25 +8627,36 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 1
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
         "00-0035719": {
           "team": "SF",
-          "gamesWithTouch": 3,
+          "gamesWithTouch": 4,
           "i5Carries": 0,
           "i10Carries": 0,
-          "rzCarries": 0,
+          "rzCarries": 2,
           "i5Targets": 2,
           "i10Targets": 4,
-          "rzTargets": 6,
+          "rzTargets": 7,
           "rushTd": 0,
           "recTd": 3,
           "anyTd": 3,
           "i5CarryShare": 0,
-          "rzCarryShare": 0,
-          "i5TargetShare": 0.25,
-          "rzTargetShare": 0.133,
+          "rzCarryShare": 0.034,
+          "i5TargetShare": 0.222,
+          "rzTargetShare": 0.135,
           "weeks": [
             {
               "week": 1,
@@ -8404,25 +8690,36 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 1
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 2,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
         "00-0033288": {
           "team": "SF",
-          "gamesWithTouch": 8,
+          "gamesWithTouch": 9,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
-          "i5Targets": 1,
-          "i10Targets": 8,
-          "rzTargets": 14,
+          "i5Targets": 2,
+          "i10Targets": 9,
+          "rzTargets": 16,
           "rushTd": 0,
-          "recTd": 6,
-          "anyTd": 6,
+          "recTd": 7,
+          "anyTd": 7,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.125,
-          "rzTargetShare": 0.311,
+          "i5TargetShare": 0.222,
+          "rzTargetShare": 0.308,
           "weeks": [
             {
               "week": 1,
@@ -8511,6 +8808,17 @@
               "rzTargets": 2,
               "rushTd": 0,
               "recTd": 2
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 1,
+              "i10Targets": 1,
+              "rzTargets": 2,
+              "rushTd": 0,
+              "recTd": 1
             }
           ]
         },
@@ -8528,8 +8836,8 @@
           "anyTd": 0,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.125,
-          "rzTargetShare": 0.067,
+          "i5TargetShare": 0.111,
+          "rzTargetShare": 0.058,
           "weeks": [
             {
               "week": 1,
@@ -8697,20 +9005,20 @@
         },
         "00-0033280": {
           "team": "SF",
-          "gamesWithTouch": 10,
+          "gamesWithTouch": 11,
           "i5Carries": 14,
           "i10Carries": 19,
-          "rzCarries": 31,
+          "rzCarries": 33,
           "i5Targets": 0,
-          "i10Targets": 1,
-          "rzTargets": 8,
+          "i10Targets": 4,
+          "rzTargets": 11,
           "rushTd": 11,
-          "recTd": 1,
-          "anyTd": 12,
-          "i5CarryShare": 0.667,
-          "rzCarryShare": 0.596,
+          "recTd": 2,
+          "anyTd": 13,
+          "i5CarryShare": 0.636,
+          "rzCarryShare": 0.559,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.178,
+          "rzTargetShare": 0.212,
           "weeks": [
             {
               "week": 1,
@@ -8821,6 +9129,17 @@
               "rzTargets": 1,
               "rushTd": 1,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 2,
+              "i5Targets": 0,
+              "i10Targets": 3,
+              "rzTargets": 3,
+              "rushTd": 0,
+              "recTd": 1
             }
           ]
         },
@@ -9207,20 +9526,20 @@
         },
         "00-0036900": {
           "team": "CIN",
-          "gamesWithTouch": 8,
+          "gamesWithTouch": 9,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
           "i5Targets": 3,
           "i10Targets": 6,
-          "rzTargets": 14,
+          "rzTargets": 15,
           "rushTd": 0,
           "recTd": 3,
           "anyTd": 3,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.2,
-          "rzTargetShare": 0.255,
+          "i5TargetShare": 0.188,
+          "rzTargetShare": 0.25,
           "weeks": [
             {
               "week": 1,
@@ -9309,23 +9628,34 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
         "00-0036442": {
           "team": "CIN",
-          "gamesWithTouch": 5,
-          "i5Carries": 3,
-          "i10Carries": 4,
-          "rzCarries": 10,
+          "gamesWithTouch": 6,
+          "i5Carries": 4,
+          "i10Carries": 6,
+          "rzCarries": 12,
           "i5Targets": 0,
           "i10Targets": 0,
           "rzTargets": 0,
-          "rushTd": 3,
+          "rushTd": 4,
           "recTd": 0,
-          "anyTd": 3,
-          "i5CarryShare": 0.25,
-          "rzCarryShare": 0.256,
+          "anyTd": 4,
+          "i5CarryShare": 0.308,
+          "rzCarryShare": 0.261,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -9383,25 +9713,36 @@
               "rzTargets": 0,
               "rushTd": 1,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 1,
+              "i10Carries": 2,
+              "rzCarries": 2,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 1,
+              "recTd": 0
             }
           ]
         },
         "00-0038597": {
           "team": "CIN",
-          "gamesWithTouch": 8,
+          "gamesWithTouch": 9,
           "i5Carries": 6,
           "i10Carries": 9,
-          "rzCarries": 15,
+          "rzCarries": 16,
           "i5Targets": 2,
           "i10Targets": 4,
           "rzTargets": 6,
           "rushTd": 1,
           "recTd": 2,
           "anyTd": 3,
-          "i5CarryShare": 0.5,
-          "rzCarryShare": 0.385,
-          "i5TargetShare": 0.133,
-          "rzTargetShare": 0.109,
+          "i5CarryShare": 0.462,
+          "rzCarryShare": 0.348,
+          "i5TargetShare": 0.125,
+          "rzTargetShare": 0.1,
           "weeks": [
             {
               "week": 1,
@@ -9490,25 +9831,36 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 1,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
         "00-0034829": {
           "team": "CIN",
-          "gamesWithTouch": 6,
+          "gamesWithTouch": 7,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
           "i5Targets": 3,
-          "i10Targets": 5,
-          "rzTargets": 7,
+          "i10Targets": 6,
+          "rzTargets": 8,
           "rushTd": 0,
           "recTd": 4,
           "anyTd": 4,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.2,
-          "rzTargetShare": 0.127,
+          "i5TargetShare": 0.188,
+          "rzTargetShare": 0.133,
           "weeks": [
             {
               "week": 1,
@@ -9572,6 +9924,17 @@
               "rzCarries": 0,
               "i5Targets": 0,
               "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 1,
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
@@ -9655,8 +10018,8 @@
           "anyTd": 2,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.067,
-          "rzTargetShare": 0.055,
+          "i5TargetShare": 0.063,
+          "rzTargetShare": 0.05,
           "weeks": [
             {
               "week": 1,
@@ -9747,20 +10110,20 @@
         },
         "00-0038619": {
           "team": "CIN",
-          "gamesWithTouch": 1,
+          "gamesWithTouch": 2,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
           "i5Targets": 1,
           "i10Targets": 1,
-          "rzTargets": 1,
+          "rzTargets": 2,
           "rushTd": 0,
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.067,
-          "rzTargetShare": 0.018,
+          "i5TargetShare": 0.063,
+          "rzTargetShare": 0.033,
           "weeks": [
             {
               "week": 1,
@@ -9772,25 +10135,36 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
         "00-0033526": {
           "team": "CIN",
-          "gamesWithTouch": 7,
+          "gamesWithTouch": 8,
           "i5Carries": 3,
-          "i10Carries": 6,
-          "rzCarries": 14,
+          "i10Carries": 8,
+          "rzCarries": 18,
           "i5Targets": 0,
           "i10Targets": 1,
           "rzTargets": 2,
           "rushTd": 2,
           "recTd": 1,
           "anyTd": 3,
-          "i5CarryShare": 0.25,
-          "rzCarryShare": 0.359,
+          "i5CarryShare": 0.231,
+          "rzCarryShare": 0.391,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.036,
+          "rzTargetShare": 0.033,
           "weeks": [
             {
               "week": 1,
@@ -9867,6 +10241,17 @@
               "i10Targets": 0,
               "rzTargets": 1,
               "rushTd": 1,
+              "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 2,
+              "rzCarries": 4,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 0,
               "recTd": 0
             }
           ]
@@ -10165,8 +10550,8 @@
           "rushTd": 0,
           "recTd": 0,
           "anyTd": 0,
-          "i5CarryShare": 0.125,
-          "rzCarryShare": 0.216,
+          "i5CarryShare": 0.1,
+          "rzCarryShare": 0.195,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -10240,20 +10625,20 @@
         },
         "00-0037256": {
           "team": "WAS",
-          "gamesWithTouch": 6,
+          "gamesWithTouch": 7,
           "i5Carries": 3,
           "i10Carries": 5,
           "rzCarries": 8,
           "i5Targets": 0,
           "i10Targets": 3,
-          "rzTargets": 4,
+          "rzTargets": 5,
           "rushTd": 1,
           "recTd": 2,
           "anyTd": 3,
-          "i5CarryShare": 0.375,
-          "rzCarryShare": 0.216,
+          "i5CarryShare": 0.3,
+          "rzCarryShare": 0.195,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.133,
+          "rzTargetShare": 0.143,
           "weeks": [
             {
               "week": 1,
@@ -10320,6 +10705,17 @@
               "rzTargets": 0,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
@@ -10338,7 +10734,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.143,
-          "rzTargetShare": 0.133,
+          "rzTargetShare": 0.114,
           "weeks": [
             {
               "week": 1,
@@ -10366,20 +10762,20 @@
         },
         "00-0040242": {
           "team": "WAS",
-          "gamesWithTouch": 5,
-          "i5Carries": 2,
-          "i10Carries": 3,
-          "rzCarries": 9,
+          "gamesWithTouch": 6,
+          "i5Carries": 4,
+          "i10Carries": 5,
+          "rzCarries": 13,
           "i5Targets": 0,
           "i10Targets": 1,
           "rzTargets": 1,
-          "rushTd": 2,
+          "rushTd": 4,
           "recTd": 0,
-          "anyTd": 2,
-          "i5CarryShare": 0.25,
-          "rzCarryShare": 0.243,
+          "anyTd": 4,
+          "i5CarryShare": 0.4,
+          "rzCarryShare": 0.317,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.033,
+          "rzTargetShare": 0.029,
           "weeks": [
             {
               "week": 1,
@@ -10435,25 +10831,36 @@
               "rzTargets": 0,
               "rushTd": 1,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 2,
+              "i10Carries": 2,
+              "rzCarries": 4,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 2,
+              "recTd": 0
             }
           ]
         },
         "00-0031588": {
           "team": "WAS",
-          "gamesWithTouch": 6,
+          "gamesWithTouch": 7,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
           "i5Targets": 3,
           "i10Targets": 6,
-          "rzTargets": 9,
+          "rzTargets": 10,
           "rushTd": 0,
           "recTd": 5,
           "anyTd": 5,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.429,
-          "rzTargetShare": 0.3,
+          "rzTargetShare": 0.286,
           "weeks": [
             {
               "week": 1,
@@ -10520,6 +10927,17 @@
               "rzTargets": 2,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
@@ -10535,8 +10953,8 @@
           "rushTd": 0,
           "recTd": 0,
           "anyTd": 0,
-          "i5CarryShare": 0.125,
-          "rzCarryShare": 0.108,
+          "i5CarryShare": 0.1,
+          "rzCarryShare": 0.098,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -10579,7 +10997,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.033,
+          "rzTargetShare": 0.029,
           "weeks": [
             {
               "week": 1,
@@ -10609,7 +11027,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.143,
-          "rzTargetShare": 0.1,
+          "rzTargetShare": 0.086,
           "weeks": [
             {
               "week": 1,
@@ -10834,10 +11252,10 @@
         },
         "00-0040583": {
           "team": "HOU",
-          "gamesWithTouch": 8,
+          "gamesWithTouch": 9,
           "i5Carries": 3,
-          "i10Carries": 8,
-          "rzCarries": 19,
+          "i10Carries": 10,
+          "rzCarries": 21,
           "i5Targets": 0,
           "i10Targets": 0,
           "rzTargets": 4,
@@ -10845,9 +11263,9 @@
           "recTd": 0,
           "anyTd": 2,
           "i5CarryShare": 0.375,
-          "rzCarryShare": 0.487,
+          "rzCarryShare": 0.5,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.095,
+          "rzTargetShare": 0.091,
           "weeks": [
             {
               "week": 2,
@@ -10936,6 +11354,17 @@
               "rzTargets": 0,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 2,
+              "rzCarries": 2,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
@@ -10954,7 +11383,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.095,
+          "rzTargetShare": 0.091,
           "weeks": [
             {
               "week": 2,
@@ -11015,9 +11444,9 @@
           "recTd": 3,
           "anyTd": 3,
           "i5CarryShare": 0.125,
-          "rzCarryShare": 0.051,
-          "i5TargetShare": 0.333,
-          "rzTargetShare": 0.119,
+          "rzCarryShare": 0.048,
+          "i5TargetShare": 0.286,
+          "rzTargetShare": 0.114,
           "weeks": [
             {
               "week": 2,
@@ -11250,7 +11679,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0.1,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.148,
+          "rzTargetShare": 0.138,
           "weeks": [
             {
               "week": 2,
@@ -11398,7 +11827,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.037,
+          "rzTargetShare": 0.034,
           "weeks": [
             {
               "week": 2,
@@ -12269,8 +12698,8 @@
           "rushTd": 1,
           "recTd": 0,
           "anyTd": 1,
-          "i5CarryShare": 0.095,
-          "rzCarryShare": 0.098,
+          "i5CarryShare": 0.077,
+          "rzCarryShare": 0.086,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -12343,10 +12772,10 @@
           "rushTd": 4,
           "recTd": 1,
           "anyTd": 5,
-          "i5CarryShare": 0.571,
-          "rzCarryShare": 0.608,
-          "i5TargetShare": 0.167,
-          "rzTargetShare": 0.073,
+          "i5CarryShare": 0.4,
+          "rzCarryShare": 0.525,
+          "i5TargetShare": 0.143,
+          "rzTargetShare": 0.063,
           "weeks": [
             {
               "week": 2,
@@ -12652,8 +13081,8 @@
           "anyTd": 0,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.083,
-          "rzTargetShare": 0.018,
+          "i5TargetShare": 0.071,
+          "rzTargetShare": 0.016,
           "weeks": [
             {
               "week": 2,
@@ -12859,20 +13288,20 @@
         },
         "00-0040189": {
           "team": "LAC",
-          "gamesWithTouch": 4,
+          "gamesWithTouch": 5,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
           "i5Targets": 0,
-          "i10Targets": 3,
-          "rzTargets": 6,
+          "i10Targets": 4,
+          "rzTargets": 7,
           "rushTd": 0,
           "recTd": 1,
           "anyTd": 1,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.194,
+          "rzTargetShare": 0.206,
           "weeks": [
             {
               "week": 2,
@@ -12915,6 +13344,17 @@
               "i5Targets": 0,
               "i10Targets": 2,
               "rzTargets": 3,
+              "rushTd": 0,
+              "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 1,
+              "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
             }
@@ -13059,18 +13499,18 @@
         },
         "00-0041052": {
           "team": "SF",
-          "gamesWithTouch": 5,
-          "i5Carries": 3,
-          "i10Carries": 4,
-          "rzCarries": 12,
+          "gamesWithTouch": 6,
+          "i5Carries": 4,
+          "i10Carries": 5,
+          "rzCarries": 13,
           "i5Targets": 0,
           "i10Targets": 0,
           "rzTargets": 0,
           "rushTd": 0,
           "recTd": 0,
           "anyTd": 0,
-          "i5CarryShare": 0.143,
-          "rzCarryShare": 0.231,
+          "i5CarryShare": 0.182,
+          "rzCarryShare": 0.22,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -13128,25 +13568,36 @@
               "rzTargets": 0,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 1,
+              "i10Carries": 1,
+              "rzCarries": 1,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
         "00-0037252": {
           "team": "MIA",
-          "gamesWithTouch": 5,
+          "gamesWithTouch": 6,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
-          "i5Targets": 0,
-          "i10Targets": 1,
-          "rzTargets": 5,
+          "i5Targets": 1,
+          "i10Targets": 2,
+          "rzTargets": 6,
           "rushTd": 0,
-          "recTd": 0,
-          "anyTd": 0,
+          "recTd": 1,
+          "anyTd": 1,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0,
-          "rzTargetShare": 0.25,
+          "i5TargetShare": 0.25,
+          "rzTargetShare": 0.24,
           "weeks": [
             {
               "week": 2,
@@ -13202,6 +13653,17 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 1,
+              "i10Targets": 1,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 1
             }
           ]
         },
@@ -13218,7 +13680,7 @@
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.104,
+          "rzCarryShare": 0.102,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -13269,8 +13731,8 @@
           "rushTd": 2,
           "recTd": 0,
           "anyTd": 2,
-          "i5CarryShare": 0.143,
-          "rzCarryShare": 0.154,
+          "i5CarryShare": 0.136,
+          "rzCarryShare": 0.136,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -13322,10 +13784,10 @@
         },
         "00-0040198": {
           "team": "MIA",
-          "gamesWithTouch": 8,
+          "gamesWithTouch": 9,
           "i5Carries": 10,
           "i10Carries": 11,
-          "rzCarries": 27,
+          "rzCarries": 28,
           "i5Targets": 0,
           "i10Targets": 0,
           "rzTargets": 1,
@@ -13333,9 +13795,9 @@
           "recTd": 0,
           "anyTd": 4,
           "i5CarryShare": 0.667,
-          "rzCarryShare": 0.563,
+          "rzCarryShare": 0.571,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.05,
+          "rzTargetShare": 0.04,
           "weeks": [
             {
               "week": 2,
@@ -13424,6 +13886,17 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 1,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
@@ -13440,9 +13913,9 @@
           "recTd": 1,
           "anyTd": 1,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.063,
-          "i5TargetShare": 0.5,
-          "rzTargetShare": 0.2,
+          "rzCarryShare": 0.061,
+          "i5TargetShare": 0.25,
+          "rzTargetShare": 0.16,
           "weeks": [
             {
               "week": 2,
@@ -13525,20 +13998,20 @@
         },
         "00-0041523": {
           "team": "MIA",
-          "gamesWithTouch": 3,
+          "gamesWithTouch": 4,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
           "i5Targets": 0,
-          "i10Targets": 4,
-          "rzTargets": 5,
+          "i10Targets": 5,
+          "rzTargets": 7,
           "rushTd": 0,
           "recTd": 1,
           "anyTd": 1,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.25,
+          "rzTargetShare": 0.28,
           "weeks": [
             {
               "week": 2,
@@ -13572,6 +14045,17 @@
               "rzTargets": 3,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 1,
+              "rzTargets": 2,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
@@ -13587,10 +14071,10 @@
           "rushTd": 0,
           "recTd": 2,
           "anyTd": 2,
-          "i5CarryShare": 0.048,
-          "rzCarryShare": 0.019,
-          "i5TargetShare": 0.125,
-          "rzTargetShare": 0.067,
+          "i5CarryShare": 0.045,
+          "rzCarryShare": 0.017,
+          "i5TargetShare": 0.111,
+          "rzTargetShare": 0.058,
           "weeks": [
             {
               "week": 2,
@@ -13776,10 +14260,10 @@
           "rushTd": 3,
           "recTd": 2,
           "anyTd": 5,
-          "i5CarryShare": 0.143,
-          "rzCarryShare": 0.17,
-          "i5TargetShare": 0.2,
-          "rzTargetShare": 0.111,
+          "i5CarryShare": 0.115,
+          "rzCarryShare": 0.151,
+          "i5TargetShare": 0.118,
+          "rzTargetShare": 0.094,
           "weeks": [
             {
               "week": 2,
@@ -13874,8 +14358,8 @@
           "anyTd": 0,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.125,
-          "rzTargetShare": 0.098,
+          "i5TargetShare": 0.111,
+          "rzTargetShare": 0.091,
           "weeks": [
             {
               "week": 2,
@@ -13976,8 +14460,8 @@
           "rushTd": 0,
           "recTd": 0,
           "anyTd": 0,
-          "i5CarryShare": 0.143,
-          "rzCarryShare": 0.175,
+          "i5CarryShare": 0.125,
+          "rzCarryShare": 0.152,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -14289,10 +14773,10 @@
         },
         "00-0035261": {
           "team": "TEN",
-          "gamesWithTouch": 9,
+          "gamesWithTouch": 10,
           "i5Carries": 11,
-          "i10Carries": 20,
-          "rzCarries": 33,
+          "i10Carries": 21,
+          "rzCarries": 35,
           "i5Targets": 0,
           "i10Targets": 0,
           "rzTargets": 0,
@@ -14300,7 +14784,7 @@
           "recTd": 0,
           "anyTd": 4,
           "i5CarryShare": 0.688,
-          "rzCarryShare": 0.673,
+          "rzCarryShare": 0.66,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -14402,23 +14886,34 @@
               "rzTargets": 0,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 1,
+              "rzCarries": 2,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
         "00-0040676": {
           "team": "TEN",
-          "gamesWithTouch": 4,
+          "gamesWithTouch": 5,
           "i5Carries": 5,
-          "i10Carries": 6,
-          "rzCarries": 10,
+          "i10Carries": 7,
+          "rzCarries": 12,
           "i5Targets": 0,
           "i10Targets": 0,
           "rzTargets": 0,
-          "rushTd": 3,
+          "rushTd": 4,
           "recTd": 0,
-          "anyTd": 3,
+          "anyTd": 4,
           "i5CarryShare": 0.313,
-          "rzCarryShare": 0.204,
+          "rzCarryShare": 0.226,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -14465,6 +14960,17 @@
               "rzTargets": 0,
               "rushTd": 1,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 1,
+              "rzCarries": 2,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 1,
+              "recTd": 0
             }
           ]
         },
@@ -14481,7 +14987,7 @@
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.041,
+          "rzCarryShare": 0.038,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -14522,7 +15028,7 @@
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.041,
+          "rzCarryShare": 0.038,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -14593,20 +15099,20 @@
         },
         "00-0033090": {
           "team": "NE",
-          "gamesWithTouch": 4,
+          "gamesWithTouch": 5,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
           "i5Targets": 0,
           "i10Targets": 3,
-          "rzTargets": 6,
+          "rzTargets": 7,
           "rushTd": 0,
           "recTd": 2,
           "anyTd": 2,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.154,
+          "rzTargetShare": 0.163,
           "weeks": [
             {
               "week": 2,
@@ -14643,6 +15149,17 @@
             },
             {
               "week": 10,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
+            },
+            {
+              "week": 12,
               "i5Carries": 0,
               "i10Carries": 0,
               "rzCarries": 0,
@@ -14752,9 +15269,9 @@
           "recTd": 0,
           "anyTd": 1,
           "i5CarryShare": 0.273,
-          "rzCarryShare": 0.167,
+          "rzCarryShare": 0.157,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.014,
+          "rzTargetShare": 0.013,
           "weeks": [
             {
               "week": 2,
@@ -14815,10 +15332,10 @@
         },
         "00-0041512": {
           "team": "SEA",
-          "gamesWithTouch": 4,
+          "gamesWithTouch": 5,
           "i5Carries": 1,
-          "i10Carries": 2,
-          "rzCarries": 7,
+          "i10Carries": 3,
+          "rzCarries": 9,
           "i5Targets": 0,
           "i10Targets": 0,
           "rzTargets": 0,
@@ -14826,7 +15343,7 @@
           "recTd": 0,
           "anyTd": 1,
           "i5CarryShare": 0.063,
-          "rzCarryShare": 0.159,
+          "rzCarryShare": 0.196,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -14873,6 +15390,17 @@
               "rzTargets": 0,
               "rushTd": 1,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 1,
+              "rzCarries": 2,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
@@ -14889,9 +15417,9 @@
           "recTd": 0,
           "anyTd": 2,
           "i5CarryShare": 0.438,
-          "rzCarryShare": 0.386,
+          "rzCarryShare": 0.37,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.026,
+          "rzTargetShare": 0.024,
           "weeks": [
             {
               "week": 2,
@@ -14965,7 +15493,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.051,
+          "rzTargetShare": 0.049,
           "weeks": [
             {
               "week": 2,
@@ -15004,9 +15532,9 @@
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.045,
+          "rzCarryShare": 0.043,
           "i5TargetShare": 0.2,
-          "rzTargetShare": 0.051,
+          "rzTargetShare": 0.049,
           "weeks": [
             {
               "week": 2,
@@ -15056,20 +15584,20 @@
         },
         "00-0039793": {
           "team": "SEA",
-          "gamesWithTouch": 8,
+          "gamesWithTouch": 9,
           "i5Carries": 3,
           "i10Carries": 3,
           "rzCarries": 3,
           "i5Targets": 2,
-          "i10Targets": 4,
-          "rzTargets": 10,
+          "i10Targets": 5,
+          "rzTargets": 11,
           "rushTd": 2,
           "recTd": 1,
           "anyTd": 3,
           "i5CarryShare": 0.188,
-          "rzCarryShare": 0.068,
+          "rzCarryShare": 0.065,
           "i5TargetShare": 0.4,
-          "rzTargetShare": 0.256,
+          "rzTargetShare": 0.268,
           "weeks": [
             {
               "week": 2,
@@ -15155,6 +15683,17 @@
               "rzCarries": 0,
               "i5Targets": 0,
               "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 1,
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
@@ -15368,7 +15907,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.143,
-          "rzTargetShare": 0.033,
+          "rzTargetShare": 0.029,
           "weeks": [
             {
               "week": 2,
@@ -15439,7 +15978,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.455,
-          "rzTargetShare": 0.27,
+          "rzTargetShare": 0.253,
           "weeks": [
             {
               "week": 3,
@@ -15511,20 +16050,20 @@
         },
         "00-0038542": {
           "team": "ATL",
-          "gamesWithTouch": 6,
-          "i5Carries": 9,
-          "i10Carries": 12,
-          "rzCarries": 32,
+          "gamesWithTouch": 7,
+          "i5Carries": 12,
+          "i10Carries": 16,
+          "rzCarries": 36,
           "i5Targets": 0,
           "i10Targets": 1,
           "rzTargets": 5,
-          "rushTd": 5,
+          "rushTd": 6,
           "recTd": 0,
-          "anyTd": 5,
-          "i5CarryShare": 0.818,
-          "rzCarryShare": 0.762,
+          "anyTd": 6,
+          "i5CarryShare": 0.75,
+          "rzCarryShare": 0.706,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.114,
+          "rzTargetShare": 0.111,
           "weeks": [
             {
               "week": 3,
@@ -15591,6 +16130,17 @@
               "rzTargets": 2,
               "rushTd": 1,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 3,
+              "i10Carries": 4,
+              "rzCarries": 4,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 1,
+              "recTd": 0
             }
           ]
         },
@@ -15609,7 +16159,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.125,
-          "rzTargetShare": 0.023,
+          "rzTargetShare": 0.022,
           "weeks": [
             {
               "week": 3,
@@ -15636,10 +16186,10 @@
           "rushTd": 4,
           "recTd": 0,
           "anyTd": 4,
-          "i5CarryShare": 0.091,
-          "rzCarryShare": 0.143,
+          "i5CarryShare": 0.063,
+          "rzCarryShare": 0.118,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.045,
+          "rzTargetShare": 0.044,
           "weeks": [
             {
               "week": 3,
@@ -15900,20 +16450,20 @@
         },
         "00-0039064": {
           "team": "BAL",
-          "gamesWithTouch": 6,
+          "gamesWithTouch": 7,
           "i5Carries": 0,
           "i10Carries": 0,
-          "rzCarries": 1,
+          "rzCarries": 2,
           "i5Targets": 0,
-          "i10Targets": 1,
-          "rzTargets": 9,
+          "i10Targets": 2,
+          "rzTargets": 10,
           "rushTd": 0,
           "recTd": 1,
           "anyTd": 1,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.017,
+          "rzCarryShare": 0.031,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.22,
+          "rzTargetShare": 0.227,
           "weeks": [
             {
               "week": 3,
@@ -15980,6 +16530,17 @@
               "rzTargets": 2,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 1,
+              "i5Targets": 0,
+              "i10Targets": 1,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
@@ -15997,8 +16558,8 @@
           "anyTd": 1,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.25,
-          "rzTargetShare": 0.049,
+          "i5TargetShare": 0.222,
+          "rzTargetShare": 0.045,
           "weeks": [
             {
               "week": 3,
@@ -16112,8 +16673,8 @@
           "anyTd": 1,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.125,
-          "rzTargetShare": 0.024,
+          "i5TargetShare": 0.111,
+          "rzTargetShare": 0.023,
           "weeks": [
             {
               "week": 3,
@@ -16142,8 +16703,8 @@
           "anyTd": 3,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.5,
-          "rzTargetShare": 0.185,
+          "i5TargetShare": 0.429,
+          "rzTargetShare": 0.172,
           "weeks": [
             {
               "week": 3,
@@ -16246,8 +16807,8 @@
           "anyTd": 5,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.067,
-          "rzTargetShare": 0.145,
+          "i5TargetShare": 0.063,
+          "rzTargetShare": 0.133,
           "weeks": [
             {
               "week": 3,
@@ -16504,8 +17065,8 @@
           "rushTd": 2,
           "recTd": 0,
           "anyTd": 2,
-          "i5CarryShare": 0.095,
-          "rzCarryShare": 0.176,
+          "i5CarryShare": 0.077,
+          "rzCarryShare": 0.155,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -16602,8 +17163,8 @@
           "anyTd": 3,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.333,
-          "rzTargetShare": 0.095,
+          "i5TargetShare": 0.286,
+          "rzTargetShare": 0.091,
           "weeks": [
             {
               "week": 3,
@@ -16631,20 +17192,20 @@
         },
         "00-0034383": {
           "team": "HOU",
-          "gamesWithTouch": 5,
+          "gamesWithTouch": 6,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
-          "i5Targets": 1,
-          "i10Targets": 1,
-          "rzTargets": 6,
+          "i5Targets": 2,
+          "i10Targets": 2,
+          "rzTargets": 8,
           "rushTd": 0,
-          "recTd": 1,
-          "anyTd": 1,
+          "recTd": 2,
+          "anyTd": 2,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.167,
-          "rzTargetShare": 0.143,
+          "i5TargetShare": 0.286,
+          "rzTargetShare": 0.182,
           "weeks": [
             {
               "week": 3,
@@ -16698,6 +17259,17 @@
               "i5Targets": 0,
               "i10Targets": 0,
               "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 1
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 1,
+              "i10Targets": 1,
+              "rzTargets": 2,
               "rushTd": 0,
               "recTd": 1
             }
@@ -16811,7 +17383,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.032,
+          "rzTargetShare": 0.029,
           "weeks": [
             {
               "week": 3,
@@ -16839,9 +17411,9 @@
           "recTd": 1,
           "anyTd": 1,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.075,
+          "rzCarryShare": 0.063,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.065,
+          "rzTargetShare": 0.059,
           "weeks": [
             {
               "week": 3,
@@ -16965,20 +17537,20 @@
         },
         "00-0040727": {
           "team": "LAC",
-          "gamesWithTouch": 2,
+          "gamesWithTouch": 3,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
           "i5Targets": 0,
           "i10Targets": 2,
-          "rzTargets": 4,
+          "rzTargets": 5,
           "rushTd": 0,
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.129,
+          "rzTargetShare": 0.147,
           "weeks": [
             {
               "week": 3,
@@ -16998,6 +17570,17 @@
               "rzCarries": 0,
               "i5Targets": 0,
               "i10Targets": 1,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 0,
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
@@ -17320,8 +17903,8 @@
           "rushTd": 0,
           "recTd": 0,
           "anyTd": 0,
-          "i5CarryShare": 0.048,
-          "rzCarryShare": 0.043,
+          "i5CarryShare": 0.038,
+          "rzCarryShare": 0.038,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -17425,20 +18008,20 @@
         },
         "00-0032104": {
           "team": "JAX",
-          "gamesWithTouch": 2,
-          "i5Carries": 0,
-          "i10Carries": 1,
-          "rzCarries": 4,
+          "gamesWithTouch": 3,
+          "i5Carries": 1,
+          "i10Carries": 3,
+          "rzCarries": 6,
           "i5Targets": 0,
           "i10Targets": 0,
-          "rzTargets": 1,
+          "rzTargets": 2,
           "rushTd": 0,
           "recTd": 0,
           "anyTd": 0,
-          "i5CarryShare": 0,
-          "rzCarryShare": 0.078,
+          "i5CarryShare": 0.05,
+          "rzCarryShare": 0.102,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.018,
+          "rzTargetShare": 0.031,
           "weeks": [
             {
               "week": 3,
@@ -17461,6 +18044,17 @@
               "rzTargets": 0,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 1,
+              "i10Carries": 2,
+              "rzCarries": 2,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
@@ -17478,8 +18072,8 @@
           "anyTd": 1,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.167,
-          "rzTargetShare": 0.073,
+          "i5TargetShare": 0.143,
+          "rzTargetShare": 0.063,
           "weeks": [
             {
               "week": 3,
@@ -17529,20 +18123,20 @@
         },
         "00-0034960": {
           "team": "JAX",
-          "gamesWithTouch": 8,
+          "gamesWithTouch": 9,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
-          "i5Targets": 3,
-          "i10Targets": 8,
-          "rzTargets": 13,
+          "i5Targets": 4,
+          "i10Targets": 10,
+          "rzTargets": 16,
           "rushTd": 0,
           "recTd": 1,
           "anyTd": 1,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.25,
-          "rzTargetShare": 0.236,
+          "i5TargetShare": 0.286,
+          "rzTargetShare": 0.25,
           "weeks": [
             {
               "week": 3,
@@ -17631,6 +18225,17 @@
               "rzTargets": 4,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 1,
+              "i10Targets": 2,
+              "rzTargets": 3,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
@@ -17647,9 +18252,9 @@
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.071,
+          "rzCarryShare": 0.061,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.026,
+          "rzTargetShare": 0.023,
           "weeks": [
             {
               "week": 3,
@@ -17698,8 +18303,8 @@
           "rushTd": 3,
           "recTd": 0,
           "anyTd": 3,
-          "i5CarryShare": 0.5,
-          "rzCarryShare": 0.214,
+          "i5CarryShare": 0.4,
+          "rzCarryShare": 0.182,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -17762,20 +18367,20 @@
         },
         "00-0036875": {
           "team": "NE",
-          "gamesWithTouch": 7,
-          "i5Carries": 3,
-          "i10Carries": 8,
-          "rzCarries": 12,
+          "gamesWithTouch": 8,
+          "i5Carries": 5,
+          "i10Carries": 11,
+          "rzCarries": 17,
           "i5Targets": 0,
-          "i10Targets": 0,
-          "rzTargets": 1,
-          "rushTd": 2,
-          "recTd": 0,
-          "anyTd": 2,
-          "i5CarryShare": 0.375,
-          "rzCarryShare": 0.429,
+          "i10Targets": 1,
+          "rzTargets": 3,
+          "rushTd": 5,
+          "recTd": 1,
+          "anyTd": 6,
+          "i5CarryShare": 0.5,
+          "rzCarryShare": 0.515,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.026,
+          "rzTargetShare": 0.07,
           "weeks": [
             {
               "week": 3,
@@ -17853,6 +18458,17 @@
               "rzTargets": 0,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 2,
+              "i10Carries": 3,
+              "rzCarries": 5,
+              "i5Targets": 0,
+              "i10Targets": 1,
+              "rzTargets": 2,
+              "rushTd": 3,
+              "recTd": 1
             }
           ]
         },
@@ -17871,7 +18487,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.2,
-          "rzTargetShare": 0.128,
+          "rzTargetShare": 0.116,
           "weeks": [
             {
               "week": 3,
@@ -17934,7 +18550,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.2,
-          "rzTargetShare": 0.128,
+          "rzTargetShare": 0.116,
           "weeks": [
             {
               "week": 3,
@@ -17985,8 +18601,8 @@
           "anyTd": 2,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.083,
-          "rzTargetShare": 0.273,
+          "i5TargetShare": 0.071,
+          "rzTargetShare": 0.234,
           "weeks": [
             {
               "week": 3,
@@ -18082,7 +18698,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.103,
+          "rzTargetShare": 0.093,
           "weeks": [
             {
               "week": 3,
@@ -18132,18 +18748,18 @@
         },
         "00-0036971": {
           "team": "JAX",
-          "gamesWithTouch": 3,
-          "i5Carries": 0,
-          "i10Carries": 1,
-          "rzCarries": 3,
+          "gamesWithTouch": 4,
+          "i5Carries": 1,
+          "i10Carries": 2,
+          "rzCarries": 4,
           "i5Targets": 0,
           "i10Targets": 0,
           "rzTargets": 0,
-          "rushTd": 0,
+          "rushTd": 1,
           "recTd": 0,
-          "anyTd": 0,
-          "i5CarryShare": 0,
-          "rzCarryShare": 0.059,
+          "anyTd": 1,
+          "i5CarryShare": 0.05,
+          "rzCarryShare": 0.068,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -18178,6 +18794,17 @@
               "i10Targets": 0,
               "rzTargets": 0,
               "rushTd": 0,
+              "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 1,
+              "i10Carries": 1,
+              "rzCarries": 1,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 1,
               "recTd": 0
             }
           ]
@@ -18329,20 +18956,20 @@
         },
         "00-0037742": {
           "team": "WAS",
-          "gamesWithTouch": 3,
+          "gamesWithTouch": 4,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
           "i5Targets": 0,
           "i10Targets": 1,
-          "rzTargets": 3,
+          "rzTargets": 4,
           "rushTd": 0,
           "recTd": 1,
           "anyTd": 1,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.1,
+          "rzTargetShare": 0.114,
           "weeks": [
             {
               "week": 3,
@@ -18376,6 +19003,17 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
@@ -18392,7 +19030,7 @@
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.027,
+          "rzCarryShare": 0.024,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -18411,20 +19049,20 @@
         },
         "00-0033908": {
           "team": "SEA",
-          "gamesWithTouch": 3,
+          "gamesWithTouch": 4,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
           "i5Targets": 0,
-          "i10Targets": 4,
-          "rzTargets": 5,
+          "i10Targets": 5,
+          "rzTargets": 6,
           "rushTd": 0,
-          "recTd": 2,
-          "anyTd": 2,
+          "recTd": 3,
+          "anyTd": 3,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.128,
+          "rzTargetShare": 0.146,
           "weeks": [
             {
               "week": 3,
@@ -18458,6 +19096,17 @@
               "rzTargets": 3,
               "rushTd": 0,
               "recTd": 1
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 1,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 1
             }
           ]
         },
@@ -18475,8 +19124,8 @@
           "anyTd": 3,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.5,
-          "rzTargetShare": 0.278,
+          "i5TargetShare": 0.333,
+          "rzTargetShare": 0.263,
           "weeks": [
             {
               "week": 3,
@@ -18550,7 +19199,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.139,
+          "rzTargetShare": 0.132,
           "weeks": [
             {
               "week": 3,
@@ -18612,8 +19261,8 @@
           "anyTd": 2,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.167,
-          "rzTargetShare": 0.095,
+          "i5TargetShare": 0.143,
+          "rzTargetShare": 0.091,
           "weeks": [
             {
               "week": 4,
@@ -18652,20 +19301,20 @@
         },
         "00-0041042": {
           "team": "NYG",
-          "gamesWithTouch": 3,
+          "gamesWithTouch": 4,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
           "i5Targets": 0,
           "i10Targets": 0,
-          "rzTargets": 4,
+          "rzTargets": 5,
           "rushTd": 0,
           "recTd": 1,
           "anyTd": 1,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.118,
+          "rzTargetShare": 0.132,
           "weeks": [
             {
               "week": 4,
@@ -18699,25 +19348,36 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
         "00-0039041": {
           "team": "ARI",
-          "gamesWithTouch": 2,
+          "gamesWithTouch": 3,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
           "i5Targets": 1,
-          "i10Targets": 2,
-          "rzTargets": 2,
+          "i10Targets": 4,
+          "rzTargets": 4,
           "rushTd": 0,
           "recTd": 1,
           "anyTd": 1,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.045,
-          "rzTargetShare": 0.027,
+          "rzTargetShare": 0.051,
           "weeks": [
             {
               "week": 4,
@@ -18740,6 +19400,17 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 2,
+              "rzTargets": 2,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
@@ -18758,7 +19429,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.029,
+          "rzTargetShare": 0.026,
           "weeks": [
             {
               "week": 4,
@@ -18787,8 +19458,8 @@
           "anyTd": 1,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.1,
-          "rzTargetShare": 0.067,
+          "i5TargetShare": 0.059,
+          "rzTargetShare": 0.057,
           "weeks": [
             {
               "week": 4,
@@ -18837,10 +19508,10 @@
           "rushTd": 0,
           "recTd": 1,
           "anyTd": 1,
-          "i5CarryShare": 0.091,
-          "rzCarryShare": 0.024,
+          "i5CarryShare": 0.063,
+          "rzCarryShare": 0.02,
           "i5TargetShare": 0.125,
-          "rzTargetShare": 0.045,
+          "rzTargetShare": 0.044,
           "weeks": [
             {
               "week": 4,
@@ -18881,7 +19552,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.114,
+          "rzTargetShare": 0.111,
           "weeks": [
             {
               "week": 4,
@@ -18942,7 +19613,7 @@
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.021,
+          "rzCarryShare": 0.019,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -19209,7 +19880,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.148,
+          "rzTargetShare": 0.138,
           "weeks": [
             {
               "week": 4,
@@ -19261,7 +19932,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.055,
+          "rzTargetShare": 0.05,
           "weeks": [
             {
               "week": 4,
@@ -19290,8 +19961,8 @@
           "anyTd": 3,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.083,
-          "rzTargetShare": 0.109,
+          "i5TargetShare": 0.071,
+          "rzTargetShare": 0.094,
           "weeks": [
             {
               "week": 4,
@@ -19353,8 +20024,8 @@
           "anyTd": 1,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.067,
-          "rzTargetShare": 0.055,
+          "i5TargetShare": 0.063,
+          "rzTargetShare": 0.05,
           "weeks": [
             {
               "week": 4,
@@ -19425,7 +20096,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.051,
+          "rzTargetShare": 0.049,
           "weeks": [
             {
               "week": 4,
@@ -19453,20 +20124,20 @@
         },
         "00-0041529": {
           "team": "MIA",
-          "gamesWithTouch": 3,
+          "gamesWithTouch": 4,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
-          "i5Targets": 1,
-          "i10Targets": 3,
-          "rzTargets": 3,
+          "i5Targets": 2,
+          "i10Targets": 4,
+          "rzTargets": 5,
           "rushTd": 0,
           "recTd": 1,
           "anyTd": 1,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.5,
-          "rzTargetShare": 0.15,
+          "rzTargetShare": 0.2,
           "weeks": [
             {
               "week": 4,
@@ -19498,6 +20169,17 @@
               "i5Targets": 0,
               "i10Targets": 1,
               "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 1,
+              "i10Targets": 1,
+              "rzTargets": 2,
               "rushTd": 0,
               "recTd": 0
             }
@@ -19882,7 +20564,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.375,
-          "rzTargetShare": 0.182,
+          "rzTargetShare": 0.178,
           "weeks": [
             {
               "week": 5,
@@ -19956,7 +20638,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.125,
-          "rzTargetShare": 0.023,
+          "rzTargetShare": 0.022,
           "weeks": [
             {
               "week": 5,
@@ -19986,7 +20668,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.125,
-          "rzTargetShare": 0.159,
+          "rzTargetShare": 0.156,
           "weeks": [
             {
               "week": 5,
@@ -20060,7 +20742,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.024,
+          "rzTargetShare": 0.023,
           "weeks": [
             {
               "week": 5,
@@ -20087,8 +20769,8 @@
           "rushTd": 1,
           "recTd": 0,
           "anyTd": 1,
-          "i5CarryShare": 0.045,
-          "rzCarryShare": 0.034,
+          "i5CarryShare": 0.04,
+          "rzCarryShare": 0.031,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -20265,7 +20947,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.05,
+          "rzTargetShare": 0.04,
           "weeks": [
             {
               "week": 5,
@@ -20295,7 +20977,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.032,
+          "rzTargetShare": 0.029,
           "weeks": [
             {
               "week": 5,
@@ -20325,7 +21007,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.054,
+          "rzTargetShare": 0.051,
           "weeks": [
             {
               "week": 5,
@@ -20366,7 +21048,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.045,
-          "rzTargetShare": 0.027,
+          "rzTargetShare": 0.025,
           "weeks": [
             {
               "week": 5,
@@ -20396,7 +21078,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.027,
+          "rzTargetShare": 0.025,
           "weeks": [
             {
               "week": 5,
@@ -20436,8 +21118,8 @@
           "anyTd": 1,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.25,
-          "rzTargetShare": 0.083,
+          "i5TargetShare": 0.167,
+          "rzTargetShare": 0.079,
           "weeks": [
             {
               "week": 5,
@@ -20489,7 +21171,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.095,
+          "rzTargetShare": 0.091,
           "weeks": [
             {
               "week": 5,
@@ -20539,7 +21221,7 @@
           "recTd": 0,
           "anyTd": 1,
           "i5CarryShare": 0.125,
-          "rzCarryShare": 0.026,
+          "rzCarryShare": 0.024,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -20568,10 +21250,10 @@
           "rushTd": 1,
           "recTd": 0,
           "anyTd": 1,
-          "i5CarryShare": 0.125,
-          "rzCarryShare": 0.286,
+          "i5CarryShare": 0.1,
+          "rzCarryShare": 0.242,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.026,
+          "rzTargetShare": 0.023,
           "weeks": [
             {
               "week": 5,
@@ -20733,20 +21415,20 @@
         },
         "00-0040506": {
           "team": "MIN",
-          "gamesWithTouch": 1,
+          "gamesWithTouch": 2,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
-          "i5Targets": 0,
-          "i10Targets": 0,
-          "rzTargets": 2,
+          "i5Targets": 1,
+          "i10Targets": 1,
+          "rzTargets": 3,
           "rushTd": 0,
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0,
-          "rzTargetShare": 0.053,
+          "i5TargetShare": 0.111,
+          "rzTargetShare": 0.067,
           "weeks": [
             {
               "week": 5,
@@ -20756,6 +21438,17 @@
               "i5Targets": 0,
               "i10Targets": 0,
               "rzTargets": 2,
+              "rushTd": 0,
+              "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 1,
+              "i10Targets": 1,
+              "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
             }
@@ -20776,7 +21469,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.053,
+          "rzTargetShare": 0.044,
           "weeks": [
             {
               "week": 5,
@@ -20817,7 +21510,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.053,
+          "rzTargetShare": 0.044,
           "weeks": [
             {
               "week": 5,
@@ -20856,7 +21549,7 @@
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.04,
+          "rzCarryShare": 0.032,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -20888,7 +21581,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.105,
+          "rzTargetShare": 0.089,
           "weeks": [
             {
               "week": 5,
@@ -20927,20 +21620,20 @@
         },
         "00-0033699": {
           "team": "WAS",
-          "gamesWithTouch": 4,
+          "gamesWithTouch": 5,
           "i5Carries": 0,
           "i10Carries": 2,
           "rzCarries": 4,
           "i5Targets": 0,
           "i10Targets": 0,
-          "rzTargets": 1,
+          "rzTargets": 2,
           "rushTd": 0,
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.108,
+          "rzCarryShare": 0.098,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.033,
+          "rzTargetShare": 0.057,
           "weeks": [
             {
               "week": 5,
@@ -20985,23 +21678,34 @@
               "rzTargets": 0,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
         "00-0031503": {
           "team": "NYG",
-          "gamesWithTouch": 3,
-          "i5Carries": 4,
-          "i10Carries": 4,
-          "rzCarries": 5,
+          "gamesWithTouch": 4,
+          "i5Carries": 5,
+          "i10Carries": 5,
+          "rzCarries": 6,
           "i5Targets": 0,
           "i10Targets": 0,
           "rzTargets": 0,
-          "rushTd": 2,
+          "rushTd": 3,
           "recTd": 0,
-          "anyTd": 2,
-          "i5CarryShare": 0.286,
-          "rzCarryShare": 0.125,
+          "anyTd": 3,
+          "i5CarryShare": 0.313,
+          "rzCarryShare": 0.13,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -21037,6 +21741,17 @@
               "rzTargets": 0,
               "rushTd": 1,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 1,
+              "i10Carries": 1,
+              "rzCarries": 1,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 1,
+              "recTd": 0
             }
           ]
         },
@@ -21052,10 +21767,10 @@
           "rushTd": 2,
           "recTd": 1,
           "anyTd": 3,
-          "i5CarryShare": 0.143,
-          "rzCarryShare": 0.1,
+          "i5CarryShare": 0.125,
+          "rzCarryShare": 0.087,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.029,
+          "rzTargetShare": 0.026,
           "weeks": [
             {
               "week": 5,
@@ -21159,7 +21874,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.044,
+          "rzTargetShare": 0.038,
           "weeks": [
             {
               "week": 5,
@@ -21200,7 +21915,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.044,
+          "rzTargetShare": 0.038,
           "weeks": [
             {
               "week": 5,
@@ -21310,10 +22025,10 @@
         },
         "00-0037157": {
           "team": "ARI",
-          "gamesWithTouch": 3,
+          "gamesWithTouch": 4,
           "i5Carries": 2,
-          "i10Carries": 5,
-          "rzCarries": 7,
+          "i10Carries": 6,
+          "rzCarries": 9,
           "i5Targets": 0,
           "i10Targets": 0,
           "rzTargets": 2,
@@ -21321,9 +22036,9 @@
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0.182,
-          "rzCarryShare": 0.146,
+          "rzCarryShare": 0.176,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.027,
+          "rzTargetShare": 0.025,
           "weeks": [
             {
               "week": 6,
@@ -21357,6 +22072,17 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 1,
+              "rzCarries": 2,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
@@ -21374,8 +22100,8 @@
           "anyTd": 1,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.125,
-          "rzTargetShare": 0.049,
+          "i5TargetShare": 0.111,
+          "rzTargetShare": 0.045,
           "weeks": [
             {
               "week": 6,
@@ -21416,7 +22142,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.037,
+          "rzTargetShare": 0.034,
           "weeks": [
             {
               "week": 6,
@@ -21443,8 +22169,8 @@
           "rushTd": 2,
           "recTd": 0,
           "anyTd": 2,
-          "i5CarryShare": 0.143,
-          "rzCarryShare": 0.128,
+          "i5CarryShare": 0.115,
+          "rzCarryShare": 0.113,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -21515,20 +22241,20 @@
         },
         "00-0037238": {
           "team": "ATL",
-          "gamesWithTouch": 3,
+          "gamesWithTouch": 4,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
           "i5Targets": 0,
           "i10Targets": 1,
-          "rzTargets": 5,
+          "rzTargets": 6,
           "rushTd": 0,
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.114,
+          "rzTargetShare": 0.133,
           "weeks": [
             {
               "week": 6,
@@ -21562,23 +22288,34 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
         "00-0039917": {
           "team": "ATL",
-          "gamesWithTouch": 2,
-          "i5Carries": 0,
-          "i10Carries": 0,
-          "rzCarries": 2,
+          "gamesWithTouch": 3,
+          "i5Carries": 2,
+          "i10Carries": 3,
+          "rzCarries": 6,
           "i5Targets": 0,
           "i10Targets": 0,
           "rzTargets": 0,
-          "rushTd": 0,
+          "rushTd": 1,
           "recTd": 0,
-          "anyTd": 0,
-          "i5CarryShare": 0,
-          "rzCarryShare": 0.048,
+          "anyTd": 1,
+          "i5CarryShare": 0.125,
+          "rzCarryShare": 0.118,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -21602,6 +22339,17 @@
               "i10Targets": 0,
               "rzTargets": 0,
               "rushTd": 0,
+              "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 2,
+              "i10Carries": 3,
+              "rzCarries": 4,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 1,
               "recTd": 0
             }
           ]
@@ -21764,7 +22512,7 @@
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.051,
+          "rzCarryShare": 0.048,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -21796,7 +22544,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.036,
+          "rzTargetShare": 0.031,
           "weeks": [
             {
               "week": 6,
@@ -21856,7 +22604,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.065,
+          "rzTargetShare": 0.059,
           "weeks": [
             {
               "week": 6,
@@ -21897,7 +22645,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.065,
+          "rzTargetShare": 0.059,
           "weeks": [
             {
               "week": 6,
@@ -21927,7 +22675,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.065,
+          "rzTargetShare": 0.059,
           "weeks": [
             {
               "week": 6,
@@ -21955,10 +22703,10 @@
         },
         "00-0039923": {
           "team": "NYG",
-          "gamesWithTouch": 1,
+          "gamesWithTouch": 2,
           "i5Carries": 0,
-          "i10Carries": 0,
-          "rzCarries": 1,
+          "i10Carries": 1,
+          "rzCarries": 2,
           "i5Targets": 0,
           "i10Targets": 0,
           "rzTargets": 0,
@@ -21966,7 +22714,7 @@
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.025,
+          "rzCarryShare": 0.043,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -21974,6 +22722,17 @@
               "week": 6,
               "i5Carries": 0,
               "i10Carries": 0,
+              "rzCarries": 1,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 0,
+              "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 1,
               "rzCarries": 1,
               "i5Targets": 0,
               "i10Targets": 0,
@@ -21996,7 +22755,7 @@
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.109,
+          "rzCarryShare": 0.093,
           "i5TargetShare": 0,
           "rzTargetShare": 0.024,
           "weeks": [
@@ -22050,7 +22809,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.077,
+          "rzTargetShare": 0.07,
           "weeks": [
             {
               "week": 6,
@@ -22173,7 +22932,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.333,
-          "rzTargetShare": 0.037,
+          "rzTargetShare": 0.034,
           "weeks": [
             {
               "week": 6,
@@ -22203,7 +22962,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.037,
+          "rzTargetShare": 0.034,
           "weeks": [
             {
               "week": 6,
@@ -22233,7 +22992,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.083,
+          "rzTargetShare": 0.079,
           "weeks": [
             {
               "week": 6,
@@ -22282,8 +23041,8 @@
           "rushTd": 0,
           "recTd": 0,
           "anyTd": 0,
-          "i5CarryShare": 0.125,
-          "rzCarryShare": 0.081,
+          "i5CarryShare": 0.1,
+          "rzCarryShare": 0.073,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -22315,7 +23074,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.018,
+          "rzTargetShare": 0.017,
           "weeks": [
             {
               "week": 7,
@@ -22332,20 +23091,20 @@
         },
         "00-0034975": {
           "team": "BAL",
-          "gamesWithTouch": 4,
-          "i5Carries": 0,
-          "i10Carries": 0,
-          "rzCarries": 3,
+          "gamesWithTouch": 5,
+          "i5Carries": 1,
+          "i10Carries": 1,
+          "rzCarries": 4,
           "i5Targets": 0,
           "i10Targets": 1,
           "rzTargets": 4,
-          "rushTd": 1,
+          "rushTd": 2,
           "recTd": 0,
-          "anyTd": 1,
-          "i5CarryShare": 0,
-          "rzCarryShare": 0.052,
+          "anyTd": 2,
+          "i5CarryShare": 0.04,
+          "rzCarryShare": 0.062,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.098,
+          "rzTargetShare": 0.091,
           "weeks": [
             {
               "week": 7,
@@ -22390,6 +23149,17 @@
               "rzTargets": 1,
               "rushTd": 1,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 1,
+              "i10Carries": 1,
+              "rzCarries": 1,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 1,
+              "recTd": 0
             }
           ]
         },
@@ -22407,8 +23177,8 @@
           "anyTd": 1,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.067,
-          "rzTargetShare": 0.055,
+          "i5TargetShare": 0.063,
+          "rzTargetShare": 0.05,
           "weeks": [
             {
               "week": 7,
@@ -22458,9 +23228,9 @@
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.041,
+          "rzCarryShare": 0.038,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.028,
+          "rzTargetShare": 0.026,
           "weeks": [
             {
               "week": 7,
@@ -22488,20 +23258,20 @@
         },
         "00-0036407": {
           "team": "CLE",
-          "gamesWithTouch": 1,
+          "gamesWithTouch": 2,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
-          "i5Targets": 0,
-          "i10Targets": 0,
-          "rzTargets": 1,
+          "i5Targets": 1,
+          "i10Targets": 1,
+          "rzTargets": 3,
           "rushTd": 0,
-          "recTd": 0,
-          "anyTd": 0,
+          "recTd": 1,
+          "anyTd": 1,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0,
-          "rzTargetShare": 0.037,
+          "i5TargetShare": 0.143,
+          "rzTargetShare": 0.103,
           "weeks": [
             {
               "week": 7,
@@ -22513,6 +23283,17 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 1,
+              "i10Targets": 1,
+              "rzTargets": 2,
+              "rushTd": 0,
+              "recTd": 1
             }
           ]
         },
@@ -22687,7 +23468,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.037,
+          "rzTargetShare": 0.034,
           "weeks": [
             {
               "week": 7,
@@ -22715,7 +23496,7 @@
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.045,
+          "rzCarryShare": 0.043,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -22764,18 +23545,18 @@
         },
         "00-0034959": {
           "team": "NYJ",
-          "gamesWithTouch": 1,
-          "i5Carries": 1,
-          "i10Carries": 1,
-          "rzCarries": 1,
+          "gamesWithTouch": 2,
+          "i5Carries": 2,
+          "i10Carries": 2,
+          "rzCarries": 2,
           "i5Targets": 0,
           "i10Targets": 0,
           "rzTargets": 0,
-          "rushTd": 0,
+          "rushTd": 1,
           "recTd": 0,
-          "anyTd": 0,
-          "i5CarryShare": 0.1,
-          "rzCarryShare": 0.022,
+          "anyTd": 1,
+          "i5CarryShare": 0.154,
+          "rzCarryShare": 0.037,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -22788,6 +23569,17 @@
               "i10Targets": 0,
               "rzTargets": 0,
               "rushTd": 0,
+              "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 1,
+              "i10Carries": 1,
+              "rzCarries": 1,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 1,
               "recTd": 0
             }
           ]
@@ -22806,8 +23598,8 @@
           "anyTd": 0,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.167,
-          "rzTargetShare": 0.024,
+          "i5TargetShare": 0.143,
+          "rzTargetShare": 0.023,
           "weeks": [
             {
               "week": 7,
@@ -22837,7 +23629,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.023,
+          "rzTargetShare": 0.022,
           "weeks": [
             {
               "week": 7,
@@ -22865,9 +23657,9 @@
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.024,
+          "rzCarryShare": 0.02,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.023,
+          "rzTargetShare": 0.022,
           "weeks": [
             {
               "week": 7,
@@ -22897,7 +23689,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.125,
-          "rzTargetShare": 0.023,
+          "rzTargetShare": 0.022,
           "weeks": [
             {
               "week": 7,
@@ -23026,9 +23818,9 @@
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.068,
+          "rzCarryShare": 0.065,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.051,
+          "rzTargetShare": 0.049,
           "weeks": [
             {
               "week": 8,
@@ -23069,7 +23861,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0.05,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.037,
+          "rzTargetShare": 0.034,
           "weeks": [
             {
               "week": 8,
@@ -23231,20 +24023,20 @@
         },
         "00-0037809": {
           "team": "WAS",
-          "gamesWithTouch": 1,
+          "gamesWithTouch": 2,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
           "i5Targets": 0,
           "i10Targets": 1,
-          "rzTargets": 1,
+          "rzTargets": 2,
           "rushTd": 0,
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.033,
+          "rzTargetShare": 0.057,
           "weeks": [
             {
               "week": 8,
@@ -23253,6 +24045,17 @@
               "rzCarries": 0,
               "i5Targets": 0,
               "i10Targets": 1,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 0,
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
@@ -23291,20 +24094,20 @@
         },
         "00-0041116": {
           "team": "CIN",
-          "gamesWithTouch": 3,
+          "gamesWithTouch": 4,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
           "i5Targets": 1,
           "i10Targets": 2,
-          "rzTargets": 3,
+          "rzTargets": 4,
           "rushTd": 0,
           "recTd": 1,
           "anyTd": 1,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.067,
-          "rzTargetShare": 0.055,
+          "i5TargetShare": 0.063,
+          "rzTargetShare": 0.067,
           "weeks": [
             {
               "week": 8,
@@ -23338,25 +24141,36 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
         "00-0040705": {
           "team": "TEN",
-          "gamesWithTouch": 1,
+          "gamesWithTouch": 2,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
-          "i5Targets": 0,
-          "i10Targets": 0,
-          "rzTargets": 1,
+          "i5Targets": 1,
+          "i10Targets": 1,
+          "rzTargets": 2,
           "rushTd": 0,
           "recTd": 1,
           "anyTd": 1,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0,
-          "rzTargetShare": 0.028,
+          "i5TargetShare": 0.167,
+          "rzTargetShare": 0.053,
           "weeks": [
             {
               "week": 8,
@@ -23368,6 +24182,17 @@
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 1
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 1,
+              "i10Targets": 1,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
             }
           ]
         },
@@ -23384,7 +24209,7 @@
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.021,
+          "rzCarryShare": 0.02,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -23403,20 +24228,20 @@
         },
         "00-0041029": {
           "team": "NO",
-          "gamesWithTouch": 2,
+          "gamesWithTouch": 3,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
-          "i5Targets": 0,
-          "i10Targets": 0,
-          "rzTargets": 2,
+          "i5Targets": 1,
+          "i10Targets": 1,
+          "rzTargets": 3,
           "rushTd": 0,
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0,
-          "rzTargetShare": 0.044,
+          "i5TargetShare": 0.059,
+          "rzTargetShare": 0.057,
           "weeks": [
             {
               "week": 9,
@@ -23436,6 +24261,17 @@
               "rzCarries": 0,
               "i5Targets": 0,
               "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 1,
+              "i10Targets": 1,
               "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
@@ -23485,9 +24321,9 @@
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.02,
+          "rzCarryShare": 0.017,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.037,
+          "rzTargetShare": 0.034,
           "weeks": [
             {
               "week": 9,
@@ -23545,10 +24381,10 @@
         },
         "00-0038977": {
           "team": "HOU",
-          "gamesWithTouch": 1,
+          "gamesWithTouch": 2,
           "i5Carries": 0,
           "i10Carries": 0,
-          "rzCarries": 0,
+          "rzCarries": 1,
           "i5Targets": 0,
           "i10Targets": 0,
           "rzTargets": 1,
@@ -23556,9 +24392,9 @@
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
-          "rzCarryShare": 0,
+          "rzCarryShare": 0.024,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.024,
+          "rzTargetShare": 0.023,
           "weeks": [
             {
               "week": 9,
@@ -23568,6 +24404,17 @@
               "i5Targets": 0,
               "i10Targets": 0,
               "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 1,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
               "rushTd": 0,
               "recTd": 0
             }
@@ -23588,7 +24435,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.032,
+          "rzTargetShare": 0.029,
           "weeks": [
             {
               "week": 9,
@@ -23618,7 +24465,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.033,
+          "rzTargetShare": 0.029,
           "weeks": [
             {
               "week": 9,
@@ -23769,7 +24616,7 @@
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.022,
+          "rzCarryShare": 0.019,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -23831,7 +24678,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.068,
+          "rzTargetShare": 0.067,
           "weeks": [
             {
               "week": 10,
@@ -23861,7 +24708,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.045,
+          "rzTargetShare": 0.044,
           "weeks": [
             {
               "week": 10,
@@ -23921,7 +24768,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.05,
+          "rzTargetShare": 0.04,
           "weeks": [
             {
               "week": 10,
@@ -23949,7 +24796,7 @@
           "recTd": 0,
           "anyTd": 1,
           "i5CarryShare": 0.067,
-          "rzCarryShare": 0.021,
+          "rzCarryShare": 0.02,
           "i5TargetShare": 0,
           "rzTargetShare": 0,
           "weeks": [
@@ -23981,7 +24828,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.026,
+          "rzTargetShare": 0.022,
           "weeks": [
             {
               "week": 10,
@@ -24011,7 +24858,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.026,
+          "rzTargetShare": 0.023,
           "weeks": [
             {
               "week": 10,
@@ -24101,7 +24948,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.143,
-          "rzTargetShare": 0.033,
+          "rzTargetShare": 0.029,
           "weeks": [
             {
               "week": 10,
@@ -24118,20 +24965,20 @@
         },
         "00-0033891": {
           "team": "ARI",
-          "gamesWithTouch": 1,
+          "gamesWithTouch": 2,
           "i5Carries": 0,
           "i10Carries": 1,
           "rzCarries": 1,
           "i5Targets": 0,
           "i10Targets": 0,
-          "rzTargets": 0,
+          "rzTargets": 1,
           "rushTd": 0,
           "recTd": 0,
           "anyTd": 0,
           "i5CarryShare": 0,
-          "rzCarryShare": 0.021,
+          "rzCarryShare": 0.02,
           "i5TargetShare": 0,
-          "rzTargetShare": 0,
+          "rzTargetShare": 0.013,
           "weeks": [
             {
               "week": 11,
@@ -24141,6 +24988,17 @@
               "i5Targets": 0,
               "i10Targets": 0,
               "rzTargets": 0,
+              "rushTd": 0,
+              "recTd": 0
+            },
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 1,
               "rushTd": 0,
               "recTd": 0
             }
@@ -24161,7 +25019,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0.045,
-          "rzTargetShare": 0.014,
+          "rzTargetShare": 0.013,
           "weeks": [
             {
               "week": 11,
@@ -24178,23 +25036,34 @@
         },
         "00-0041069": {
           "team": "CIN",
-          "gamesWithTouch": 1,
+          "gamesWithTouch": 2,
           "i5Carries": 0,
           "i10Carries": 0,
           "rzCarries": 0,
-          "i5Targets": 1,
-          "i10Targets": 1,
-          "rzTargets": 1,
+          "i5Targets": 2,
+          "i10Targets": 2,
+          "rzTargets": 2,
           "rushTd": 0,
-          "recTd": 1,
-          "anyTd": 1,
+          "recTd": 2,
+          "anyTd": 2,
           "i5CarryShare": 0,
           "rzCarryShare": 0,
-          "i5TargetShare": 0.067,
-          "rzTargetShare": 0.018,
+          "i5TargetShare": 0.125,
+          "rzTargetShare": 0.033,
           "weeks": [
             {
               "week": 11,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 1,
+              "i10Targets": 1,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 1
+            },
+            {
+              "week": 12,
               "i5Carries": 0,
               "i10Carries": 0,
               "rzCarries": 0,
@@ -24221,7 +25090,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.024,
+          "rzTargetShare": 0.023,
           "weeks": [
             {
               "week": 11,
@@ -24341,7 +25210,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.026,
+          "rzTargetShare": 0.022,
           "weeks": [
             {
               "week": 11,
@@ -24371,7 +25240,7 @@
           "i5CarryShare": 0,
           "rzCarryShare": 0,
           "i5TargetShare": 0,
-          "rzTargetShare": 0.032,
+          "rzTargetShare": 0.029,
           "weeks": [
             {
               "week": 11,
@@ -24476,6 +25345,36 @@
             }
           ]
         },
+        "00-0041129": {
+          "team": "ATL",
+          "gamesWithTouch": 1,
+          "i5Carries": 0,
+          "i10Carries": 0,
+          "rzCarries": 1,
+          "i5Targets": 0,
+          "i10Targets": 0,
+          "rzTargets": 0,
+          "rushTd": 0,
+          "recTd": 0,
+          "anyTd": 0,
+          "i5CarryShare": 0,
+          "rzCarryShare": 0.02,
+          "i5TargetShare": 0,
+          "rzTargetShare": 0,
+          "weeks": [
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 1,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 0,
+              "recTd": 0
+            }
+          ]
+        },
         "00-0036905": {
           "team": "DET",
           "gamesWithTouch": 1,
@@ -24535,34 +25434,244 @@
               "recTd": 0
             }
           ]
+        },
+        "00-0040464": {
+          "team": "LAC",
+          "gamesWithTouch": 1,
+          "i5Carries": 1,
+          "i10Carries": 1,
+          "rzCarries": 1,
+          "i5Targets": 0,
+          "i10Targets": 0,
+          "rzTargets": 0,
+          "rushTd": 0,
+          "recTd": 0,
+          "anyTd": 0,
+          "i5CarryShare": 0.1,
+          "rzCarryShare": 0.021,
+          "i5TargetShare": 0,
+          "rzTargetShare": 0,
+          "weeks": [
+            {
+              "week": 12,
+              "i5Carries": 1,
+              "i10Carries": 1,
+              "rzCarries": 1,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 0,
+              "recTd": 0
+            }
+          ]
+        },
+        "00-0041041": {
+          "team": "NO",
+          "gamesWithTouch": 1,
+          "i5Carries": 0,
+          "i10Carries": 0,
+          "rzCarries": 0,
+          "i5Targets": 1,
+          "i10Targets": 1,
+          "rzTargets": 1,
+          "rushTd": 0,
+          "recTd": 0,
+          "anyTd": 0,
+          "i5CarryShare": 0,
+          "rzCarryShare": 0,
+          "i5TargetShare": 0.059,
+          "rzTargetShare": 0.019,
+          "weeks": [
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 1,
+              "i10Targets": 1,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
+            }
+          ]
+        },
+        "00-0033376": {
+          "team": "NYG",
+          "gamesWithTouch": 1,
+          "i5Carries": 0,
+          "i10Carries": 0,
+          "rzCarries": 0,
+          "i5Targets": 0,
+          "i10Targets": 0,
+          "rzTargets": 1,
+          "rushTd": 0,
+          "recTd": 0,
+          "anyTd": 0,
+          "i5CarryShare": 0,
+          "rzCarryShare": 0,
+          "i5TargetShare": 0,
+          "rzTargetShare": 0.026,
+          "weeks": [
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
+            }
+          ]
+        },
+        "00-0039164": {
+          "team": "IND",
+          "gamesWithTouch": 1,
+          "i5Carries": 3,
+          "i10Carries": 3,
+          "rzCarries": 4,
+          "i5Targets": 0,
+          "i10Targets": 0,
+          "rzTargets": 0,
+          "rushTd": 1,
+          "recTd": 0,
+          "anyTd": 1,
+          "i5CarryShare": 0.115,
+          "rzCarryShare": 0.069,
+          "i5TargetShare": 0,
+          "rzTargetShare": 0,
+          "weeks": [
+            {
+              "week": 12,
+              "i5Carries": 3,
+              "i10Carries": 3,
+              "rzCarries": 4,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 1,
+              "recTd": 0
+            }
+          ]
+        },
+        "00-0040225": {
+          "team": "NYG",
+          "gamesWithTouch": 1,
+          "i5Carries": 0,
+          "i10Carries": 0,
+          "rzCarries": 0,
+          "i5Targets": 0,
+          "i10Targets": 0,
+          "rzTargets": 1,
+          "rushTd": 0,
+          "recTd": 0,
+          "anyTd": 0,
+          "i5CarryShare": 0,
+          "rzCarryShare": 0,
+          "i5TargetShare": 0,
+          "rzTargetShare": 0.026,
+          "weeks": [
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
+            }
+          ]
+        },
+        "00-0036972": {
+          "team": "SF",
+          "gamesWithTouch": 1,
+          "i5Carries": 0,
+          "i10Carries": 0,
+          "rzCarries": 2,
+          "i5Targets": 0,
+          "i10Targets": 0,
+          "rzTargets": 0,
+          "rushTd": 0,
+          "recTd": 0,
+          "anyTd": 0,
+          "i5CarryShare": 0,
+          "rzCarryShare": 0.034,
+          "i5TargetShare": 0,
+          "rzTargetShare": 0,
+          "weeks": [
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 2,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 0,
+              "rushTd": 0,
+              "recTd": 0
+            }
+          ]
+        },
+        "00-0041106": {
+          "team": "JAX",
+          "gamesWithTouch": 1,
+          "i5Carries": 0,
+          "i10Carries": 0,
+          "rzCarries": 0,
+          "i5Targets": 0,
+          "i10Targets": 0,
+          "rzTargets": 1,
+          "rushTd": 0,
+          "recTd": 0,
+          "anyTd": 0,
+          "i5CarryShare": 0,
+          "rzCarryShare": 0,
+          "i5TargetShare": 0,
+          "rzTargetShare": 0.016,
+          "weeks": [
+            {
+              "week": 12,
+              "i5Carries": 0,
+              "i10Carries": 0,
+              "rzCarries": 0,
+              "i5Targets": 0,
+              "i10Targets": 0,
+              "rzTargets": 1,
+              "rushTd": 0,
+              "recTd": 0
+            }
+          ]
         }
       },
       "teams": {
         "ARI": {
-          "games": 11,
-          "rzTrips": 36,
+          "games": 12,
+          "rzTrips": 39,
           "i5Carries": 11,
-          "i10Carries": 26,
-          "rzCarries": 48,
+          "i10Carries": 28,
+          "rzCarries": 51,
           "i5Targets": 22,
-          "i10Targets": 41,
-          "rzTargets": 74,
+          "i10Targets": 44,
+          "rzTargets": 79,
           "rushTd": 2,
-          "recTd": 14,
-          "rzTripsPerGame": 3.27
+          "recTd": 16,
+          "rzTripsPerGame": 3.25
         },
         "LAC": {
-          "games": 10,
-          "rzTrips": 26,
-          "i5Carries": 7,
-          "i10Carries": 22,
-          "rzCarries": 40,
-          "i5Targets": 1,
-          "i10Targets": 14,
-          "rzTargets": 31,
-          "rushTd": 5,
+          "games": 11,
+          "rzTrips": 29,
+          "i5Carries": 10,
+          "i10Carries": 26,
+          "rzCarries": 48,
+          "i5Targets": 2,
+          "i10Targets": 16,
+          "rzTargets": 34,
+          "rushTd": 6,
           "recTd": 8,
-          "rzTripsPerGame": 2.6
+          "rzTripsPerGame": 2.64
         },
         "PIT": {
           "games": 11,
@@ -24578,43 +25687,43 @@
           "rzTripsPerGame": 2.73
         },
         "ATL": {
-          "games": 10,
-          "rzTrips": 31,
-          "i5Carries": 11,
-          "i10Carries": 16,
-          "rzCarries": 42,
+          "games": 11,
+          "rzTrips": 33,
+          "i5Carries": 16,
+          "i10Carries": 23,
+          "rzCarries": 51,
           "i5Targets": 8,
           "i10Targets": 14,
-          "rzTargets": 44,
-          "rushTd": 9,
+          "rzTargets": 45,
+          "rushTd": 11,
           "recTd": 8,
-          "rzTripsPerGame": 3.1
+          "rzTripsPerGame": 3
         },
         "IND": {
-          "games": 11,
-          "rzTrips": 27,
-          "i5Carries": 21,
-          "i10Carries": 29,
-          "rzCarries": 51,
+          "games": 12,
+          "rzTrips": 30,
+          "i5Carries": 26,
+          "i10Carries": 34,
+          "rzCarries": 58,
           "i5Targets": 3,
           "i10Targets": 13,
-          "rzTargets": 27,
-          "rushTd": 10,
+          "rzTargets": 29,
+          "rushTd": 11,
           "recTd": 6,
-          "rzTripsPerGame": 2.45
+          "rzTripsPerGame": 2.5
         },
         "BAL": {
-          "games": 11,
-          "rzTrips": 34,
-          "i5Carries": 22,
-          "i10Carries": 32,
-          "rzCarries": 58,
-          "i5Targets": 8,
-          "i10Targets": 14,
-          "rzTargets": 41,
-          "rushTd": 13,
+          "games": 12,
+          "rzTrips": 38,
+          "i5Carries": 25,
+          "i10Carries": 36,
+          "rzCarries": 65,
+          "i5Targets": 9,
+          "i10Targets": 16,
+          "rzTargets": 44,
+          "rushTd": 14,
           "recTd": 7,
-          "rzTripsPerGame": 3.09
+          "rzTripsPerGame": 3.17
         },
         "BUF": {
           "games": 11,
@@ -24630,17 +25739,17 @@
           "rzTripsPerGame": 4.18
         },
         "HOU": {
-          "games": 10,
-          "rzTrips": 36,
+          "games": 11,
+          "rzTrips": 39,
           "i5Carries": 8,
-          "i10Carries": 16,
-          "rzCarries": 39,
-          "i5Targets": 6,
-          "i10Targets": 13,
-          "rzTargets": 42,
+          "i10Carries": 18,
+          "rzCarries": 42,
+          "i5Targets": 7,
+          "i10Targets": 14,
+          "rzTargets": 44,
           "rushTd": 5,
-          "recTd": 17,
-          "rzTripsPerGame": 3.6
+          "recTd": 18,
+          "rzTripsPerGame": 3.55
         },
         "CHI": {
           "games": 11,
@@ -24669,30 +25778,30 @@
           "rzTripsPerGame": 3.8
         },
         "CLE": {
-          "games": 10,
-          "rzTrips": 27,
+          "games": 11,
+          "rzTrips": 29,
           "i5Carries": 12,
           "i10Carries": 22,
           "rzCarries": 40,
-          "i5Targets": 6,
-          "i10Targets": 13,
-          "rzTargets": 27,
+          "i5Targets": 7,
+          "i10Targets": 14,
+          "rzTargets": 29,
           "rushTd": 8,
-          "recTd": 4,
-          "rzTripsPerGame": 2.7
+          "recTd": 5,
+          "rzTripsPerGame": 2.64
         },
         "JAX": {
-          "games": 10,
-          "rzTrips": 34,
-          "i5Carries": 14,
-          "i10Carries": 25,
-          "rzCarries": 51,
-          "i5Targets": 12,
-          "i10Targets": 29,
-          "rzTargets": 55,
-          "rushTd": 6,
+          "games": 11,
+          "rzTrips": 40,
+          "i5Carries": 20,
+          "i10Carries": 32,
+          "rzCarries": 59,
+          "i5Targets": 14,
+          "i10Targets": 33,
+          "rzTargets": 64,
+          "rushTd": 10,
           "recTd": 13,
-          "rzTripsPerGame": 3.4
+          "rzTripsPerGame": 3.64
         },
         "DAL": {
           "games": 12,
@@ -24708,15 +25817,15 @@
           "rzTripsPerGame": 4.17
         },
         "NYG": {
-          "games": 10,
-          "rzTrips": 30,
-          "i5Carries": 14,
-          "i10Carries": 19,
-          "rzCarries": 40,
+          "games": 11,
+          "rzTrips": 33,
+          "i5Carries": 16,
+          "i10Carries": 22,
+          "rzCarries": 46,
           "i5Targets": 6,
-          "i10Targets": 9,
-          "rzTargets": 34,
-          "rushTd": 8,
+          "i10Targets": 10,
+          "rzTargets": 38,
+          "rushTd": 9,
           "recTd": 11,
           "rzTripsPerGame": 3
         },
@@ -24747,17 +25856,17 @@
           "rzTripsPerGame": 3.73
         },
         "MIN": {
-          "games": 10,
-          "rzTrips": 26,
-          "i5Carries": 4,
-          "i10Carries": 11,
-          "rzCarries": 25,
-          "i5Targets": 4,
-          "i10Targets": 9,
-          "rzTargets": 38,
-          "rushTd": 5,
-          "recTd": 7,
-          "rzTripsPerGame": 2.6
+          "games": 11,
+          "rzTrips": 30,
+          "i5Carries": 7,
+          "i10Carries": 17,
+          "rzCarries": 31,
+          "i5Targets": 9,
+          "i10Targets": 14,
+          "rzTargets": 45,
+          "rushTd": 7,
+          "recTd": 8,
+          "rzTripsPerGame": 2.73
         },
         "GB": {
           "games": 11,
@@ -24773,21 +25882,21 @@
           "rzTripsPerGame": 3.45
         },
         "MIA": {
-          "games": 10,
-          "rzTrips": 24,
+          "games": 11,
+          "rzTrips": 26,
           "i5Carries": 15,
           "i10Carries": 22,
-          "rzCarries": 48,
-          "i5Targets": 2,
-          "i10Targets": 9,
-          "rzTargets": 20,
+          "rzCarries": 49,
+          "i5Targets": 4,
+          "i10Targets": 12,
+          "rzTargets": 25,
           "rushTd": 8,
-          "recTd": 3,
-          "rzTripsPerGame": 2.4
+          "recTd": 4,
+          "rzTripsPerGame": 2.36
         },
         "LV": {
-          "games": 11,
-          "rzTrips": 41,
+          "games": 12,
+          "rzTrips": 42,
           "i5Carries": 21,
           "i10Carries": 29,
           "rzCarries": 53,
@@ -24796,33 +25905,33 @@
           "rzTargets": 55,
           "rushTd": 5,
           "recTd": 17,
-          "rzTripsPerGame": 3.73
+          "rzTripsPerGame": 3.5
         },
         "SEA": {
-          "games": 10,
-          "rzTrips": 31,
+          "games": 11,
+          "rzTrips": 33,
           "i5Carries": 16,
-          "i10Carries": 24,
-          "rzCarries": 44,
+          "i10Carries": 25,
+          "rzCarries": 46,
           "i5Targets": 5,
-          "i10Targets": 18,
-          "rzTargets": 39,
+          "i10Targets": 20,
+          "rzTargets": 41,
           "rushTd": 6,
-          "recTd": 10,
-          "rzTripsPerGame": 3.1
+          "recTd": 11,
+          "rzTripsPerGame": 3
         },
         "NE": {
-          "games": 10,
-          "rzTrips": 27,
-          "i5Carries": 8,
-          "i10Carries": 17,
-          "rzCarries": 28,
+          "games": 11,
+          "rzTrips": 32,
+          "i5Carries": 10,
+          "i10Carries": 20,
+          "rzCarries": 33,
           "i5Targets": 5,
-          "i10Targets": 17,
-          "rzTargets": 39,
-          "rushTd": 6,
-          "recTd": 9,
-          "rzTripsPerGame": 2.7
+          "i10Targets": 18,
+          "rzTargets": 43,
+          "rushTd": 9,
+          "recTd": 11,
+          "rzTripsPerGame": 2.91
         },
         "DET": {
           "games": 11,
@@ -24838,43 +25947,43 @@
           "rzTripsPerGame": 4.09
         },
         "NO": {
-          "games": 10,
-          "rzTrips": 33,
-          "i5Carries": 21,
-          "i10Carries": 27,
-          "rzCarries": 47,
-          "i5Targets": 10,
-          "i10Targets": 23,
-          "rzTargets": 45,
+          "games": 11,
+          "rzTrips": 37,
+          "i5Carries": 26,
+          "i10Carries": 32,
+          "rzCarries": 53,
+          "i5Targets": 17,
+          "i10Targets": 30,
+          "rzTargets": 53,
           "rushTd": 8,
-          "recTd": 14,
-          "rzTripsPerGame": 3.3
+          "recTd": 15,
+          "rzTripsPerGame": 3.36
         },
         "NYJ": {
-          "games": 11,
-          "rzTrips": 33,
-          "i5Carries": 10,
-          "i10Carries": 13,
-          "rzCarries": 46,
+          "games": 12,
+          "rzTrips": 36,
+          "i5Carries": 13,
+          "i10Carries": 18,
+          "rzCarries": 54,
           "i5Targets": 8,
           "i10Targets": 12,
           "rzTargets": 41,
-          "rushTd": 3,
+          "rushTd": 4,
           "recTd": 10,
           "rzTripsPerGame": 3
         },
         "TEN": {
-          "games": 10,
-          "rzTrips": 29,
+          "games": 11,
+          "rzTrips": 32,
           "i5Carries": 16,
-          "i10Carries": 28,
-          "rzCarries": 49,
-          "i5Targets": 4,
-          "i10Targets": 10,
-          "rzTargets": 36,
-          "rushTd": 7,
-          "recTd": 8,
-          "rzTripsPerGame": 2.9
+          "i10Carries": 30,
+          "rzCarries": 53,
+          "i5Targets": 6,
+          "i10Targets": 12,
+          "rzTargets": 38,
+          "rushTd": 8,
+          "recTd": 9,
+          "rzTripsPerGame": 2.91
         },
         "LAR": {
           "games": 11,
@@ -24890,17 +25999,17 @@
           "rzTripsPerGame": 4
         },
         "SF": {
-          "games": 10,
-          "rzTrips": 34,
-          "i5Carries": 21,
-          "i10Carries": 28,
-          "rzCarries": 52,
-          "i5Targets": 8,
-          "i10Targets": 21,
-          "rzTargets": 45,
+          "games": 11,
+          "rzTrips": 38,
+          "i5Carries": 22,
+          "i10Carries": 29,
+          "rzCarries": 59,
+          "i5Targets": 9,
+          "i10Targets": 25,
+          "rzTargets": 52,
           "rushTd": 13,
-          "recTd": 16,
-          "rzTripsPerGame": 3.4
+          "recTd": 18,
+          "rzTripsPerGame": 3.45
         },
         "TB": {
           "games": 10,
@@ -24916,30 +26025,30 @@
           "rzTripsPerGame": 3.4
         },
         "CIN": {
-          "games": 10,
-          "rzTrips": 39,
-          "i5Carries": 12,
-          "i10Carries": 19,
-          "rzCarries": 39,
-          "i5Targets": 15,
-          "i10Targets": 28,
-          "rzTargets": 55,
-          "rushTd": 6,
-          "recTd": 21,
-          "rzTripsPerGame": 3.9
+          "games": 11,
+          "rzTrips": 43,
+          "i5Carries": 13,
+          "i10Carries": 23,
+          "rzCarries": 46,
+          "i5Targets": 16,
+          "i10Targets": 30,
+          "rzTargets": 60,
+          "rushTd": 7,
+          "recTd": 22,
+          "rzTripsPerGame": 3.91
         },
         "WAS": {
-          "games": 10,
-          "rzTrips": 27,
-          "i5Carries": 8,
-          "i10Carries": 16,
-          "rzCarries": 37,
+          "games": 11,
+          "rzTrips": 31,
+          "i5Carries": 10,
+          "i10Carries": 18,
+          "rzCarries": 41,
           "i5Targets": 7,
           "i10Targets": 20,
-          "rzTargets": 30,
-          "rushTd": 3,
+          "rzTargets": 35,
+          "rushTd": 5,
           "recTd": 11,
-          "rzTripsPerGame": 2.7
+          "rzTripsPerGame": 2.82
         },
         "PHI": {
           "games": 11,
