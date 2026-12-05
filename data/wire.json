@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated": "2026-12-04T19:46:32.355Z",
-    "window": "2026-12-04T19:39:51.369Z",
+    "generated": "2026-12-05T19:16:27.803Z",
+    "window": "2026-12-05T19:09:40.669Z",
     "source": "Sleeper adds and drops over the last 24 hours, across every Sleeper league",
     "daysOnFile": 14,
-    "seriesFrom": "2026-11-20",
-    "seriesTo": "2026-12-04",
-    "countedAt": "2026-12-04T19:39:51.369Z",
-    "liveDate": "2026-12-04",
-    "comparedWith": "2026-12-03",
+    "seriesFrom": "2026-11-21",
+    "seriesTo": "2026-12-05",
+    "countedAt": "2026-12-05T19:09:40.669Z",
+    "liveDate": "2026-12-05",
+    "comparedWith": "2026-12-04",
     "moveWindowDays": 21,
     "caveats": [
       "Add counts are Sleeper-wide. They say what the rooms are doing, not what your room is doing, and a player already rostered in your league cannot be added out of them.",
@@ -20,10 +20,37 @@
   },
   "adds": [
     {
+      "name": "Devin Singletary",
+      "team": "NYG",
+      "pos": "RB",
+      "count": 1501335,
+      "id": null,
+      "inPool": false,
+      "rank": null,
+      "status": null,
+      "depth": {
+        "position": "RB",
+        "rank": 2,
+        "of": 9,
+        "behind": [
+          "Cam Skattebo"
+        ],
+        "reading": "listed 2nd at RB, behind Cam Skattebo"
+      },
+      "series": [
+        {
+          "date": "2026-12-05",
+          "count": 1501335
+        }
+      ],
+      "direction": null,
+      "newToday": true
+    },
+    {
       "name": "Sean Tucker",
       "team": "TB",
       "pos": "RB",
-      "count": 1280655,
+      "count": 944712,
       "id": "tucker",
       "inPool": true,
       "rank": null,
@@ -41,16 +68,23 @@
         {
           "date": "2026-12-04",
           "count": 1280655
+        },
+        {
+          "date": "2026-12-05",
+          "count": 944712
         }
       ],
-      "direction": null,
-      "newToday": true
+      "direction": {
+        "move": "cooling",
+        "pct": -26
+      },
+      "newToday": false
     },
     {
       "name": "Sam Roush",
       "team": "CHI",
       "pos": "TE",
-      "count": 639751,
+      "count": 354158,
       "id": null,
       "inPool": false,
       "rank": null,
@@ -92,41 +126,15 @@
         {
           "date": "2026-12-04",
           "count": 639751
+        },
+        {
+          "date": "2026-12-05",
+          "count": 354158
         }
       ],
       "direction": {
         "move": "cooling",
-        "pct": -79
-      },
-      "newToday": false
-    },
-    {
-      "name": "Brandon McManus",
-      "team": "LAR",
-      "pos": "K",
-      "count": 528904,
-      "id": null,
-      "inPool": false,
-      "rank": null,
-      "status": null,
-      "depth": null,
-      "series": [
-        {
-          "date": "2026-12-02",
-          "count": 468688
-        },
-        {
-          "date": "2026-12-03",
-          "count": 849904
-        },
-        {
-          "date": "2026-12-04",
-          "count": 528904
-        }
-      ],
-      "direction": {
-        "move": "cooling",
-        "pct": -38
+        "pct": -45
       },
       "newToday": false
     },
@@ -134,7 +142,7 @@
       "name": "AJ Barner",
       "team": "SEA",
       "pos": "TE",
-      "count": 402114,
+      "count": 330288,
       "id": "barner",
       "inPool": true,
       "rank": "TE16",
@@ -158,11 +166,15 @@
         {
           "date": "2026-12-04",
           "count": 402114
+        },
+        {
+          "date": "2026-12-05",
+          "count": 330288
         }
       ],
       "direction": {
         "move": "cooling",
-        "pct": -38
+        "pct": -18
       },
       "newToday": false
     },
@@ -170,7 +182,7 @@
       "name": "Malachi Fields",
       "team": "NYG",
       "pos": "WR",
-      "count": 387345,
+      "count": 267050,
       "id": "fields",
       "inPool": true,
       "rank": null,
@@ -200,19 +212,340 @@
         {
           "date": "2026-12-04",
           "count": 387345
+        },
+        {
+          "date": "2026-12-05",
+          "count": 267050
         }
       ],
       "direction": {
         "move": "cooling",
-        "pct": -73
+        "pct": -31
       },
       "newToday": false
+    },
+    {
+      "name": "Brandon McManus",
+      "team": "LAR",
+      "pos": "K",
+      "count": 264128,
+      "id": null,
+      "inPool": false,
+      "rank": null,
+      "status": null,
+      "depth": null,
+      "series": [
+        {
+          "date": "2026-12-02",
+          "count": 468688
+        },
+        {
+          "date": "2026-12-03",
+          "count": 849904
+        },
+        {
+          "date": "2026-12-04",
+          "count": 528904
+        },
+        {
+          "date": "2026-12-05",
+          "count": 264128
+        }
+      ],
+      "direction": {
+        "move": "cooling",
+        "pct": -50
+      },
+      "newToday": false
+    },
+    {
+      "name": "Treylon Burks",
+      "team": "WAS",
+      "pos": "WR",
+      "count": 254527,
+      "id": null,
+      "inPool": false,
+      "rank": null,
+      "status": null,
+      "depth": {
+        "position": "WR",
+        "rank": 3,
+        "of": 14,
+        "behind": [
+          "Stefon Diggs",
+          "Antonio Williams"
+        ],
+        "reading": "listed 3rd at WR, behind Stefon Diggs and Antonio Williams"
+      },
+      "series": [
+        {
+          "date": "2026-12-04",
+          "count": 242711
+        },
+        {
+          "date": "2026-12-05",
+          "count": 254527
+        }
+      ],
+      "direction": {
+        "move": "steady",
+        "pct": 5
+      },
+      "newToday": false
+    },
+    {
+      "name": "Devaughn Vele",
+      "team": "NO",
+      "pos": "WR",
+      "count": 189966,
+      "id": "vele",
+      "inPool": true,
+      "rank": null,
+      "status": "Healthy",
+      "depth": {
+        "position": "WR",
+        "rank": 3,
+        "of": 17,
+        "behind": [
+          "Chris Olave",
+          "Jordyn Tyson"
+        ],
+        "reading": "listed 3rd at WR, behind Chris Olave and Jordyn Tyson"
+      },
+      "series": [
+        {
+          "date": "2026-12-05",
+          "count": 189966
+        }
+      ],
+      "direction": null,
+      "newToday": true
+    },
+    {
+      "name": "Detroit Lions",
+      "team": "DET",
+      "pos": "DEF",
+      "count": 189171,
+      "id": null,
+      "inPool": false,
+      "rank": null,
+      "status": null,
+      "depth": null,
+      "series": [
+        {
+          "date": "2026-11-21",
+          "count": 629343
+        },
+        {
+          "date": "2026-11-22",
+          "count": 234063
+        },
+        {
+          "date": "2026-12-04",
+          "count": 267993
+        },
+        {
+          "date": "2026-12-05",
+          "count": 189171
+        }
+      ],
+      "direction": {
+        "move": "cooling",
+        "pct": -29
+      },
+      "newToday": false
+    },
+    {
+      "name": "Joe Milton",
+      "team": "PHI",
+      "pos": "QB",
+      "count": 187428,
+      "id": "milton",
+      "inPool": true,
+      "rank": null,
+      "status": "Healthy",
+      "depth": {
+        "position": "QB",
+        "rank": 1,
+        "of": 5,
+        "behind": [],
+        "reading": "listed first at QB on the published chart"
+      },
+      "series": [
+        {
+          "date": "2026-11-27",
+          "count": 182512
+        },
+        {
+          "date": "2026-11-28",
+          "count": 227332
+        },
+        {
+          "date": "2026-11-29",
+          "count": 121880
+        },
+        {
+          "date": "2026-12-01",
+          "count": 244644
+        },
+        {
+          "date": "2026-12-02",
+          "count": 960740
+        },
+        {
+          "date": "2026-12-03",
+          "count": 944448
+        },
+        {
+          "date": "2026-12-04",
+          "count": 245820
+        },
+        {
+          "date": "2026-12-05",
+          "count": 187428
+        }
+      ],
+      "direction": {
+        "move": "cooling",
+        "pct": -24
+      },
+      "newToday": false
+    },
+    {
+      "name": "Kyle Pitts Sr.",
+      "team": "ATL",
+      "pos": "TE",
+      "count": 187096,
+      "id": "pitts",
+      "inPool": true,
+      "rank": "TE8",
+      "status": "Healthy",
+      "depth": {
+        "position": "TE",
+        "rank": 1,
+        "of": 7,
+        "behind": [],
+        "reading": "listed first at TE on the published chart"
+      },
+      "series": [
+        {
+          "date": "2026-12-02",
+          "count": 345366
+        },
+        {
+          "date": "2026-12-03",
+          "count": 516957
+        },
+        {
+          "date": "2026-12-04",
+          "count": 256130
+        },
+        {
+          "date": "2026-12-05",
+          "count": 187096
+        }
+      ],
+      "direction": {
+        "move": "cooling",
+        "pct": -27
+      },
+      "newToday": false
+    },
+    {
+      "name": "Chris Rodriguez Jr.",
+      "team": "JAX",
+      "pos": "RB",
+      "count": 173898,
+      "id": "rodriguez",
+      "inPool": true,
+      "rank": null,
+      "status": "Healthy",
+      "depth": {
+        "position": "RB",
+        "rank": 2,
+        "of": 7,
+        "behind": [
+          "Bhayshul Tuten"
+        ],
+        "reading": "listed 2nd at RB, behind Bhayshul Tuten"
+      },
+      "series": [
+        {
+          "date": "2026-11-21",
+          "count": 278847
+        },
+        {
+          "date": "2026-11-23",
+          "count": 231822
+        },
+        {
+          "date": "2026-11-24",
+          "count": 1131309
+        },
+        {
+          "date": "2026-11-25",
+          "count": 2195046
+        },
+        {
+          "date": "2026-11-26",
+          "count": 1541493
+        },
+        {
+          "date": "2026-11-27",
+          "count": 373212
+        },
+        {
+          "date": "2026-11-28",
+          "count": 558900
+        },
+        {
+          "date": "2026-11-29",
+          "count": 802179
+        },
+        {
+          "date": "2026-12-01",
+          "count": 407169
+        },
+        {
+          "date": "2026-12-05",
+          "count": 173898
+        }
+      ],
+      "direction": null,
+      "newToday": true
+    },
+    {
+      "name": "Chase McLaughlin",
+      "team": "TB",
+      "pos": "K",
+      "count": 169016,
+      "id": null,
+      "inPool": false,
+      "rank": null,
+      "status": null,
+      "depth": null,
+      "series": [
+        {
+          "date": "2026-11-21",
+          "count": 191936
+        },
+        {
+          "date": "2026-11-22",
+          "count": 192800
+        },
+        {
+          "date": "2026-12-05",
+          "count": 169016
+        }
+      ],
+      "direction": null,
+      "newToday": true
     },
     {
       "name": "Justin Tucker",
       "team": "KC",
       "pos": "K",
-      "count": 322650,
+      "count": 162966,
       "id": null,
       "inPool": false,
       "rank": null,
@@ -226,37 +559,81 @@
         {
           "date": "2026-12-04",
           "count": 322650
+        },
+        {
+          "date": "2026-12-05",
+          "count": 162966
         }
       ],
       "direction": {
         "move": "cooling",
-        "pct": -29
+        "pct": -49
       },
       "newToday": false
     },
     {
+      "name": "Washington Commanders",
+      "team": "WAS",
+      "pos": "DEF",
+      "count": 150346,
+      "id": null,
+      "inPool": false,
+      "rank": null,
+      "status": null,
+      "depth": null,
+      "series": [
+        {
+          "date": "2026-11-24",
+          "count": 717682
+        },
+        {
+          "date": "2026-11-25",
+          "count": 1830472
+        },
+        {
+          "date": "2026-11-26",
+          "count": 1737771
+        },
+        {
+          "date": "2026-11-27",
+          "count": 616294
+        },
+        {
+          "date": "2026-11-28",
+          "count": 126987
+        },
+        {
+          "date": "2026-12-05",
+          "count": 150346
+        }
+      ],
+      "direction": null,
+      "newToday": true
+    }
+  ],
+  "drops": [
+    {
       "name": "Chimere Dike",
       "team": "TEN",
       "pos": "WR",
-      "count": 299115,
+      "count": 741816,
       "id": "dike",
       "inPool": true,
       "rank": null,
       "status": "Out (Shoulder)",
       "depth": {
         "position": "WR",
-        "rank": 2,
+        "rank": 5,
         "of": 14,
         "behind": [
-          "Carnell Tate"
+          "Carnell Tate",
+          "Elic Ayomanor",
+          "Calvin Ridley",
+          "Xavier Restrepo"
         ],
-        "reading": "listed 2nd at WR, behind Carnell Tate"
+        "reading": "listed 5th at WR, behind Carnell Tate, Elic Ayomanor, Calvin Ridley and Xavier Restrepo"
       },
       "series": [
-        {
-          "date": "2026-11-20",
-          "count": 796815
-        },
         {
           "date": "2026-11-21",
           "count": 658269
@@ -300,144 +677,27 @@
         {
           "date": "2026-12-04",
           "count": 299115
+        },
+        {
+          "date": "2026-12-05",
+          "count": 741816
         }
       ],
       "direction": {
-        "move": "cooling",
-        "pct": -63
+        "move": "rising",
+        "pct": 148
       },
       "newToday": false
     },
     {
-      "name": "Konata Mumpfield",
-      "team": "LAR",
-      "pos": "WR",
-      "count": 285543,
-      "id": null,
-      "inPool": false,
-      "rank": null,
-      "status": null,
-      "depth": {
-        "position": "WR",
-        "rank": 1,
-        "of": 12,
-        "behind": [],
-        "reading": "listed first at WR on the published chart"
-      },
-      "series": [
-        {
-          "date": "2026-11-22",
-          "count": 187677
-        },
-        {
-          "date": "2026-11-23",
-          "count": 179262
-        },
-        {
-          "date": "2026-11-24",
-          "count": 250218
-        },
-        {
-          "date": "2026-11-25",
-          "count": 629937
-        },
-        {
-          "date": "2026-11-26",
-          "count": 665991
-        },
-        {
-          "date": "2026-11-27",
-          "count": 275562
-        },
-        {
-          "date": "2026-12-02",
-          "count": 550872
-        },
-        {
-          "date": "2026-12-03",
-          "count": 662760
-        },
-        {
-          "date": "2026-12-04",
-          "count": 285543
-        }
-      ],
-      "direction": {
-        "move": "cooling",
-        "pct": -57
-      },
-      "newToday": false
-    },
-    {
-      "name": "Detroit Lions",
-      "team": "DET",
-      "pos": "DEF",
-      "count": 267993,
-      "id": null,
-      "inPool": false,
-      "rank": null,
-      "status": null,
-      "depth": null,
-      "series": [
-        {
-          "date": "2026-11-20",
-          "count": 1086795
-        },
-        {
-          "date": "2026-11-21",
-          "count": 629343
-        },
-        {
-          "date": "2026-11-22",
-          "count": 234063
-        },
-        {
-          "date": "2026-12-04",
-          "count": 267993
-        }
-      ],
-      "direction": null,
-      "newToday": true
-    },
-    {
-      "name": "Tampa Bay Buccaneers",
-      "team": "TB",
-      "pos": "DEF",
-      "count": 260475,
-      "id": null,
-      "inPool": false,
-      "rank": null,
-      "status": null,
-      "depth": null,
-      "series": [
-        {
-          "date": "2026-12-02",
-          "count": 383015
-        },
-        {
-          "date": "2026-12-03",
-          "count": 575390
-        },
-        {
-          "date": "2026-12-04",
-          "count": 260475
-        }
-      ],
-      "direction": {
-        "move": "cooling",
-        "pct": -55
-      },
-      "newToday": false
-    },
-    {
-      "name": "Kyle Pitts Sr.",
-      "team": "ATL",
+      "name": "Brenton Strange",
+      "team": "JAX",
       "pos": "TE",
-      "count": 256130,
-      "id": "pitts",
+      "count": 266040,
+      "id": "strange",
       "inPool": true,
-      "rank": "TE8",
-      "status": "Healthy",
+      "rank": "TE13",
+      "status": "Out (Concussion)",
       "depth": {
         "position": "TE",
         "rank": 1,
@@ -447,177 +707,30 @@
       },
       "series": [
         {
-          "date": "2026-12-02",
-          "count": 345366
-        },
-        {
-          "date": "2026-12-03",
-          "count": 516957
-        },
-        {
-          "date": "2026-12-04",
-          "count": 256130
-        }
-      ],
-      "direction": {
-        "move": "cooling",
-        "pct": -50
-      },
-      "newToday": false
-    },
-    {
-      "name": "Spencer Rattler",
-      "team": "NO",
-      "pos": "QB",
-      "count": 246344,
-      "id": null,
-      "inPool": false,
-      "rank": null,
-      "status": null,
-      "depth": {
-        "position": "QB",
-        "rank": 2,
-        "of": 4,
-        "behind": [
-          "Tyler Shough"
-        ],
-        "reading": "listed 2nd at QB, behind Tyler Shough"
-      },
-      "series": [
-        {
-          "date": "2026-12-02",
-          "count": 1093944
-        },
-        {
-          "date": "2026-12-03",
-          "count": 1464984
-        },
-        {
-          "date": "2026-12-04",
-          "count": 246344
-        }
-      ],
-      "direction": {
-        "move": "cooling",
-        "pct": -83
-      },
-      "newToday": false
-    },
-    {
-      "name": "Joe Milton",
-      "team": "PHI",
-      "pos": "QB",
-      "count": 245820,
-      "id": "milton",
-      "inPool": true,
-      "rank": null,
-      "status": "Healthy",
-      "depth": {
-        "position": "QB",
-        "rank": 1,
-        "of": 5,
-        "behind": [],
-        "reading": "listed first at QB on the published chart"
-      },
-      "series": [
-        {
-          "date": "2026-11-27",
-          "count": 182512
-        },
-        {
           "date": "2026-11-28",
-          "count": 227332
+          "count": 135342
         },
         {
           "date": "2026-11-29",
-          "count": 121880
+          "count": 191385
         },
         {
           "date": "2026-12-01",
-          "count": 244644
+          "count": 115596
         },
         {
-          "date": "2026-12-02",
-          "count": 960740
-        },
-        {
-          "date": "2026-12-03",
-          "count": 944448
-        },
-        {
-          "date": "2026-12-04",
-          "count": 245820
-        }
-      ],
-      "direction": {
-        "move": "cooling",
-        "pct": -74
-      },
-      "newToday": false
-    },
-    {
-      "name": "Treylon Burks",
-      "team": "WAS",
-      "pos": "WR",
-      "count": 242711,
-      "id": null,
-      "inPool": false,
-      "rank": null,
-      "status": "Questionable",
-      "depth": {
-        "position": "WR",
-        "rank": 3,
-        "of": 14,
-        "behind": [
-          "Stefon Diggs",
-          "Antonio Williams"
-        ],
-        "reading": "listed 3rd at WR, behind Stefon Diggs and Antonio Williams"
-      },
-      "series": [
-        {
-          "date": "2026-12-04",
-          "count": 242711
+          "date": "2026-12-05",
+          "count": 266040
         }
       ],
       "direction": null,
       "newToday": true
     },
-    {
-      "name": "Cooper Kupp",
-      "team": "SEA",
-      "pos": "WR",
-      "count": 238518,
-      "id": "kupp",
-      "inPool": true,
-      "rank": null,
-      "status": "Questionable (Hip)",
-      "depth": {
-        "position": "WR",
-        "rank": 3,
-        "of": 17,
-        "behind": [
-          "Jaxon Smith-Njigba",
-          "Rashid Shaheed"
-        ],
-        "reading": "listed 3rd at WR, behind Jaxon Smith-Njigba and Rashid Shaheed"
-      },
-      "series": [
-        {
-          "date": "2026-12-04",
-          "count": 238518
-        }
-      ],
-      "direction": null,
-      "newToday": true
-    }
-  ],
-  "drops": [
     {
       "name": "Kenny Gainwell",
       "team": "TB",
       "pos": "RB",
-      "count": 528216,
+      "count": 249240,
       "id": "gainwell",
       "inPool": true,
       "rank": null,
@@ -642,33 +755,8 @@
           "count": 215296
         },
         {
-          "date": "2026-12-04",
-          "count": 528216
-        }
-      ],
-      "direction": null,
-      "newToday": true
-    },
-    {
-      "name": "Tyler Shough",
-      "team": "NO",
-      "pos": "QB",
-      "count": 374304,
-      "id": "shough",
-      "inPool": true,
-      "rank": null,
-      "status": "Out (Shoulder - AC Joint)",
-      "depth": {
-        "position": "QB",
-        "rank": 1,
-        "of": 4,
-        "behind": [],
-        "reading": "listed first at QB on the published chart"
-      },
-      "series": [
-        {
-          "date": "2026-12-04",
-          "count": 374304
+          "date": "2026-12-05",
+          "count": 249240
         }
       ],
       "direction": null,
@@ -678,7 +766,7 @@
       "name": "Malik Washington",
       "team": "MIA",
       "pos": "WR",
-      "count": 369424,
+      "count": 229624,
       "id": "washington-malik",
       "inPool": true,
       "rank": null,
@@ -701,92 +789,90 @@
       },
       "series": [
         {
-          "date": "2026-12-04",
-          "count": 369424
+          "date": "2026-12-05",
+          "count": 229624
         }
       ],
       "direction": null,
       "newToday": true
     },
     {
-      "name": "Chimere Dike",
-      "team": "TEN",
-      "pos": "WR",
-      "count": 359037,
-      "id": "dike",
+      "name": "Michael Mayer",
+      "team": "LV",
+      "pos": "TE",
+      "count": 219627,
+      "id": "mayer",
       "inPool": true,
       "rank": null,
-      "status": "Out (Shoulder)",
+      "status": "Healthy",
       "depth": {
-        "position": "WR",
+        "position": "TE",
         "rank": 2,
-        "of": 14,
+        "of": 9,
         "behind": [
-          "Carnell Tate"
+          "Brock Bowers"
         ],
-        "reading": "listed 2nd at WR, behind Carnell Tate"
+        "reading": "listed 2nd at TE, behind Brock Bowers"
       },
       "series": [
         {
-          "date": "2026-11-20",
-          "count": 796815
-        },
-        {
           "date": "2026-11-21",
-          "count": 658269
+          "count": 347067
         },
         {
           "date": "2026-11-22",
-          "count": 634014
+          "count": 533367
         },
         {
           "date": "2026-11-23",
-          "count": 464094
+          "count": 809577
         },
         {
-          "date": "2026-11-24",
-          "count": 350820
+          "date": "2026-11-29",
+          "count": 168345
         },
         {
-          "date": "2026-11-25",
-          "count": 686700
+          "date": "2026-12-01",
+          "count": 441432
         },
         {
-          "date": "2026-11-26",
-          "count": 571068
-        },
-        {
-          "date": "2026-11-27",
-          "count": 215595
-        },
-        {
-          "date": "2026-11-28",
-          "count": 123813
-        },
-        {
-          "date": "2026-12-02",
-          "count": 448164
-        },
-        {
-          "date": "2026-12-03",
-          "count": 808659
-        },
-        {
-          "date": "2026-12-04",
-          "count": 359037
+          "date": "2026-12-05",
+          "count": 219627
         }
       ],
-      "direction": {
-        "move": "cooling",
-        "pct": -56
+      "direction": null,
+      "newToday": true
+    },
+    {
+      "name": "Tyler Shough",
+      "team": "NO",
+      "pos": "QB",
+      "count": 215760,
+      "id": "shough",
+      "inPool": true,
+      "rank": null,
+      "status": "Out (Shoulder - AC Joint)",
+      "depth": {
+        "position": "QB",
+        "rank": 1,
+        "of": 4,
+        "behind": [],
+        "reading": "listed first at QB on the published chart"
       },
-      "newToday": false
+      "series": [
+        {
+          "date": "2026-12-05",
+          "count": 215760
+        }
+      ],
+      "direction": null,
+      "newToday": true
     },
     {
       "name": "Deshaun Watson",
       "team": "CLE",
       "pos": "QB",
-      "count": 319144,
+      "count": 194968,
       "id": "watson-d",
       "inPool": true,
       "rank": null,
@@ -832,59 +918,8 @@
           "count": 231960
         },
         {
-          "date": "2026-12-04",
-          "count": 319144
-        }
-      ],
-      "direction": null,
-      "newToday": true
-    },
-    {
-      "name": "Michael Mayer",
-      "team": "LV",
-      "pos": "TE",
-      "count": 313722,
-      "id": "mayer",
-      "inPool": true,
-      "rank": null,
-      "status": "Healthy",
-      "depth": {
-        "position": "TE",
-        "rank": 2,
-        "of": 9,
-        "behind": [
-          "Brock Bowers"
-        ],
-        "reading": "listed 2nd at TE, behind Brock Bowers"
-      },
-      "series": [
-        {
-          "date": "2026-11-20",
-          "count": 543636
-        },
-        {
-          "date": "2026-11-21",
-          "count": 347067
-        },
-        {
-          "date": "2026-11-22",
-          "count": 533367
-        },
-        {
-          "date": "2026-11-23",
-          "count": 809577
-        },
-        {
-          "date": "2026-11-29",
-          "count": 168345
-        },
-        {
-          "date": "2026-12-01",
-          "count": 441432
-        },
-        {
-          "date": "2026-12-04",
-          "count": 313722
+          "date": "2026-12-05",
+          "count": 194968
         }
       ],
       "direction": null,
@@ -894,7 +929,7 @@
       "name": "Matt Gay",
       "team": "LV",
       "pos": "K",
-      "count": 300610,
+      "count": 194595,
       "id": null,
       "inPool": false,
       "rank": null,
@@ -902,8 +937,8 @@
       "depth": null,
       "series": [
         {
-          "date": "2026-12-04",
-          "count": 300610
+          "date": "2026-12-05",
+          "count": 194595
         }
       ],
       "direction": null,
@@ -913,7 +948,7 @@
       "name": "Jacksonville Jaguars",
       "team": "JAX",
       "pos": "DEF",
-      "count": 291744,
+      "count": 180942,
       "id": null,
       "inPool": false,
       "rank": null,
@@ -921,8 +956,8 @@
       "depth": null,
       "series": [
         {
-          "date": "2026-12-04",
-          "count": 291744
+          "date": "2026-12-05",
+          "count": 180942
         }
       ],
       "direction": null,
@@ -932,7 +967,7 @@
       "name": "Ryan Flournoy",
       "team": "DAL",
       "pos": "WR",
-      "count": 272696,
+      "count": 165504,
       "id": "flournoy",
       "inPool": true,
       "rank": null,
@@ -949,16 +984,45 @@
       },
       "series": [
         {
-          "date": "2026-11-20",
-          "count": 333568
-        },
-        {
           "date": "2026-11-21",
           "count": 200760
         },
         {
-          "date": "2026-12-04",
-          "count": 272696
+          "date": "2026-12-05",
+          "count": 165504
+        }
+      ],
+      "direction": null,
+      "newToday": true
+    },
+    {
+      "name": "Mark Andrews",
+      "team": "BAL",
+      "pos": "TE",
+      "count": 145017,
+      "id": "andrews",
+      "inPool": true,
+      "rank": "TE15",
+      "status": "Healthy",
+      "depth": {
+        "position": "TE",
+        "rank": 1,
+        "of": 6,
+        "behind": [],
+        "reading": "listed first at TE on the published chart"
+      },
+      "series": [
+        {
+          "date": "2026-11-21",
+          "count": 279153
+        },
+        {
+          "date": "2026-11-22",
+          "count": 253854
+        },
+        {
+          "date": "2026-12-05",
+          "count": 145017
         }
       ],
       "direction": null,
@@ -968,7 +1032,7 @@
       "name": "Darren Waller",
       "team": "CAR",
       "pos": "TE",
-      "count": 247905,
+      "count": 143901,
       "id": "waller",
       "inPool": true,
       "rank": null,
@@ -1000,138 +1064,8 @@
           "count": 522090
         },
         {
-          "date": "2026-12-04",
-          "count": 247905
-        }
-      ],
-      "direction": null,
-      "newToday": true
-    },
-    {
-      "name": "Jason Sanders",
-      "team": "NYJ",
-      "pos": "K",
-      "count": 228175,
-      "id": null,
-      "inPool": false,
-      "rank": null,
-      "status": null,
-      "depth": null,
-      "series": [
-        {
-          "date": "2026-12-04",
-          "count": 228175
-        }
-      ],
-      "direction": null,
-      "newToday": true
-    },
-    {
-      "name": "Mark Andrews",
-      "team": "BAL",
-      "pos": "TE",
-      "count": 219384,
-      "id": "andrews",
-      "inPool": true,
-      "rank": "TE15",
-      "status": "Healthy",
-      "depth": {
-        "position": "TE",
-        "rank": 1,
-        "of": 6,
-        "behind": [],
-        "reading": "listed first at TE on the published chart"
-      },
-      "series": [
-        {
-          "date": "2026-11-20",
-          "count": 404685
-        },
-        {
-          "date": "2026-11-21",
-          "count": 279153
-        },
-        {
-          "date": "2026-11-22",
-          "count": 253854
-        },
-        {
-          "date": "2026-12-04",
-          "count": 219384
-        }
-      ],
-      "direction": null,
-      "newToday": true
-    },
-    {
-      "name": "Xavier Hutchinson",
-      "team": "HOU",
-      "pos": "WR",
-      "count": 206955,
-      "id": null,
-      "inPool": false,
-      "rank": null,
-      "status": null,
-      "depth": {
-        "position": "WR",
-        "rank": 2,
-        "of": 22,
-        "behind": [
-          "Nico Collins"
-        ],
-        "reading": "listed 2nd at WR, behind Nico Collins"
-      },
-      "series": [
-        {
-          "date": "2026-11-20",
-          "count": 812756
-        },
-        {
-          "date": "2026-11-21",
-          "count": 297304
-        },
-        {
-          "date": "2026-12-04",
-          "count": 206955
-        }
-      ],
-      "direction": null,
-      "newToday": true
-    },
-    {
-      "name": "Washington Commanders",
-      "team": "WAS",
-      "pos": "DEF",
-      "count": 200298,
-      "id": null,
-      "inPool": false,
-      "rank": null,
-      "status": null,
-      "depth": null,
-      "series": [
-        {
-          "date": "2026-11-24",
-          "count": 717682
-        },
-        {
-          "date": "2026-11-25",
-          "count": 1830472
-        },
-        {
-          "date": "2026-11-26",
-          "count": 1737771
-        },
-        {
-          "date": "2026-11-27",
-          "count": 616294
-        },
-        {
-          "date": "2026-11-28",
-          "count": 126987
-        },
-        {
-          "date": "2026-12-04",
-          "count": 200298
+          "date": "2026-12-05",
+          "count": 143901
         }
       ],
       "direction": null,
@@ -1141,7 +1075,7 @@
       "name": "Alvin Kamara",
       "team": "NO",
       "pos": "RB",
-      "count": 199056,
+      "count": 143376,
       "id": "kamara",
       "inPool": true,
       "rank": null,
@@ -1157,8 +1091,58 @@
       },
       "series": [
         {
-          "date": "2026-12-04",
-          "count": 199056
+          "date": "2026-12-05",
+          "count": 143376
+        }
+      ],
+      "direction": null,
+      "newToday": true
+    },
+    {
+      "name": "Jason Sanders",
+      "team": "NYJ",
+      "pos": "K",
+      "count": 140245,
+      "id": null,
+      "inPool": false,
+      "rank": null,
+      "status": null,
+      "depth": null,
+      "series": [
+        {
+          "date": "2026-12-05",
+          "count": 140245
+        }
+      ],
+      "direction": null,
+      "newToday": true
+    },
+    {
+      "name": "Xavier Hutchinson",
+      "team": "HOU",
+      "pos": "WR",
+      "count": 136024,
+      "id": null,
+      "inPool": false,
+      "rank": null,
+      "status": null,
+      "depth": {
+        "position": "WR",
+        "rank": 2,
+        "of": 22,
+        "behind": [
+          "Nico Collins"
+        ],
+        "reading": "listed 2nd at WR, behind Nico Collins"
+      },
+      "series": [
+        {
+          "date": "2026-11-21",
+          "count": 297304
+        },
+        {
+          "date": "2026-12-05",
+          "count": 136024
         }
       ],
       "direction": null,
@@ -1166,6 +1150,36 @@
     }
   ],
   "depthMoves": [
+    {
+      "date": "2026-12-05",
+      "id": "dike",
+      "name": "Chimere Dike",
+      "team": "TEN",
+      "position": "WR",
+      "fromRank": 2,
+      "toRank": 5,
+      "kind": "demoted"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "ridley",
+      "name": "Calvin Ridley",
+      "team": "TEN",
+      "position": "WR",
+      "fromRank": 4,
+      "toRank": 3,
+      "kind": "promoted"
+    },
+    {
+      "date": "2026-12-05",
+      "id": "ayomanor",
+      "name": "Elic Ayomanor",
+      "team": "TEN",
+      "position": "WR",
+      "fromRank": 3,
+      "toRank": 2,
+      "kind": "promoted"
+    },
     {
       "date": "2026-12-04",
       "id": "washington-malik",
@@ -3525,36 +3539,6 @@
       "fromRank": 5,
       "toRank": 4,
       "kind": "promoted"
-    },
-    {
-      "date": "2026-11-13",
-      "id": "ayomanor",
-      "name": "Elic Ayomanor",
-      "team": "TEN",
-      "position": "WR",
-      "fromRank": 3,
-      "toRank": 4,
-      "kind": "demoted"
-    },
-    {
-      "date": "2026-11-13",
-      "id": "dike",
-      "name": "Chimere Dike",
-      "team": "TEN",
-      "position": "WR",
-      "fromRank": 4,
-      "toRank": 3,
-      "kind": "promoted"
-    },
-    {
-      "date": "2026-11-13",
-      "id": "nacua",
-      "name": "Puka Nacua",
-      "team": "LAR",
-      "position": "WR",
-      "fromRank": 1,
-      "toRank": 5,
-      "kind": "demoted"
     }
   ]
 }
