@@ -1,13 +1,13 @@
 {
   "meta": {
     "builtBy": "scripts/build-sos.js",
-    "builtAt": "2026-12-08T00:29:04.199Z",
+    "builtAt": "2026-12-08T22:20:46.202Z",
     "season": 2026,
     "defenseSeason": 2026,
     "segments": {
       "rest": {
-        "label": "Weeks 13–18",
-        "from": 13,
+        "label": "Weeks 14–18",
+        "from": 14,
         "to": 18
       },
       "playoffs": {
@@ -19,7 +19,7 @@
     "headline": "rest",
     "headlineRankField": "restEaseRank",
     "scale": "Defensive rank 1–32 where 1 conceded the fewest fantasy points to that position. A low opponent rank is a hard matchup; a high one is a soft matchup. Team ease rank is 1 = easiest slate.",
-    "caveats": "The headline figure is what is LEFT of the schedule (Weeks 13–18); the season-long number is half a record by now and is kept for the shape of the year. A defence's rating barely predicts its own future: measured over 2024 and 2025, what a unit allowed through week four correlates with what it allowed afterwards at r = 0.09 to 0.54 by position, and last season's full rating does about as well (0.03 to 0.34). Neither is a forecast. Defensive numbers are 2026 results, not a 2026 projection — coordinators and secondaries turn over and a unit can look nothing like this by September. Fantasy points allowed also moves with pace and game script as much as with talent: a defense whose offense falls behind faces more passes and concedes more. Nothing here is adjusted for the offenses each defense happened to face. Use it for the comparative question — of two similar players, whose schedule opens softer — not as a forecast."
+    "caveats": "The headline figure is what is LEFT of the schedule (Weeks 14–18); the season-long number is half a record by now and is kept for the shape of the year. A defence's rating barely predicts its own future: measured over 2024 and 2025, what a unit allowed through week four correlates with what it allowed afterwards at r = 0.09 to 0.54 by position, and last season's full rating does about as well (0.03 to 0.34). Neither is a forecast. Defensive numbers are 2026 results, not a 2026 projection — coordinators and secondaries turn over and a unit can look nothing like this by September. Fantasy points allowed also moves with pace and game script as much as with talent: a defense whose offense falls behind faces more passes and concedes more. Nothing here is adjusted for the offenses each defense happened to face. Use it for the comparative question — of two similar players, whose schedule opens softer — not as a forecast."
   },
   "defense": {
     "MIN": {
@@ -37,25 +37,25 @@
       },
       "TE": {
         "perGame": 10.9,
-        "rank": 7
+        "rank": 8
       }
     },
     "SEA": {
       "QB": {
-        "perGame": 11.3,
+        "perGame": 11.1,
         "rank": 2
       },
       "RB": {
-        "perGame": 19.8,
-        "rank": 8
+        "perGame": 19,
+        "rank": 6
       },
       "WR": {
-        "perGame": 22.1,
+        "perGame": 23.1,
         "rank": 2
       },
       "TE": {
-        "perGame": 11.2,
-        "rank": 9
+        "perGame": 10.9,
+        "rank": 7
       }
     },
     "KC": {
@@ -119,7 +119,7 @@
       },
       "RB": {
         "perGame": 26.6,
-        "rank": 31
+        "rank": 30
       },
       "WR": {
         "perGame": 33,
@@ -155,7 +155,7 @@
       },
       "RB": {
         "perGame": 19.8,
-        "rank": 7
+        "rank": 8
       },
       "WR": {
         "perGame": 29.8,
@@ -235,7 +235,7 @@
       },
       "TE": {
         "perGame": 11.9,
-        "rank": 12
+        "rank": 11
       }
     },
     "DEN": {
@@ -271,7 +271,7 @@
       },
       "TE": {
         "perGame": 10.9,
-        "rank": 8
+        "rank": 9
       }
     },
     "SF": {
@@ -281,7 +281,7 @@
       },
       "RB": {
         "perGame": 19.1,
-        "rank": 6
+        "rank": 7
       },
       "WR": {
         "perGame": 33.8,
@@ -407,7 +407,7 @@
       },
       "RB": {
         "perGame": 26.2,
-        "rank": 30
+        "rank": 29
       },
       "WR": {
         "perGame": 33.8,
@@ -501,7 +501,7 @@
       },
       "WR": {
         "perGame": 39.2,
-        "rank": 30
+        "rank": 31
       },
       "TE": {
         "perGame": 10.4,
@@ -544,10 +544,28 @@
         "rank": 28
       }
     },
-    "DET": {
+    "DAL": {
       "QB": {
         "perGame": 20.2,
         "rank": 30
+      },
+      "RB": {
+        "perGame": 27,
+        "rank": 31
+      },
+      "WR": {
+        "perGame": 37.8,
+        "rank": 30
+      },
+      "TE": {
+        "perGame": 11.9,
+        "rank": 12
+      }
+    },
+    "DET": {
+      "QB": {
+        "perGame": 20.2,
+        "rank": 31
       },
       "RB": {
         "perGame": 21.4,
@@ -565,7 +583,7 @@
     "TEN": {
       "QB": {
         "perGame": 20.5,
-        "rank": 31
+        "rank": 32
       },
       "RB": {
         "perGame": 22.8,
@@ -579,24 +597,6 @@
         "perGame": 12.5,
         "rank": 13
       }
-    },
-    "DAL": {
-      "QB": {
-        "perGame": 21.3,
-        "rank": 32
-      },
-      "RB": {
-        "perGame": 26,
-        "rank": 29
-      },
-      "WR": {
-        "perGame": 40,
-        "rank": 31
-      },
-      "TE": {
-        "perGame": 11.5,
-        "rank": 11
-      }
     }
   },
   "teams": {
@@ -604,12 +604,12 @@
       "QB": {
         "season": {
           "games": 17,
-          "avgRank": 12.7,
+          "avgRank": 12.8,
           "avgPerGame": 15.3
         },
         "rest": {
-          "games": 6,
-          "avgRank": 10.5,
+          "games": 5,
+          "avgRank": 10.8,
           "avgPerGame": 14.5
         },
         "playoffs": {
@@ -623,32 +623,32 @@
       "RB": {
         "season": {
           "games": 17,
-          "avgRank": 18,
+          "avgRank": 17.8,
           "avgPerGame": 22.3
         },
         "rest": {
-          "games": 6,
-          "avgRank": 16.2,
-          "avgPerGame": 21.8
+          "games": 5,
+          "avgRank": 15.6,
+          "avgPerGame": 21.7
         },
         "playoffs": {
           "games": 3,
           "avgRank": 16,
           "avgPerGame": 21.6
         },
-        "seasonEaseRank": 7,
-        "restEaseRank": 15
+        "seasonEaseRank": 8,
+        "restEaseRank": 21
       },
       "WR": {
         "season": {
           "games": 17,
           "avgRank": 11,
-          "avgPerGame": 29.3
+          "avgPerGame": 29.4
         },
         "rest": {
-          "games": 6,
-          "avgRank": 5.2,
-          "avgPerGame": 27.1
+          "games": 5,
+          "avgRank": 4.4,
+          "avgPerGame": 26.6
         },
         "playoffs": {
           "games": 3,
@@ -661,13 +661,13 @@
       "TE": {
         "season": {
           "games": 17,
-          "avgRank": 17.4,
+          "avgRank": 17.3,
           "avgPerGame": 13.3
         },
         "rest": {
-          "games": 6,
-          "avgRank": 21.3,
-          "avgPerGame": 14
+          "games": 5,
+          "avgRank": 22,
+          "avgPerGame": 14.1
         },
         "playoffs": {
           "games": 3,
@@ -675,20 +675,20 @@
           "avgPerGame": 15.1
         },
         "seasonEaseRank": 11,
-        "restEaseRank": 4
+        "restEaseRank": 5
       }
     },
     "SEA": {
       "QB": {
         "season": {
           "games": 17,
-          "avgRank": 18.5,
+          "avgRank": 18.4,
           "avgPerGame": 17
         },
         "rest": {
-          "games": 6,
-          "avgRank": 18.7,
-          "avgPerGame": 17.2
+          "games": 5,
+          "avgRank": 16,
+          "avgPerGame": 16.4
         },
         "playoffs": {
           "games": 3,
@@ -696,45 +696,45 @@
           "avgPerGame": 16.4
         },
         "seasonEaseRank": 8,
-        "restEaseRank": 8
+        "restEaseRank": 18
       },
       "RB": {
         "season": {
           "games": 17,
-          "avgRank": 15.8,
-          "avgPerGame": 21.9
+          "avgRank": 16,
+          "avgPerGame": 22
         },
         "rest": {
-          "games": 6,
-          "avgRank": 15.2,
-          "avgPerGame": 22.1
+          "games": 5,
+          "avgRank": 12.4,
+          "avgPerGame": 21.3
         },
         "playoffs": {
           "games": 3,
           "avgRank": 16,
           "avgPerGame": 22.7
         },
-        "seasonEaseRank": 19,
-        "restEaseRank": 20
+        "seasonEaseRank": 18,
+        "restEaseRank": 27
       },
       "WR": {
         "season": {
           "games": 17,
           "avgRank": 17.8,
-          "avgPerGame": 32.2
+          "avgPerGame": 32.1
         },
         "rest": {
-          "games": 6,
-          "avgRank": 18.5,
-          "avgPerGame": 33.3
+          "games": 5,
+          "avgRank": 16.2,
+          "avgPerGame": 31.9
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 20.3,
+          "avgRank": 20.7,
           "avgPerGame": 33.7
         },
         "seasonEaseRank": 11,
-        "restEaseRank": 11
+        "restEaseRank": 17
       },
       "TE": {
         "season": {
@@ -743,8 +743,8 @@
           "avgPerGame": 13.2
         },
         "rest": {
-          "games": 6,
-          "avgRank": 9.3,
+          "games": 5,
+          "avgRank": 9,
           "avgPerGame": 11.3
         },
         "playoffs": {
@@ -753,20 +753,20 @@
           "avgPerGame": 11
         },
         "seasonEaseRank": 18,
-        "restEaseRank": 32
+        "restEaseRank": 31
       }
     },
     "SF": {
       "QB": {
         "season": {
           "games": 17,
-          "avgRank": 16.5,
-          "avgPerGame": 16.1
+          "avgRank": 16.4,
+          "avgPerGame": 16
         },
         "rest": {
-          "games": 6,
-          "avgRank": 17.7,
-          "avgPerGame": 16.5
+          "games": 5,
+          "avgRank": 15.6,
+          "avgPerGame": 15.9
         },
         "playoffs": {
           "games": 3,
@@ -774,26 +774,26 @@
           "avgPerGame": 15.6
         },
         "seasonEaseRank": 15,
-        "restEaseRank": 12
+        "restEaseRank": 19
       },
       "RB": {
         "season": {
           "games": 17,
-          "avgRank": 15.6,
+          "avgRank": 15.4,
           "avgPerGame": 21.8
         },
         "rest": {
-          "games": 6,
-          "avgRank": 13.3,
-          "avgPerGame": 21.1
+          "games": 5,
+          "avgRank": 13.6,
+          "avgPerGame": 21.2
         },
         "playoffs": {
           "games": 3,
           "avgRank": 14.7,
           "avgPerGame": 21.6
         },
-        "seasonEaseRank": 20,
-        "restEaseRank": 27
+        "seasonEaseRank": 22,
+        "restEaseRank": 26
       },
       "WR": {
         "season": {
@@ -802,54 +802,54 @@
           "avgPerGame": 30.1
         },
         "rest": {
-          "games": 6,
+          "games": 5,
           "avgRank": 13.8,
-          "avgPerGame": 30.7
+          "avgPerGame": 30.5
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 16,
+          "avgRank": 16.3,
           "avgPerGame": 31.2
         },
         "seasonEaseRank": 29,
-        "restEaseRank": 23
+        "restEaseRank": 25
       },
       "TE": {
         "season": {
           "games": 17,
-          "avgRank": 17.2,
+          "avgRank": 17.1,
           "avgPerGame": 13.3
         },
         "rest": {
-          "games": 6,
-          "avgRank": 15.7,
-          "avgPerGame": 12.8
+          "games": 5,
+          "avgRank": 15,
+          "avgPerGame": 12.7
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 14.7,
+          "avgRank": 14.3,
           "avgPerGame": 12.6
         },
-        "seasonEaseRank": 13,
-        "restEaseRank": 17
+        "seasonEaseRank": 14,
+        "restEaseRank": 22
       }
     },
     "LAR": {
       "QB": {
         "season": {
           "games": 17,
-          "avgRank": 16.4,
-          "avgPerGame": 16.2
+          "avgRank": 16.2,
+          "avgPerGame": 16.1
         },
         "rest": {
-          "games": 6,
-          "avgRank": 9.8,
-          "avgPerGame": 14.1
+          "games": 5,
+          "avgRank": 10.8,
+          "avgPerGame": 14.3
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 13,
-          "avgPerGame": 15.1
+          "avgRank": 12.3,
+          "avgPerGame": 14.6
         },
         "seasonEaseRank": 16,
         "restEaseRank": 31
@@ -861,17 +861,17 @@
           "avgPerGame": 21.8
         },
         "rest": {
-          "games": 6,
-          "avgRank": 9.7,
-          "avgPerGame": 20.3
+          "games": 5,
+          "avgRank": 10.6,
+          "avgPerGame": 20.5
         },
         "playoffs": {
           "games": 3,
           "avgRank": 13.3,
-          "avgPerGame": 21.4
+          "avgPerGame": 21.5
         },
-        "seasonEaseRank": 21,
-        "restEaseRank": 31
+        "seasonEaseRank": 20,
+        "restEaseRank": 30
       },
       "WR": {
         "season": {
@@ -880,53 +880,53 @@
           "avgPerGame": 31.1
         },
         "rest": {
-          "games": 6,
-          "avgRank": 12.7,
-          "avgPerGame": 28.5
-        },
-        "playoffs": {
-          "games": 3,
-          "avgRank": 15.7,
-          "avgPerGame": 31.1
-        },
-        "seasonEaseRank": 18,
-        "restEaseRank": 28
-      },
-      "TE": {
-        "season": {
-          "games": 17,
-          "avgRank": 18.5,
-          "avgPerGame": 13.5
-        },
-        "rest": {
-          "games": 6,
-          "avgRank": 16.2,
-          "avgPerGame": 12.8
+          "games": 5,
+          "avgRank": 14.8,
+          "avgPerGame": 29.8
         },
         "playoffs": {
           "games": 3,
           "avgRank": 15.3,
-          "avgPerGame": 12.4
+          "avgPerGame": 30.7
         },
-        "seasonEaseRank": 5,
-        "restEaseRank": 16
+        "seasonEaseRank": 18,
+        "restEaseRank": 22
+      },
+      "TE": {
+        "season": {
+          "games": 17,
+          "avgRank": 18.3,
+          "avgPerGame": 13.5
+        },
+        "rest": {
+          "games": 5,
+          "avgRank": 13.4,
+          "avgPerGame": 12.2
+        },
+        "playoffs": {
+          "games": 3,
+          "avgRank": 15,
+          "avgPerGame": 12.5
+        },
+        "seasonEaseRank": 6,
+        "restEaseRank": 25
       }
     },
     "CHI": {
       "QB": {
         "season": {
           "games": 17,
-          "avgRank": 13.8,
+          "avgRank": 13.9,
           "avgPerGame": 15.4
         },
         "rest": {
-          "games": 6,
-          "avgRank": 12,
-          "avgPerGame": 15
+          "games": 5,
+          "avgRank": 12.6,
+          "avgPerGame": 14.9
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 15,
+          "avgRank": 15.3,
           "avgPerGame": 15.8
         },
         "seasonEaseRank": 28,
@@ -935,21 +935,21 @@
       "RB": {
         "season": {
           "games": 17,
-          "avgRank": 18,
-          "avgPerGame": 22.6
+          "avgRank": 17.7,
+          "avgPerGame": 22.5
         },
         "rest": {
-          "games": 6,
-          "avgRank": 16.2,
-          "avgPerGame": 21.8
+          "games": 5,
+          "avgRank": 19,
+          "avgPerGame": 22.7
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 22,
+          "avgRank": 21.7,
           "avgPerGame": 23.4
         },
-        "seasonEaseRank": 8,
-        "restEaseRank": 16
+        "seasonEaseRank": 9,
+        "restEaseRank": 6
       },
       "WR": {
         "season": {
@@ -958,9 +958,9 @@
           "avgPerGame": 31.6
         },
         "rest": {
-          "games": 6,
-          "avgRank": 15,
-          "avgPerGame": 31.2
+          "games": 5,
+          "avgRank": 12.4,
+          "avgPerGame": 30.4
         },
         "playoffs": {
           "games": 3,
@@ -968,7 +968,7 @@
           "avgPerGame": 32.1
         },
         "seasonEaseRank": 17,
-        "restEaseRank": 20
+        "restEaseRank": 28
       },
       "TE": {
         "season": {
@@ -977,9 +977,9 @@
           "avgPerGame": 12.8
         },
         "rest": {
-          "games": 6,
-          "avgRank": 14.3,
-          "avgPerGame": 12.9
+          "games": 5,
+          "avgRank": 17.2,
+          "avgPerGame": 13.5
         },
         "playoffs": {
           "games": 3,
@@ -987,7 +987,7 @@
           "avgPerGame": 14.1
         },
         "seasonEaseRank": 27,
-        "restEaseRank": 21
+        "restEaseRank": 14
       }
     },
     "CAR": {
@@ -995,12 +995,12 @@
         "season": {
           "games": 17,
           "avgRank": 14.4,
-          "avgPerGame": 15.6
+          "avgPerGame": 15.5
         },
         "rest": {
-          "games": 6,
-          "avgRank": 11.3,
-          "avgPerGame": 14.5
+          "games": 5,
+          "avgRank": 13.4,
+          "avgPerGame": 15.2
         },
         "playoffs": {
           "games": 3,
@@ -1008,77 +1008,77 @@
           "avgPerGame": 13.6
         },
         "seasonEaseRank": 26,
-        "restEaseRank": 29
+        "restEaseRank": 27
       },
       "RB": {
         "season": {
           "games": 17,
-          "avgRank": 16.2,
+          "avgRank": 16,
           "avgPerGame": 22
         },
         "rest": {
-          "games": 6,
-          "avgRank": 16.2,
-          "avgPerGame": 22
+          "games": 5,
+          "avgRank": 17.8,
+          "avgPerGame": 22.5
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 11.3,
-          "avgPerGame": 20.5
+          "avgRank": 10.7,
+          "avgPerGame": 20.2
         },
-        "seasonEaseRank": 16,
-        "restEaseRank": 17
+        "seasonEaseRank": 19,
+        "restEaseRank": 11
       },
       "WR": {
         "season": {
           "games": 17,
-          "avgRank": 14.7,
-          "avgPerGame": 31
+          "avgRank": 14.8,
+          "avgPerGame": 31.1
         },
         "rest": {
-          "games": 6,
-          "avgRank": 10.8,
-          "avgPerGame": 29
+          "games": 5,
+          "avgRank": 12.4,
+          "avgPerGame": 29.6
         },
         "playoffs": {
           "games": 3,
           "avgRank": 8.3,
-          "avgPerGame": 27.7
+          "avgPerGame": 28
         },
-        "seasonEaseRank": 23,
-        "restEaseRank": 31
+        "seasonEaseRank": 22,
+        "restEaseRank": 29
       },
       "TE": {
         "season": {
           "games": 17,
-          "avgRank": 17.7,
-          "avgPerGame": 13.3
+          "avgRank": 17.6,
+          "avgPerGame": 13.2
         },
         "rest": {
-          "games": 6,
-          "avgRank": 14.7,
-          "avgPerGame": 12.4
+          "games": 5,
+          "avgRank": 15.8,
+          "avgPerGame": 12.7
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 13,
-          "avgPerGame": 12.1
+          "avgRank": 12.3,
+          "avgPerGame": 12
         },
         "seasonEaseRank": 8,
-        "restEaseRank": 20
+        "restEaseRank": 18
       }
     },
     "TB": {
       "QB": {
         "season": {
           "games": 17,
-          "avgRank": 15.6,
+          "avgRank": 15.5,
           "avgPerGame": 16.2
         },
         "rest": {
-          "games": 6,
-          "avgRank": 17.3,
-          "avgPerGame": 16.7
+          "games": 5,
+          "avgRank": 18.4,
+          "avgPerGame": 16.8
         },
         "playoffs": {
           "games": 3,
@@ -1086,37 +1086,37 @@
           "avgPerGame": 16.3
         },
         "seasonEaseRank": 19,
-        "restEaseRank": 16
+        "restEaseRank": 10
       },
       "RB": {
         "season": {
           "games": 17,
           "avgRank": 20.5,
-          "avgPerGame": 23.6
+          "avgPerGame": 23.7
         },
         "rest": {
-          "games": 6,
-          "avgRank": 20.7,
-          "avgPerGame": 23.5
+          "games": 5,
+          "avgRank": 19.4,
+          "avgPerGame": 23.1
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 20,
+          "avgRank": 19.7,
           "avgPerGame": 23.2
         },
         "seasonEaseRank": 1,
-        "restEaseRank": 4
+        "restEaseRank": 5
       },
       "WR": {
         "season": {
           "games": 17,
-          "avgRank": 17.1,
-          "avgPerGame": 32.1
+          "avgRank": 17,
+          "avgPerGame": 31.9
         },
         "rest": {
-          "games": 6,
-          "avgRank": 15.3,
-          "avgPerGame": 31.2
+          "games": 5,
+          "avgRank": 15,
+          "avgPerGame": 31
         },
         "playoffs": {
           "games": 3,
@@ -1124,7 +1124,7 @@
           "avgPerGame": 30.4
         },
         "seasonEaseRank": 15,
-        "restEaseRank": 17
+        "restEaseRank": 21
       },
       "TE": {
         "season": {
@@ -1133,17 +1133,17 @@
           "avgPerGame": 12.8
         },
         "rest": {
-          "games": 6,
-          "avgRank": 17.7,
-          "avgPerGame": 13
+          "games": 5,
+          "avgRank": 18.8,
+          "avgPerGame": 13.2
         },
         "playoffs": {
           "games": 3,
           "avgRank": 15.3,
           "avgPerGame": 12.5
         },
-        "seasonEaseRank": 23,
-        "restEaseRank": 13
+        "seasonEaseRank": 24,
+        "restEaseRank": 9
       }
     },
     "CIN": {
@@ -1154,9 +1154,9 @@
           "avgPerGame": 15.9
         },
         "rest": {
-          "games": 6,
-          "avgRank": 12.8,
-          "avgPerGame": 15.3
+          "games": 5,
+          "avgRank": 13.8,
+          "avgPerGame": 15.5
         },
         "playoffs": {
           "games": 3,
@@ -1164,7 +1164,7 @@
           "avgPerGame": 17.4
         },
         "seasonEaseRank": 24,
-        "restEaseRank": 26
+        "restEaseRank": 25
       },
       "RB": {
         "season": {
@@ -1173,17 +1173,17 @@
           "avgPerGame": 21.7
         },
         "rest": {
-          "games": 6,
-          "avgRank": 13.8,
-          "avgPerGame": 21.9
+          "games": 5,
+          "avgRank": 15.4,
+          "avgPerGame": 22.3
         },
         "playoffs": {
           "games": 3,
           "avgRank": 21.7,
           "avgPerGame": 24.4
         },
-        "seasonEaseRank": 25,
-        "restEaseRank": 26
+        "seasonEaseRank": 26,
+        "restEaseRank": 22
       },
       "WR": {
         "season": {
@@ -1192,9 +1192,9 @@
           "avgPerGame": 31.9
         },
         "rest": {
-          "games": 6,
-          "avgRank": 14,
-          "avgPerGame": 30.4
+          "games": 5,
+          "avgRank": 15.2,
+          "avgPerGame": 30.5
         },
         "playoffs": {
           "games": 3,
@@ -1202,17 +1202,17 @@
           "avgPerGame": 33.6
         },
         "seasonEaseRank": 16,
-        "restEaseRank": 22
+        "restEaseRank": 20
       },
       "TE": {
         "season": {
           "games": 17,
-          "avgRank": 18.2,
+          "avgRank": 18.3,
           "avgPerGame": 13.4
         },
         "rest": {
-          "games": 6,
-          "avgRank": 20.3,
+          "games": 5,
+          "avgRank": 20.2,
           "avgPerGame": 13.8
         },
         "playoffs": {
@@ -1221,20 +1221,20 @@
           "avgPerGame": 13.1
         },
         "seasonEaseRank": 7,
-        "restEaseRank": 6
+        "restEaseRank": 7
       }
     },
     "NO": {
       "QB": {
         "season": {
           "games": 17,
-          "avgRank": 15.7,
+          "avgRank": 15.8,
           "avgPerGame": 16
         },
         "rest": {
-          "games": 6,
-          "avgRank": 13,
-          "avgPerGame": 15.2
+          "games": 5,
+          "avgRank": 14.4,
+          "avgPerGame": 15.7
         },
         "playoffs": {
           "games": 3,
@@ -1242,26 +1242,26 @@
           "avgPerGame": 16.5
         },
         "seasonEaseRank": 18,
-        "restEaseRank": 24
+        "restEaseRank": 23
       },
       "RB": {
         "season": {
           "games": 17,
-          "avgRank": 17.8,
+          "avgRank": 17.7,
           "avgPerGame": 22.8
         },
         "rest": {
-          "games": 6,
-          "avgRank": 20.2,
-          "avgPerGame": 23.7
+          "games": 5,
+          "avgRank": 17.8,
+          "avgPerGame": 23.1
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 18.3,
+          "avgRank": 18,
           "avgPerGame": 22.6
         },
         "seasonEaseRank": 10,
-        "restEaseRank": 5
+        "restEaseRank": 12
       },
       "WR": {
         "season": {
@@ -1270,8 +1270,8 @@
           "avgPerGame": 32
         },
         "rest": {
-          "games": 6,
-          "avgRank": 19.3,
+          "games": 5,
+          "avgRank": 19.2,
           "avgPerGame": 32.7
         },
         "playoffs": {
@@ -1289,17 +1289,17 @@
           "avgPerGame": 13.5
         },
         "rest": {
-          "games": 6,
-          "avgRank": 19,
-          "avgPerGame": 13.4
+          "games": 5,
+          "avgRank": 22.2,
+          "avgPerGame": 14
         },
         "playoffs": {
           "games": 3,
           "avgRank": 23.7,
           "avgPerGame": 14.3
         },
-        "seasonEaseRank": 6,
-        "restEaseRank": 8
+        "seasonEaseRank": 5,
+        "restEaseRank": 4
       }
     },
     "DET": {
@@ -1310,9 +1310,9 @@
           "avgPerGame": 15.8
         },
         "rest": {
-          "games": 6,
-          "avgRank": 17.5,
-          "avgPerGame": 16.3
+          "games": 5,
+          "avgRank": 16.8,
+          "avgPerGame": 16
         },
         "playoffs": {
           "games": 3,
@@ -1320,18 +1320,18 @@
           "avgPerGame": 15.5
         },
         "seasonEaseRank": 23,
-        "restEaseRank": 15
+        "restEaseRank": 16
       },
       "RB": {
         "season": {
           "games": 17,
-          "avgRank": 20,
+          "avgRank": 19.8,
           "avgPerGame": 23.2
         },
         "rest": {
-          "games": 6,
-          "avgRank": 19.3,
-          "avgPerGame": 22.8
+          "games": 5,
+          "avgRank": 17,
+          "avgPerGame": 22.2
         },
         "playoffs": {
           "games": 3,
@@ -1339,7 +1339,7 @@
           "avgPerGame": 20.5
         },
         "seasonEaseRank": 3,
-        "restEaseRank": 8
+        "restEaseRank": 14
       },
       "WR": {
         "season": {
@@ -1348,9 +1348,9 @@
           "avgPerGame": 31.7
         },
         "rest": {
-          "games": 6,
-          "avgRank": 17.7,
-          "avgPerGame": 32.8
+          "games": 5,
+          "avgRank": 16.2,
+          "avgPerGame": 32.6
         },
         "playoffs": {
           "games": 3,
@@ -1358,22 +1358,22 @@
           "avgPerGame": 29.5
         },
         "seasonEaseRank": 20,
-        "restEaseRank": 13
+        "restEaseRank": 18
       },
       "TE": {
         "season": {
           "games": 17,
-          "avgRank": 14.1,
+          "avgRank": 14.2,
           "avgPerGame": 12.4
         },
         "rest": {
-          "games": 6,
-          "avgRank": 10.7,
-          "avgPerGame": 11.7
+          "games": 5,
+          "avgRank": 9.6,
+          "avgPerGame": 11.5
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 10.3,
+          "avgRank": 10.7,
           "avgPerGame": 11.7
         },
         "seasonEaseRank": 30,
@@ -1384,13 +1384,13 @@
       "QB": {
         "season": {
           "games": 17,
-          "avgRank": 15.4,
+          "avgRank": 15.5,
           "avgPerGame": 16.1
         },
         "rest": {
-          "games": 6,
-          "avgRank": 15.2,
-          "avgPerGame": 16.2
+          "games": 5,
+          "avgRank": 14.6,
+          "avgPerGame": 16
         },
         "playoffs": {
           "games": 3,
@@ -1407,17 +1407,17 @@
           "avgPerGame": 22.4
         },
         "rest": {
-          "games": 6,
-          "avgRank": 22.5,
-          "avgPerGame": 23.6
+          "games": 5,
+          "avgRank": 23.2,
+          "avgPerGame": 23.9
         },
         "playoffs": {
           "games": 3,
           "avgRank": 20.7,
           "avgPerGame": 23
         },
-        "seasonEaseRank": 9,
-        "restEaseRank": 2
+        "seasonEaseRank": 7,
+        "restEaseRank": 1
       },
       "WR": {
         "season": {
@@ -1426,9 +1426,9 @@
           "avgPerGame": 30.6
         },
         "rest": {
-          "games": 6,
-          "avgRank": 13,
-          "avgPerGame": 30.7
+          "games": 5,
+          "avgRank": 9.8,
+          "avgPerGame": 29.5
         },
         "playoffs": {
           "games": 3,
@@ -1436,18 +1436,18 @@
           "avgPerGame": 29
         },
         "seasonEaseRank": 28,
-        "restEaseRank": 26
+        "restEaseRank": 31
       },
       "TE": {
         "season": {
           "games": 17,
-          "avgRank": 16.3,
+          "avgRank": 16.4,
           "avgPerGame": 13.1
         },
         "rest": {
-          "games": 6,
-          "avgRank": 14.3,
-          "avgPerGame": 12.5
+          "games": 5,
+          "avgRank": 16.8,
+          "avgPerGame": 13
         },
         "playoffs": {
           "games": 3,
@@ -1455,7 +1455,7 @@
           "avgPerGame": 13.7
         },
         "seasonEaseRank": 19,
-        "restEaseRank": 22
+        "restEaseRank": 16
       }
     },
     "HOU": {
@@ -1463,12 +1463,12 @@
         "season": {
           "games": 17,
           "avgRank": 19,
-          "avgPerGame": 17.1
+          "avgPerGame": 17
         },
         "rest": {
-          "games": 6,
-          "avgRank": 17.2,
-          "avgPerGame": 16.4
+          "games": 5,
+          "avgRank": 20,
+          "avgPerGame": 17.2
         },
         "playoffs": {
           "games": 3,
@@ -1476,45 +1476,45 @@
           "avgPerGame": 15.8
         },
         "seasonEaseRank": 7,
-        "restEaseRank": 17
+        "restEaseRank": 4
       },
       "RB": {
         "season": {
           "games": 17,
-          "avgRank": 16.1,
+          "avgRank": 16.2,
           "avgPerGame": 21.8
         },
         "rest": {
-          "games": 6,
-          "avgRank": 15.2,
+          "games": 5,
+          "avgRank": 15,
           "avgPerGame": 21.5
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 15.3,
+          "avgRank": 15,
           "avgPerGame": 21.5
         },
-        "seasonEaseRank": 18,
-        "restEaseRank": 21
+        "seasonEaseRank": 17,
+        "restEaseRank": 23
       },
       "WR": {
         "season": {
           "games": 17,
           "avgRank": 20.6,
-          "avgPerGame": 34.2
+          "avgPerGame": 34.1
         },
         "rest": {
-          "games": 6,
-          "avgRank": 23.2,
-          "avgPerGame": 35.3
+          "games": 5,
+          "avgRank": 26,
+          "avgPerGame": 36.3
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 26,
+          "avgRank": 26.3,
           "avgPerGame": 35.7
         },
         "seasonEaseRank": 1,
-        "restEaseRank": 3
+        "restEaseRank": 2
       },
       "TE": {
         "season": {
@@ -1523,9 +1523,9 @@
           "avgPerGame": 12.5
         },
         "rest": {
-          "games": 6,
-          "avgRank": 10.5,
-          "avgPerGame": 12.2
+          "games": 5,
+          "avgRank": 10.6,
+          "avgPerGame": 12.3
         },
         "playoffs": {
           "games": 3,
@@ -1533,7 +1533,7 @@
           "avgPerGame": 10.1
         },
         "seasonEaseRank": 31,
-        "restEaseRank": 30
+        "restEaseRank": 28
       }
     },
     "BAL": {
@@ -1541,7 +1541,7 @@
         "season": {
           "games": 17,
           "avgRank": 14.8,
-          "avgPerGame": 16.1
+          "avgPerGame": 16
         },
         "rest": {
           "games": 5,
@@ -1559,27 +1559,27 @@
       "RB": {
         "season": {
           "games": 17,
-          "avgRank": 17.1,
-          "avgPerGame": 22.3
+          "avgRank": 17.3,
+          "avgPerGame": 22.4
         },
         "rest": {
           "games": 5,
-          "avgRank": 10.2,
+          "avgRank": 10.4,
           "avgPerGame": 20.2
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 11,
+          "avgRank": 11.3,
           "avgPerGame": 20.5
         },
         "seasonEaseRank": 12,
-        "restEaseRank": 30
+        "restEaseRank": 31
       },
       "WR": {
         "season": {
           "games": 17,
           "avgRank": 17.4,
-          "avgPerGame": 32.7
+          "avgPerGame": 32.6
         },
         "rest": {
           "games": 5,
@@ -1597,8 +1597,8 @@
       "TE": {
         "season": {
           "games": 17,
-          "avgRank": 15.5,
-          "avgPerGame": 12.6
+          "avgRank": 15.6,
+          "avgPerGame": 12.7
         },
         "rest": {
           "games": 5,
@@ -1611,7 +1611,7 @@
           "avgPerGame": 13
         },
         "seasonEaseRank": 22,
-        "restEaseRank": 14
+        "restEaseRank": 13
       }
     },
     "IND": {
@@ -1623,31 +1623,31 @@
         },
         "rest": {
           "games": 5,
-          "avgRank": 19,
+          "avgRank": 19.2,
           "avgPerGame": 17.3
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 19.3,
+          "avgRank": 19.7,
           "avgPerGame": 17.3
         },
         "seasonEaseRank": 10,
-        "restEaseRank": 6
+        "restEaseRank": 9
       },
       "RB": {
         "season": {
           "games": 17,
-          "avgRank": 12.4,
-          "avgPerGame": 20.7
+          "avgRank": 12.6,
+          "avgPerGame": 20.8
         },
         "rest": {
           "games": 5,
-          "avgRank": 10.8,
+          "avgRank": 11,
           "avgPerGame": 20.2
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 13,
+          "avgRank": 13.3,
           "avgPerGame": 21
         },
         "seasonEaseRank": 31,
@@ -1657,11 +1657,11 @@
         "season": {
           "games": 17,
           "avgRank": 18.9,
-          "avgPerGame": 33.2
+          "avgPerGame": 33.1
         },
         "rest": {
           "games": 5,
-          "avgRank": 22.2,
+          "avgRank": 22.4,
           "avgPerGame": 35.3
         },
         "playoffs": {
@@ -1670,12 +1670,12 @@
           "avgPerGame": 34
         },
         "seasonEaseRank": 9,
-        "restEaseRank": 4
+        "restEaseRank": 3
       },
       "TE": {
         "season": {
           "games": 17,
-          "avgRank": 14.2,
+          "avgRank": 14.4,
           "avgPerGame": 12.6
         },
         "rest": {
@@ -1688,7 +1688,7 @@
           "avgRank": 18,
           "avgPerGame": 13.4
         },
-        "seasonEaseRank": 29,
+        "seasonEaseRank": 28,
         "restEaseRank": 27
       }
     },
@@ -1700,9 +1700,9 @@
           "avgPerGame": 16.8
         },
         "rest": {
-          "games": 6,
-          "avgRank": 22.5,
-          "avgPerGame": 17.9
+          "games": 5,
+          "avgRank": 23.2,
+          "avgPerGame": 18
         },
         "playoffs": {
           "games": 3,
@@ -1719,9 +1719,9 @@
           "avgPerGame": 22.2
         },
         "rest": {
-          "games": 6,
-          "avgRank": 16.2,
-          "avgPerGame": 22
+          "games": 5,
+          "avgRank": 17,
+          "avgPerGame": 22.3
         },
         "playoffs": {
           "games": 3,
@@ -1729,7 +1729,7 @@
           "avgPerGame": 21.5
         },
         "seasonEaseRank": 13,
-        "restEaseRank": 18
+        "restEaseRank": 15
       },
       "WR": {
         "season": {
@@ -1738,9 +1738,9 @@
           "avgPerGame": 32.6
         },
         "rest": {
-          "games": 6,
-          "avgRank": 17.7,
-          "avgPerGame": 32.1
+          "games": 5,
+          "avgRank": 18.6,
+          "avgPerGame": 32.4
         },
         "playoffs": {
           "games": 3,
@@ -1748,26 +1748,26 @@
           "avgPerGame": 32.4
         },
         "seasonEaseRank": 10,
-        "restEaseRank": 14
+        "restEaseRank": 10
       },
       "TE": {
         "season": {
           "games": 17,
-          "avgRank": 17.4,
+          "avgRank": 17.5,
           "avgPerGame": 13.1
         },
         "rest": {
-          "games": 6,
-          "avgRank": 19,
-          "avgPerGame": 13.4
+          "games": 5,
+          "avgRank": 18.8,
+          "avgPerGame": 13.3
         },
         "playoffs": {
           "games": 3,
           "avgRank": 19,
           "avgPerGame": 13.4
         },
-        "seasonEaseRank": 12,
-        "restEaseRank": 9
+        "seasonEaseRank": 9,
+        "restEaseRank": 10
       }
     },
     "JAX": {
@@ -1775,109 +1775,109 @@
         "season": {
           "games": 17,
           "avgRank": 20.7,
-          "avgPerGame": 17.6
+          "avgPerGame": 17.5
         },
         "rest": {
-          "games": 6,
-          "avgRank": 19.3,
-          "avgPerGame": 17.2
+          "games": 5,
+          "avgRank": 19.4,
+          "avgPerGame": 17.1
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 23.7,
-          "avgPerGame": 18.7
+          "avgRank": 23,
+          "avgPerGame": 18.3
         },
         "seasonEaseRank": 2,
-        "restEaseRank": 5
+        "restEaseRank": 8
       },
       "RB": {
         "season": {
           "games": 17,
-          "avgRank": 16.2,
+          "avgRank": 16.4,
           "avgPerGame": 21.8
         },
         "rest": {
-          "games": 6,
-          "avgRank": 17.7,
-          "avgPerGame": 22.2
+          "games": 5,
+          "avgRank": 18.2,
+          "avgPerGame": 22.5
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 17,
-          "avgPerGame": 22.2
+          "avgRank": 17.7,
+          "avgPerGame": 22.6
         },
-        "seasonEaseRank": 17,
-        "restEaseRank": 11
+        "seasonEaseRank": 16,
+        "restEaseRank": 9
       },
       "WR": {
         "season": {
           "games": 17,
           "avgRank": 19.8,
-          "avgPerGame": 34
+          "avgPerGame": 33.8
         },
         "rest": {
-          "games": 6,
-          "avgRank": 18.3,
-          "avgPerGame": 33.2
+          "games": 5,
+          "avgRank": 19.6,
+          "avgPerGame": 33.3
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 23.7,
-          "avgPerGame": 35.3
+          "avgRank": 23.3,
+          "avgPerGame": 34.6
         },
         "seasonEaseRank": 4,
-        "restEaseRank": 12
+        "restEaseRank": 6
       },
       "TE": {
         "season": {
           "games": 17,
-          "avgRank": 14.7,
+          "avgRank": 14.9,
           "avgPerGame": 12.7
         },
         "rest": {
-          "games": 6,
-          "avgRank": 13.7,
-          "avgPerGame": 12.7
+          "games": 5,
+          "avgRank": 15.6,
+          "avgPerGame": 13.2
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 16.7,
-          "avgPerGame": 13.8
+          "avgRank": 17.3,
+          "avgPerGame": 13.9
         },
-        "seasonEaseRank": 26,
-        "restEaseRank": 24
+        "seasonEaseRank": 25,
+        "restEaseRank": 19
       }
     },
     "ATL": {
       "QB": {
         "season": {
           "games": 17,
-          "avgRank": 13.1,
+          "avgRank": 13.2,
           "avgPerGame": 15.3
         },
         "rest": {
-          "games": 6,
-          "avgRank": 16.5,
-          "avgPerGame": 16.5
+          "games": 5,
+          "avgRank": 13.8,
+          "avgPerGame": 15.8
         },
         "playoffs": {
           "games": 3,
           "avgRank": 16.7,
           "avgPerGame": 16.1
         },
-        "seasonEaseRank": 31,
-        "restEaseRank": 19
+        "seasonEaseRank": 30,
+        "restEaseRank": 26
       },
       "RB": {
         "season": {
           "games": 17,
-          "avgRank": 15.1,
+          "avgRank": 15.2,
           "avgPerGame": 22
         },
         "rest": {
-          "games": 6,
-          "avgRank": 15.8,
-          "avgPerGame": 22.4
+          "games": 5,
+          "avgRank": 16,
+          "avgPerGame": 22.6
         },
         "playoffs": {
           "games": 3,
@@ -1894,9 +1894,9 @@
           "avgPerGame": 31.1
         },
         "rest": {
-          "games": 6,
-          "avgRank": 17.2,
-          "avgPerGame": 32.1
+          "games": 5,
+          "avgRank": 16,
+          "avgPerGame": 31.8
         },
         "playoffs": {
           "games": 3,
@@ -1904,18 +1904,18 @@
           "avgPerGame": 31.5
         },
         "seasonEaseRank": 19,
-        "restEaseRank": 15
+        "restEaseRank": 19
       },
       "TE": {
         "season": {
           "games": 17,
-          "avgRank": 19.1,
+          "avgRank": 19.2,
           "avgPerGame": 13.8
         },
         "rest": {
-          "games": 6,
-          "avgRank": 24.8,
-          "avgPerGame": 15.6
+          "games": 5,
+          "avgRank": 23.4,
+          "avgPerGame": 14.9
         },
         "playoffs": {
           "games": 3,
@@ -1934,28 +1934,28 @@
           "avgPerGame": 16.8
         },
         "rest": {
-          "games": 6,
-          "avgRank": 18.7,
-          "avgPerGame": 17.4
+          "games": 5,
+          "avgRank": 19.8,
+          "avgPerGame": 17.6
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 21.7,
+          "avgRank": 22,
           "avgPerGame": 18.2
         },
         "seasonEaseRank": 11,
-        "restEaseRank": 9
+        "restEaseRank": 5
       },
       "RB": {
         "season": {
           "games": 17,
-          "avgRank": 15.2,
+          "avgRank": 15.3,
           "avgPerGame": 21.8
         },
         "rest": {
-          "games": 6,
-          "avgRank": 14.5,
-          "avgPerGame": 21.8
+          "games": 5,
+          "avgRank": 14.8,
+          "avgPerGame": 22
         },
         "playoffs": {
           "games": 3,
@@ -1963,18 +1963,18 @@
           "avgPerGame": 24.2
         },
         "seasonEaseRank": 23,
-        "restEaseRank": 23
+        "restEaseRank": 25
       },
       "WR": {
         "season": {
           "games": 17,
-          "avgRank": 19.3,
+          "avgRank": 19.4,
           "avgPerGame": 33.2
         },
         "rest": {
-          "games": 6,
-          "avgRank": 25.3,
-          "avgPerGame": 35.2
+          "games": 5,
+          "avgRank": 26.2,
+          "avgPerGame": 35.6
         },
         "playoffs": {
           "games": 3,
@@ -1987,28 +1987,28 @@
       "TE": {
         "season": {
           "games": 17,
-          "avgRank": 16.7,
+          "avgRank": 16.8,
           "avgPerGame": 12.9
         },
         "rest": {
-          "games": 6,
-          "avgRank": 13.7,
-          "avgPerGame": 12.3
+          "games": 5,
+          "avgRank": 14.8,
+          "avgPerGame": 12.6
         },
         "playoffs": {
           "games": 3,
           "avgRank": 16.7,
           "avgPerGame": 13.1
         },
-        "seasonEaseRank": 16,
-        "restEaseRank": 25
+        "seasonEaseRank": 15,
+        "restEaseRank": 23
       }
     },
     "NYJ": {
       "QB": {
         "season": {
           "games": 17,
-          "avgRank": 15.4,
+          "avgRank": 15.5,
           "avgPerGame": 16
         },
         "rest": {
@@ -2022,7 +2022,7 @@
           "avgPerGame": 15.6
         },
         "seasonEaseRank": 21,
-        "restEaseRank": 23
+        "restEaseRank": 24
       },
       "RB": {
         "season": {
@@ -2041,7 +2041,7 @@
           "avgPerGame": 21.4
         },
         "seasonEaseRank": 5,
-        "restEaseRank": 13
+        "restEaseRank": 16
       },
       "WR": {
         "season": {
@@ -2059,8 +2059,8 @@
           "avgRank": 16,
           "avgPerGame": 32
         },
-        "seasonEaseRank": 22,
-        "restEaseRank": 29
+        "seasonEaseRank": 23,
+        "restEaseRank": 27
       },
       "TE": {
         "season": {
@@ -2070,15 +2070,15 @@
         },
         "rest": {
           "games": 5,
-          "avgRank": 17,
+          "avgRank": 17.2,
           "avgPerGame": 13.1
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 12.3,
+          "avgRank": 12.7,
           "avgPerGame": 12.2
         },
-        "seasonEaseRank": 9,
+        "seasonEaseRank": 10,
         "restEaseRank": 15
       }
     },
@@ -2090,9 +2090,9 @@
           "avgPerGame": 17.4
         },
         "rest": {
-          "games": 6,
-          "avgRank": 20.5,
-          "avgPerGame": 17.4
+          "games": 5,
+          "avgRank": 19.8,
+          "avgPerGame": 17.2
         },
         "playoffs": {
           "games": 3,
@@ -2100,37 +2100,37 @@
           "avgPerGame": 16.5
         },
         "seasonEaseRank": 4,
-        "restEaseRank": 3
+        "restEaseRank": 6
       },
       "RB": {
         "season": {
           "games": 17,
-          "avgRank": 14.6,
-          "avgPerGame": 21.3
+          "avgRank": 14.8,
+          "avgPerGame": 21.4
         },
         "rest": {
-          "games": 6,
-          "avgRank": 17.2,
-          "avgPerGame": 22
+          "games": 5,
+          "avgRank": 18.8,
+          "avgPerGame": 22.4
         },
         "playoffs": {
           "games": 3,
           "avgRank": 21.7,
           "avgPerGame": 23.3
         },
-        "seasonEaseRank": 29,
-        "restEaseRank": 12
+        "seasonEaseRank": 28,
+        "restEaseRank": 7
       },
       "WR": {
         "season": {
           "games": 17,
           "avgRank": 19.6,
-          "avgPerGame": 33.1
+          "avgPerGame": 33
         },
         "rest": {
-          "games": 6,
+          "games": 5,
           "avgRank": 19.2,
-          "avgPerGame": 32.7
+          "avgPerGame": 32.6
         },
         "playoffs": {
           "games": 3,
@@ -2143,13 +2143,13 @@
       "TE": {
         "season": {
           "games": 17,
-          "avgRank": 16.1,
+          "avgRank": 16.2,
           "avgPerGame": 13.1
         },
         "rest": {
-          "games": 6,
-          "avgRank": 21.2,
-          "avgPerGame": 14.9
+          "games": 5,
+          "avgRank": 19.4,
+          "avgPerGame": 14
         },
         "playoffs": {
           "games": 3,
@@ -2157,20 +2157,20 @@
           "avgPerGame": 13.4
         },
         "seasonEaseRank": 20,
-        "restEaseRank": 5
+        "restEaseRank": 8
       }
     },
     "ARI": {
       "QB": {
         "season": {
           "games": 17,
-          "avgRank": 16.8,
-          "avgPerGame": 16.4
+          "avgRank": 16.7,
+          "avgPerGame": 16.3
         },
         "rest": {
-          "games": 5,
-          "avgRank": 21.8,
-          "avgPerGame": 18
+          "games": 4,
+          "avgRank": 20.5,
+          "avgPerGame": 17.7
         },
         "playoffs": {
           "games": 3,
@@ -2178,18 +2178,18 @@
           "avgPerGame": 18
         },
         "seasonEaseRank": 13,
-        "restEaseRank": 2
+        "restEaseRank": 3
       },
       "RB": {
         "season": {
           "games": 17,
           "avgRank": 14.2,
-          "avgPerGame": 21.4
+          "avgPerGame": 21.3
         },
         "rest": {
-          "games": 5,
-          "avgRank": 19.8,
-          "avgPerGame": 23
+          "games": 4,
+          "avgRank": 21.5,
+          "avgPerGame": 23.5
         },
         "playoffs": {
           "games": 3,
@@ -2197,7 +2197,7 @@
           "avgPerGame": 24.9
         },
         "seasonEaseRank": 30,
-        "restEaseRank": 6
+        "restEaseRank": 4
       },
       "WR": {
         "season": {
@@ -2206,9 +2206,9 @@
           "avgPerGame": 30.4
         },
         "rest": {
-          "games": 5,
-          "avgRank": 19.4,
-          "avgPerGame": 32.9
+          "games": 4,
+          "avgRank": 16.8,
+          "avgPerGame": 31.3
         },
         "playoffs": {
           "games": 3,
@@ -2216,26 +2216,26 @@
           "avgPerGame": 30.4
         },
         "seasonEaseRank": 26,
-        "restEaseRank": 6
+        "restEaseRank": 13
       },
       "TE": {
         "season": {
           "games": 17,
-          "avgRank": 17.5,
+          "avgRank": 17.3,
           "avgPerGame": 13.5
         },
         "rest": {
-          "games": 5,
-          "avgRank": 19.4,
-          "avgPerGame": 13.5
+          "games": 4,
+          "avgRank": 23,
+          "avgPerGame": 14.3
         },
         "playoffs": {
           "games": 3,
           "avgRank": 25.7,
           "avgPerGame": 14.9
         },
-        "seasonEaseRank": 10,
-        "restEaseRank": 7
+        "seasonEaseRank": 12,
+        "restEaseRank": 3
       }
     },
     "LAC": {
@@ -2246,9 +2246,9 @@
           "avgPerGame": 15.7
         },
         "rest": {
-          "games": 6,
-          "avgRank": 13,
-          "avgPerGame": 15.4
+          "games": 5,
+          "avgRank": 14.6,
+          "avgPerGame": 15.9
         },
         "playoffs": {
           "games": 3,
@@ -2256,7 +2256,7 @@
           "avgPerGame": 14.8
         },
         "seasonEaseRank": 27,
-        "restEaseRank": 25
+        "restEaseRank": 22
       },
       "RB": {
         "season": {
@@ -2265,17 +2265,17 @@
           "avgPerGame": 21.4
         },
         "rest": {
-          "games": 6,
-          "avgRank": 14.2,
-          "avgPerGame": 21.4
+          "games": 5,
+          "avgRank": 16.6,
+          "avgPerGame": 22
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 11.7,
+          "avgRank": 12,
           "avgPerGame": 20.8
         },
-        "seasonEaseRank": 26,
-        "restEaseRank": 24
+        "seasonEaseRank": 29,
+        "restEaseRank": 18
       },
       "WR": {
         "season": {
@@ -2284,9 +2284,9 @@
           "avgPerGame": 29.6
         },
         "rest": {
-          "games": 6,
-          "avgRank": 13,
-          "avgPerGame": 29.5
+          "games": 5,
+          "avgRank": 12.8,
+          "avgPerGame": 29.2
         },
         "playoffs": {
           "games": 3,
@@ -2294,17 +2294,17 @@
           "avgPerGame": 28.2
         },
         "seasonEaseRank": 30,
-        "restEaseRank": 27
+        "restEaseRank": 26
       },
       "TE": {
         "season": {
           "games": 17,
-          "avgRank": 20.7,
+          "avgRank": 20.6,
           "avgPerGame": 13.9
         },
         "rest": {
-          "games": 6,
-          "avgRank": 25.2,
+          "games": 5,
+          "avgRank": 25,
           "avgPerGame": 14.9
         },
         "playoffs": {
@@ -2320,13 +2320,13 @@
       "QB": {
         "season": {
           "games": 17,
-          "avgRank": 15.4,
+          "avgRank": 15.5,
           "avgPerGame": 16
         },
         "rest": {
-          "games": 6,
-          "avgRank": 12.5,
-          "avgPerGame": 15.6
+          "games": 5,
+          "avgRank": 12.4,
+          "avgPerGame": 15.4
         },
         "playoffs": {
           "games": 3,
@@ -2334,7 +2334,7 @@
           "avgPerGame": 14.4
         },
         "seasonEaseRank": 22,
-        "restEaseRank": 27
+        "restEaseRank": 29
       },
       "RB": {
         "season": {
@@ -2343,13 +2343,13 @@
           "avgPerGame": 22.3
         },
         "rest": {
-          "games": 6,
-          "avgRank": 21.8,
-          "avgPerGame": 23.4
+          "games": 5,
+          "avgRank": 22,
+          "avgPerGame": 23.6
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 25.3,
+          "avgRank": 25,
           "avgPerGame": 24.6
         },
         "seasonEaseRank": 6,
@@ -2362,9 +2362,9 @@
           "avgPerGame": 30.9
         },
         "rest": {
-          "games": 6,
-          "avgRank": 15.3,
-          "avgPerGame": 31.8
+          "games": 5,
+          "avgRank": 17.2,
+          "avgPerGame": 32.5
         },
         "playoffs": {
           "games": 3,
@@ -2372,7 +2372,7 @@
           "avgPerGame": 31.8
         },
         "seasonEaseRank": 24,
-        "restEaseRank": 18
+        "restEaseRank": 12
       },
       "TE": {
         "season": {
@@ -2381,38 +2381,38 @@
           "avgPerGame": 13.2
         },
         "rest": {
-          "games": 6,
-          "avgRank": 11.8,
-          "avgPerGame": 12
+          "games": 5,
+          "avgRank": 8.2,
+          "avgPerGame": 11.2
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 11.3,
+          "avgRank": 11,
           "avgPerGame": 11.7
         },
-        "seasonEaseRank": 17,
-        "restEaseRank": 28
+        "seasonEaseRank": 16,
+        "restEaseRank": 32
       }
     },
     "LV": {
       "QB": {
         "season": {
           "games": 17,
-          "avgRank": 13.6,
+          "avgRank": 13.7,
           "avgPerGame": 15.6
         },
         "rest": {
           "games": 5,
-          "avgRank": 17.6,
+          "avgRank": 17.8,
           "avgPerGame": 16.7
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 24.3,
+          "avgRank": 24.7,
           "avgPerGame": 18.7
         },
         "seasonEaseRank": 29,
-        "restEaseRank": 14
+        "restEaseRank": 12
       },
       "RB": {
         "season": {
@@ -2431,13 +2431,13 @@
           "avgPerGame": 22.8
         },
         "seasonEaseRank": 15,
-        "restEaseRank": 10
+        "restEaseRank": 8
       },
       "WR": {
         "season": {
           "games": 17,
           "avgRank": 11.6,
-          "avgPerGame": 29.6
+          "avgPerGame": 29.7
         },
         "rest": {
           "games": 5,
@@ -2450,17 +2450,17 @@
           "avgPerGame": 33.8
         },
         "seasonEaseRank": 31,
-        "restEaseRank": 21
+        "restEaseRank": 23
       },
       "TE": {
         "season": {
           "games": 17,
-          "avgRank": 18.7,
+          "avgRank": 18.5,
           "avgPerGame": 13.4
         },
         "rest": {
           "games": 5,
-          "avgRank": 21.8,
+          "avgRank": 21.6,
           "avgPerGame": 14.3
         },
         "playoffs": {
@@ -2469,7 +2469,7 @@
           "avgPerGame": 14.6
         },
         "seasonEaseRank": 3,
-        "restEaseRank": 3
+        "restEaseRank": 6
       }
     },
     "GB": {
@@ -2480,9 +2480,9 @@
           "avgPerGame": 16.2
         },
         "rest": {
-          "games": 6,
-          "avgRank": 17.7,
-          "avgPerGame": 17
+          "games": 5,
+          "avgRank": 17.4,
+          "avgPerGame": 16.9
         },
         "playoffs": {
           "games": 3,
@@ -2490,18 +2490,18 @@
           "avgPerGame": 16.6
         },
         "seasonEaseRank": 17,
-        "restEaseRank": 13
+        "restEaseRank": 14
       },
       "RB": {
         "season": {
           "games": 17,
           "avgRank": 17.6,
-          "avgPerGame": 22.4
+          "avgPerGame": 22.5
         },
         "rest": {
-          "games": 6,
-          "avgRank": 19.7,
-          "avgPerGame": 22.7
+          "games": 5,
+          "avgRank": 18,
+          "avgPerGame": 22.2
         },
         "playoffs": {
           "games": 3,
@@ -2509,18 +2509,18 @@
           "avgPerGame": 22.5
         },
         "seasonEaseRank": 11,
-        "restEaseRank": 7
+        "restEaseRank": 10
       },
       "WR": {
         "season": {
           "games": 17,
-          "avgRank": 15.2,
-          "avgPerGame": 31.5
+          "avgRank": 15.1,
+          "avgPerGame": 31.3
         },
         "rest": {
-          "games": 6,
-          "avgRank": 13.8,
-          "avgPerGame": 31
+          "games": 5,
+          "avgRank": 14.2,
+          "avgPerGame": 31.1
         },
         "playoffs": {
           "games": 3,
@@ -2533,53 +2533,53 @@
       "TE": {
         "season": {
           "games": 17,
-          "avgRank": 15.4,
+          "avgRank": 15.6,
           "avgPerGame": 13
         },
         "rest": {
-          "games": 6,
-          "avgRank": 19,
-          "avgPerGame": 13.8
+          "games": 5,
+          "avgRank": 18,
+          "avgPerGame": 13.7
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 12.7,
+          "avgRank": 13,
           "avgPerGame": 12.1
         },
-        "seasonEaseRank": 24,
-        "restEaseRank": 10
+        "seasonEaseRank": 23,
+        "restEaseRank": 12
       }
     },
     "MIN": {
       "QB": {
         "season": {
           "games": 17,
-          "avgRank": 17.2,
+          "avgRank": 17.3,
           "avgPerGame": 16.6
         },
         "rest": {
-          "games": 6,
-          "avgRank": 20.3,
-          "avgPerGame": 17.7
+          "games": 5,
+          "avgRank": 22.4,
+          "avgPerGame": 18
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 25.3,
+          "avgRank": 25.7,
           "avgPerGame": 18.8
         },
         "seasonEaseRank": 12,
-        "restEaseRank": 4
+        "restEaseRank": 2
       },
       "RB": {
         "season": {
           "games": 17,
-          "avgRank": 20.3,
+          "avgRank": 20.2,
           "avgPerGame": 23.2
         },
         "rest": {
-          "games": 6,
-          "avgRank": 19.3,
-          "avgPerGame": 23.1
+          "games": 5,
+          "avgRank": 16.8,
+          "avgPerGame": 21.9
         },
         "playoffs": {
           "games": 3,
@@ -2587,7 +2587,7 @@
           "avgPerGame": 21.8
         },
         "seasonEaseRank": 2,
-        "restEaseRank": 9
+        "restEaseRank": 17
       },
       "WR": {
         "season": {
@@ -2596,9 +2596,9 @@
           "avgPerGame": 32.1
         },
         "rest": {
-          "games": 6,
-          "avgRank": 19,
-          "avgPerGame": 32.7
+          "games": 5,
+          "avgRank": 17.4,
+          "avgPerGame": 32.2
         },
         "playoffs": {
           "games": 3,
@@ -2606,7 +2606,7 @@
           "avgPerGame": 31.3
         },
         "seasonEaseRank": 12,
-        "restEaseRank": 9
+        "restEaseRank": 11
       },
       "TE": {
         "season": {
@@ -2615,30 +2615,30 @@
           "avgPerGame": 13.6
         },
         "rest": {
-          "games": 6,
-          "avgRank": 17.8,
-          "avgPerGame": 14.3
+          "games": 5,
+          "avgRank": 18.6,
+          "avgPerGame": 14.6
         },
         "playoffs": {
           "games": 3,
           "avgRank": 28.3,
           "avgPerGame": 17.4
         },
-        "seasonEaseRank": 14,
-        "restEaseRank": 12
+        "seasonEaseRank": 13,
+        "restEaseRank": 11
       }
     },
     "WAS": {
       "QB": {
         "season": {
           "games": 17,
-          "avgRank": 20.5,
-          "avgPerGame": 17.4
+          "avgRank": 20.3,
+          "avgPerGame": 17.3
         },
         "rest": {
-          "games": 6,
-          "avgRank": 18.3,
-          "avgPerGame": 17
+          "games": 5,
+          "avgRank": 15.4,
+          "avgPerGame": 16.1
         },
         "playoffs": {
           "games": 3,
@@ -2646,37 +2646,37 @@
           "avgPerGame": 14.6
         },
         "seasonEaseRank": 3,
-        "restEaseRank": 11
+        "restEaseRank": 20
       },
       "RB": {
         "season": {
           "games": 17,
-          "avgRank": 14.8,
-          "avgPerGame": 21.4
+          "avgRank": 14.9,
+          "avgPerGame": 21.5
         },
         "rest": {
-          "games": 6,
-          "avgRank": 16.5,
+          "games": 5,
+          "avgRank": 15.8,
           "avgPerGame": 21.9
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 12,
+          "avgRank": 11.7,
           "avgPerGame": 20.6
         },
         "seasonEaseRank": 27,
-        "restEaseRank": 14
+        "restEaseRank": 20
       },
       "WR": {
         "season": {
           "games": 17,
           "avgRank": 20,
-          "avgPerGame": 33.5
+          "avgPerGame": 33.3
         },
         "rest": {
-          "games": 6,
-          "avgRank": 23.3,
-          "avgPerGame": 35.1
+          "games": 5,
+          "avgRank": 21.4,
+          "avgPerGame": 33.3
         },
         "playoffs": {
           "games": 3,
@@ -2684,82 +2684,82 @@
           "avgPerGame": 31.9
         },
         "seasonEaseRank": 3,
-        "restEaseRank": 2
+        "restEaseRank": 5
       },
       "TE": {
         "season": {
           "games": 17,
-          "avgRank": 12.1,
-          "avgPerGame": 11.9
+          "avgRank": 12.2,
+          "avgPerGame": 12
         },
         "rest": {
-          "games": 6,
-          "avgRank": 9.5,
-          "avgPerGame": 11.4
+          "games": 5,
+          "avgRank": 9.4,
+          "avgPerGame": 11.2
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 8.3,
+          "avgRank": 8.7,
           "avgPerGame": 11.1
         },
         "seasonEaseRank": 32,
-        "restEaseRank": 31
+        "restEaseRank": 30
       }
     },
     "PHI": {
       "QB": {
         "season": {
           "games": 17,
-          "avgRank": 19.6,
-          "avgPerGame": 17.3
+          "avgRank": 19.5,
+          "avgPerGame": 17.2
         },
         "rest": {
-          "games": 6,
-          "avgRank": 18.7,
-          "avgPerGame": 16.8
+          "games": 5,
+          "avgRank": 16.6,
+          "avgPerGame": 16.2
         },
         "playoffs": {
           "games": 3,
           "avgRank": 10.3,
-          "avgPerGame": 14.7
+          "avgPerGame": 14.6
         },
         "seasonEaseRank": 5,
-        "restEaseRank": 10
+        "restEaseRank": 17
       },
       "RB": {
         "season": {
           "games": 17,
-          "avgRank": 15.3,
-          "avgPerGame": 21.7
+          "avgRank": 15.5,
+          "avgPerGame": 21.8
         },
         "rest": {
-          "games": 6,
-          "avgRank": 14,
-          "avgPerGame": 21.1
+          "games": 5,
+          "avgRank": 12.2,
+          "avgPerGame": 20.6
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 9,
-          "avgPerGame": 19.8
+          "avgRank": 8.7,
+          "avgPerGame": 19.6
         },
-        "seasonEaseRank": 22,
-        "restEaseRank": 25
+        "seasonEaseRank": 21,
+        "restEaseRank": 28
       },
       "WR": {
         "season": {
           "games": 17,
-          "avgRank": 19.1,
-          "avgPerGame": 33
+          "avgRank": 19,
+          "avgPerGame": 32.8
         },
         "rest": {
-          "games": 6,
-          "avgRank": 16.3,
+          "games": 5,
+          "avgRank": 16.4,
           "avgPerGame": 30.8
         },
         "playoffs": {
           "games": 3,
           "avgRank": 16.3,
-          "avgPerGame": 29.7
+          "avgPerGame": 30
         },
         "seasonEaseRank": 8,
         "restEaseRank": 16
@@ -2771,17 +2771,17 @@
           "avgPerGame": 12.8
         },
         "rest": {
-          "games": 6,
-          "avgRank": 15.7,
-          "avgPerGame": 12.7
+          "games": 5,
+          "avgRank": 13,
+          "avgPerGame": 12.1
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 10.7,
-          "avgPerGame": 11.6
+          "avgRank": 10.3,
+          "avgPerGame": 11.5
         },
-        "seasonEaseRank": 28,
-        "restEaseRank": 18
+        "seasonEaseRank": 29,
+        "restEaseRank": 26
       }
     },
     "DAL": {
@@ -2792,9 +2792,9 @@
           "avgPerGame": 16.9
         },
         "rest": {
-          "games": 5,
-          "avgRank": 14.4,
-          "avgPerGame": 15.6
+          "games": 4,
+          "avgRank": 17.5,
+          "avgPerGame": 16.7
         },
         "playoffs": {
           "games": 3,
@@ -2802,18 +2802,18 @@
           "avgPerGame": 16.1
         },
         "seasonEaseRank": 6,
-        "restEaseRank": 22
+        "restEaseRank": 13
       },
       "RB": {
         "season": {
           "games": 17,
-          "avgRank": 12.4,
-          "avgPerGame": 20.8
+          "avgRank": 12.2,
+          "avgPerGame": 20.7
         },
         "rest": {
-          "games": 5,
-          "avgRank": 6.4,
-          "avgPerGame": 19
+          "games": 4,
+          "avgRank": 6,
+          "avgPerGame": 18.9
         },
         "playoffs": {
           "games": 3,
@@ -2826,13 +2826,13 @@
       "WR": {
         "season": {
           "games": 17,
-          "avgRank": 19.5,
-          "avgPerGame": 33
+          "avgRank": 19.6,
+          "avgPerGame": 33.1
         },
         "rest": {
-          "games": 5,
-          "avgRank": 13.6,
-          "avgPerGame": 29.7
+          "games": 4,
+          "avgRank": 16.5,
+          "avgPerGame": 31.6
         },
         "playoffs": {
           "games": 3,
@@ -2840,7 +2840,7 @@
           "avgPerGame": 31.2
         },
         "seasonEaseRank": 6,
-        "restEaseRank": 25
+        "restEaseRank": 15
       },
       "TE": {
         "season": {
@@ -2849,35 +2849,35 @@
           "avgPerGame": 12.9
         },
         "rest": {
-          "games": 5,
-          "avgRank": 12.6,
-          "avgPerGame": 12.7
+          "games": 4,
+          "avgRank": 13.5,
+          "avgPerGame": 13
         },
         "playoffs": {
           "games": 3,
           "avgRank": 7.7,
           "avgPerGame": 11
         },
-        "seasonEaseRank": 25,
-        "restEaseRank": 26
+        "seasonEaseRank": 26,
+        "restEaseRank": 24
       }
     },
     "NYG": {
       "QB": {
         "season": {
           "games": 17,
-          "avgRank": 21.1,
-          "avgPerGame": 17.7
+          "avgRank": 20.9,
+          "avgPerGame": 17.5
         },
         "rest": {
-          "games": 6,
-          "avgRank": 19,
-          "avgPerGame": 17.1
+          "games": 5,
+          "avgRank": 19.6,
+          "avgPerGame": 17
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 23.3,
-          "avgPerGame": 18.6
+          "avgRank": 23,
+          "avgPerGame": 18.2
         },
         "seasonEaseRank": 1,
         "restEaseRank": 7
@@ -2885,59 +2885,59 @@
       "RB": {
         "season": {
           "games": 17,
-          "avgRank": 14.8,
+          "avgRank": 15,
           "avgPerGame": 21.5
         },
         "rest": {
-          "games": 6,
-          "avgRank": 13.3,
-          "avgPerGame": 21.2
+          "games": 5,
+          "avgRank": 15,
+          "avgPerGame": 21.7
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 17.3,
-          "avgPerGame": 22.4
+          "avgRank": 18.3,
+          "avgPerGame": 22.7
         },
-        "seasonEaseRank": 28,
-        "restEaseRank": 28
+        "seasonEaseRank": 25,
+        "restEaseRank": 24
       },
       "WR": {
         "season": {
           "games": 17,
           "avgRank": 20.6,
-          "avgPerGame": 33.8
+          "avgPerGame": 33.6
         },
         "rest": {
-          "games": 6,
-          "avgRank": 20,
-          "avgPerGame": 33.1
+          "games": 5,
+          "avgRank": 18.8,
+          "avgPerGame": 32.7
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 20.7,
-          "avgPerGame": 34.4
+          "avgRank": 20.3,
+          "avgPerGame": 33.7
         },
         "seasonEaseRank": 2,
-        "restEaseRank": 5
+        "restEaseRank": 9
       },
       "TE": {
         "season": {
           "games": 17,
-          "avgRank": 15.6,
-          "avgPerGame": 13.2
+          "avgRank": 15.7,
+          "avgPerGame": 13.3
         },
         "rest": {
-          "games": 6,
-          "avgRank": 15.5,
-          "avgPerGame": 13.1
+          "games": 5,
+          "avgRank": 15.4,
+          "avgPerGame": 13.2
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 21.3,
-          "avgPerGame": 14.8
+          "avgRank": 21.7,
+          "avgPerGame": 15
         },
         "seasonEaseRank": 21,
-        "restEaseRank": 19
+        "restEaseRank": 21
       }
     },
     "DEN": {
@@ -2948,8 +2948,8 @@
           "avgPerGame": 15.5
         },
         "rest": {
-          "games": 6,
-          "avgRank": 17,
+          "games": 5,
+          "avgRank": 17.2,
           "avgPerGame": 16.8
         },
         "playoffs": {
@@ -2957,8 +2957,8 @@
           "avgRank": 17.7,
           "avgPerGame": 16.8
         },
-        "seasonEaseRank": 30,
-        "restEaseRank": 18
+        "seasonEaseRank": 31,
+        "restEaseRank": 15
       },
       "RB": {
         "season": {
@@ -2967,9 +2967,9 @@
           "avgPerGame": 22.2
         },
         "rest": {
-          "games": 6,
-          "avgRank": 23.2,
-          "avgPerGame": 23.9
+          "games": 5,
+          "avgRank": 22.8,
+          "avgPerGame": 23.7
         },
         "playoffs": {
           "games": 3,
@@ -2977,18 +2977,18 @@
           "avgPerGame": 23.2
         },
         "seasonEaseRank": 14,
-        "restEaseRank": 1
+        "restEaseRank": 2
       },
       "WR": {
         "season": {
           "games": 17,
           "avgRank": 14.5,
-          "avgPerGame": 30.2
+          "avgPerGame": 30.3
         },
         "rest": {
-          "games": 6,
-          "avgRank": 15.2,
-          "avgPerGame": 31.5
+          "games": 5,
+          "avgRank": 16.8,
+          "avgPerGame": 32.1
         },
         "playoffs": {
           "games": 3,
@@ -2996,26 +2996,26 @@
           "avgPerGame": 33.5
         },
         "seasonEaseRank": 27,
-        "restEaseRank": 19
+        "restEaseRank": 14
       },
       "TE": {
         "season": {
           "games": 17,
-          "avgRank": 16.8,
-          "avgPerGame": 13.1
+          "avgRank": 16.6,
+          "avgPerGame": 13
         },
         "rest": {
-          "games": 6,
-          "avgRank": 18.2,
-          "avgPerGame": 13.3
+          "games": 5,
+          "avgRank": 16.8,
+          "avgPerGame": 13
         },
         "playoffs": {
           "games": 3,
           "avgRank": 17,
           "avgPerGame": 13.1
         },
-        "seasonEaseRank": 15,
-        "restEaseRank": 11
+        "seasonEaseRank": 17,
+        "restEaseRank": 17
       }
     },
     "KC": {
@@ -3026,9 +3026,9 @@
           "avgPerGame": 16.6
         },
         "rest": {
-          "games": 6,
-          "avgRank": 16.2,
-          "avgPerGame": 16.6
+          "games": 5,
+          "avgRank": 18,
+          "avgPerGame": 17.2
         },
         "playoffs": {
           "games": 3,
@@ -3036,26 +3036,26 @@
           "avgPerGame": 16.5
         },
         "seasonEaseRank": 14,
-        "restEaseRank": 20
+        "restEaseRank": 11
       },
       "RB": {
         "season": {
           "games": 17,
-          "avgRank": 19.6,
-          "avgPerGame": 22.9
+          "avgRank": 19.5,
+          "avgPerGame": 22.8
         },
         "rest": {
-          "games": 6,
-          "avgRank": 15,
-          "avgPerGame": 21.7
+          "games": 5,
+          "avgRank": 17.8,
+          "avgPerGame": 22.4
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 16.7,
+          "avgRank": 17,
           "avgPerGame": 22.1
         },
         "seasonEaseRank": 4,
-        "restEaseRank": 22
+        "restEaseRank": 13
       },
       "WR": {
         "season": {
@@ -3064,9 +3064,9 @@
           "avgPerGame": 30.8
         },
         "rest": {
-          "games": 6,
-          "avgRank": 18.8,
-          "avgPerGame": 32.5
+          "games": 5,
+          "avgRank": 21.8,
+          "avgPerGame": 33.5
         },
         "playoffs": {
           "games": 3,
@@ -3074,26 +3074,26 @@
           "avgPerGame": 34.4
         },
         "seasonEaseRank": 25,
-        "restEaseRank": 10
+        "restEaseRank": 4
       },
       "TE": {
         "season": {
           "games": 17,
-          "avgRank": 18.7,
+          "avgRank": 18.5,
           "avgPerGame": 13.4
         },
         "rest": {
-          "games": 6,
-          "avgRank": 13.8,
-          "avgPerGame": 12.4
+          "games": 5,
+          "avgRank": 15.6,
+          "avgPerGame": 12.9
         },
         "playoffs": {
           "games": 3,
-          "avgRank": 9.7,
+          "avgRank": 9.3,
           "avgPerGame": 11.5
         },
         "seasonEaseRank": 4,
-        "restEaseRank": 23
+        "restEaseRank": 20
       }
     }
   }
