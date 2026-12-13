@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated": "2026-12-12T04:07:22.021Z",
-    "window": "2026-12-12T04:00:38.203Z",
+    "generated": "2026-12-13T02:45:03.905Z",
+    "window": "2026-12-13T02:38:20.956Z",
     "source": "Sleeper adds and drops over the last 24 hours, across every Sleeper league",
     "daysOnFile": 14,
-    "seriesFrom": "2026-11-26",
-    "seriesTo": "2026-12-12",
-    "countedAt": "2026-12-12T04:00:38.203Z",
-    "liveDate": "2026-12-12",
-    "comparedWith": "2026-12-11",
+    "seriesFrom": "2026-11-27",
+    "seriesTo": "2026-12-13",
+    "countedAt": "2026-12-13T02:38:20.956Z",
+    "liveDate": "2026-12-13",
+    "comparedWith": "2026-12-12",
     "moveWindowDays": 21,
     "caveats": [
       "Add counts are Sleeper-wide. They say what the rooms are doing, not what your room is doing, and a player already rostered in your league cannot be added out of them.",
@@ -20,10 +20,79 @@
   },
   "adds": [
     {
+      "name": "Raheim Sanders",
+      "team": "CLE",
+      "pos": "RB",
+      "count": 773784,
+      "id": null,
+      "inPool": false,
+      "rank": null,
+      "status": null,
+      "depth": {
+        "position": "RB",
+        "rank": 3,
+        "of": 8,
+        "behind": [
+          "Quinshon Judkins",
+          "Dylan Sampson"
+        ],
+        "reading": "listed 3rd at RB, behind Quinshon Judkins and Dylan Sampson"
+      },
+      "series": [
+        {
+          "date": "2026-12-12",
+          "count": 304240
+        },
+        {
+          "date": "2026-12-13",
+          "count": 773784
+        }
+      ],
+      "direction": {
+        "move": "rising",
+        "pct": 154
+      },
+      "newToday": false
+    },
+    {
+      "name": "Dylan Sampson",
+      "team": "CLE",
+      "pos": "RB",
+      "count": 444170,
+      "id": "sampson",
+      "inPool": true,
+      "rank": null,
+      "status": "Healthy",
+      "depth": {
+        "position": "RB",
+        "rank": 2,
+        "of": 8,
+        "behind": [
+          "Quinshon Judkins"
+        ],
+        "reading": "listed 2nd at RB, behind Quinshon Judkins"
+      },
+      "series": [
+        {
+          "date": "2026-12-12",
+          "count": 337290
+        },
+        {
+          "date": "2026-12-13",
+          "count": 444170
+        }
+      ],
+      "direction": {
+        "move": "rising",
+        "pct": 32
+      },
+      "newToday": false
+    },
+    {
       "name": "Sione Vaki",
       "team": "DET",
       "pos": "RB",
-      "count": 534681,
+      "count": 214606,
       "id": null,
       "inPool": false,
       "rank": null,
@@ -53,11 +122,15 @@
         {
           "date": "2026-12-12",
           "count": 534681
+        },
+        {
+          "date": "2026-12-13",
+          "count": 214606
         }
       ],
       "direction": {
         "move": "cooling",
-        "pct": -71
+        "pct": -60
       },
       "newToday": false
     },
@@ -65,11 +138,11 @@
       "name": "Isiah Pacheco",
       "team": "DET",
       "pos": "RB",
-      "count": 420456,
+      "count": 196128,
       "id": "pacheco",
       "inPool": true,
       "rank": null,
-      "status": "IR (Back)",
+      "status": "Questionable (Back)",
       "depth": {
         "position": "RB",
         "rank": 4,
@@ -97,11 +170,59 @@
         {
           "date": "2026-12-12",
           "count": 420456
+        },
+        {
+          "date": "2026-12-13",
+          "count": 196128
         }
       ],
       "direction": {
         "move": "cooling",
-        "pct": -37
+        "pct": -53
+      },
+      "newToday": false
+    },
+    {
+      "name": "Brenton Strange",
+      "team": "JAX",
+      "pos": "TE",
+      "count": 165231,
+      "id": "strange",
+      "inPool": true,
+      "rank": "TE13",
+      "status": "Healthy",
+      "depth": {
+        "position": "TE",
+        "rank": 1,
+        "of": 7,
+        "behind": [],
+        "reading": "listed first at TE on the published chart"
+      },
+      "series": [
+        {
+          "date": "2026-11-28",
+          "count": 135342
+        },
+        {
+          "date": "2026-11-29",
+          "count": 191385
+        },
+        {
+          "date": "2026-12-01",
+          "count": 115596
+        },
+        {
+          "date": "2026-12-12",
+          "count": 206757
+        },
+        {
+          "date": "2026-12-13",
+          "count": 165231
+        }
+      ],
+      "direction": {
+        "move": "cooling",
+        "pct": -20
       },
       "newToday": false
     },
@@ -109,17 +230,13 @@
       "name": "Cleveland Browns",
       "team": "CLE",
       "pos": "DEF",
-      "count": 402780,
+      "count": 142093,
       "id": null,
       "inPool": false,
       "rank": null,
       "status": null,
       "depth": null,
       "series": [
-        {
-          "date": "2026-11-26",
-          "count": 711578
-        },
         {
           "date": "2026-11-27",
           "count": 333788
@@ -139,46 +256,71 @@
         {
           "date": "2026-12-12",
           "count": 402780
+        },
+        {
+          "date": "2026-12-13",
+          "count": 142093
         }
       ],
       "direction": {
         "move": "cooling",
-        "pct": -70
+        "pct": -65
       },
       "newToday": false
     },
     {
-      "name": "Dylan Sampson",
-      "team": "CLE",
-      "pos": "RB",
-      "count": 337290,
-      "id": "sampson",
+      "name": "Fernando Mendoza",
+      "team": "LV",
+      "pos": "QB",
+      "count": 111408,
+      "id": "mendoza",
       "inPool": true,
       "rank": null,
       "status": "Healthy",
       "depth": {
-        "position": "RB",
-        "rank": 2,
-        "of": 8,
-        "behind": [
-          "Quinshon Judkins"
-        ],
-        "reading": "listed 2nd at RB, behind Quinshon Judkins"
+        "position": "QB",
+        "rank": 1,
+        "of": 4,
+        "behind": [],
+        "reading": "listed first at QB on the published chart"
       },
       "series": [
         {
+          "date": "2026-11-28",
+          "count": 106784
+        },
+        {
+          "date": "2026-12-08",
+          "count": 286928
+        },
+        {
+          "date": "2026-12-10",
+          "count": 718064
+        },
+        {
+          "date": "2026-12-11",
+          "count": 591248
+        },
+        {
           "date": "2026-12-12",
-          "count": 337290
+          "count": 265816
+        },
+        {
+          "date": "2026-12-13",
+          "count": 111408
         }
       ],
-      "direction": null,
-      "newToday": true
+      "direction": {
+        "move": "cooling",
+        "pct": -58
+      },
+      "newToday": false
     },
     {
       "name": "Matt Gay",
       "team": "LV",
       "pos": "K",
-      "count": 334405,
+      "count": 109890,
       "id": null,
       "inPool": false,
       "rank": null,
@@ -200,87 +342,15 @@
         {
           "date": "2026-12-12",
           "count": 334405
+        },
+        {
+          "date": "2026-12-13",
+          "count": 109890
         }
       ],
       "direction": {
         "move": "cooling",
-        "pct": -56
-      },
-      "newToday": false
-    },
-    {
-      "name": "Raheim Sanders",
-      "team": "CLE",
-      "pos": "RB",
-      "count": 304240,
-      "id": null,
-      "inPool": false,
-      "rank": null,
-      "status": null,
-      "depth": {
-        "position": "RB",
-        "rank": 3,
-        "of": 8,
-        "behind": [
-          "Quinshon Judkins",
-          "Dylan Sampson"
-        ],
-        "reading": "listed 3rd at RB, behind Quinshon Judkins and Dylan Sampson"
-      },
-      "series": [
-        {
-          "date": "2026-12-12",
-          "count": 304240
-        }
-      ],
-      "direction": null,
-      "newToday": true
-    },
-    {
-      "name": "Fernando Mendoza",
-      "team": "LV",
-      "pos": "QB",
-      "count": 265816,
-      "id": "mendoza",
-      "inPool": true,
-      "rank": null,
-      "status": "Healthy",
-      "depth": {
-        "position": "QB",
-        "rank": 1,
-        "of": 4,
-        "behind": [],
-        "reading": "listed first at QB on the published chart"
-      },
-      "series": [
-        {
-          "date": "2026-11-26",
-          "count": 372176
-        },
-        {
-          "date": "2026-11-28",
-          "count": 106784
-        },
-        {
-          "date": "2026-12-08",
-          "count": 286928
-        },
-        {
-          "date": "2026-12-10",
-          "count": 718064
-        },
-        {
-          "date": "2026-12-11",
-          "count": 591248
-        },
-        {
-          "date": "2026-12-12",
-          "count": 265816
-        }
-      ],
-      "direction": {
-        "move": "cooling",
-        "pct": -55
+        "pct": -67
       },
       "newToday": false
     },
@@ -288,7 +358,7 @@
       "name": "Las Vegas Raiders",
       "team": "LV",
       "pos": "DEF",
-      "count": 251058,
+      "count": 100224,
       "id": null,
       "inPool": false,
       "rank": null,
@@ -310,19 +380,85 @@
         {
           "date": "2026-12-12",
           "count": 251058
+        },
+        {
+          "date": "2026-12-13",
+          "count": 100224
         }
       ],
       "direction": {
         "move": "cooling",
-        "pct": -58
+        "pct": -60
       },
       "newToday": false
+    },
+    {
+      "name": "Omar Cooper Jr.",
+      "team": "NYJ",
+      "pos": "WR",
+      "count": 99776,
+      "id": "cooper",
+      "inPool": true,
+      "rank": null,
+      "status": "Healthy",
+      "depth": {
+        "position": "WR",
+        "rank": 3,
+        "of": 20,
+        "behind": [
+          "Garrett Wilson",
+          "Adonai Mitchell"
+        ],
+        "reading": "listed 3rd at WR, behind Garrett Wilson and Adonai Mitchell"
+      },
+      "series": [
+        {
+          "date": "2026-12-12",
+          "count": 177480
+        },
+        {
+          "date": "2026-12-13",
+          "count": 99776
+        }
+      ],
+      "direction": {
+        "move": "cooling",
+        "pct": -44
+      },
+      "newToday": false
+    },
+    {
+      "name": "Jaylen Wright",
+      "team": "MIA",
+      "pos": "RB",
+      "count": 97638,
+      "id": "wright",
+      "inPool": true,
+      "rank": null,
+      "status": "Healthy",
+      "depth": {
+        "position": "RB",
+        "rank": 2,
+        "of": 10,
+        "behind": [
+          "Ollie Gordon II"
+        ],
+        "reading": "listed 2nd at RB, behind Ollie Gordon II"
+      },
+      "series": [
+        {
+          "date": "2026-12-13",
+          "count": 97638
+        }
+      ],
+      "direction": null,
+      "newToday": true
     },
     {
       "name": "Shedeur Sanders",
       "team": "CLE",
       "pos": "QB",
-      "count": 228776,
+      "count": 94160,
       "id": "sanders",
       "inPool": true,
       "rank": null,
@@ -362,11 +498,15 @@
         {
           "date": "2026-12-12",
           "count": 228776
+        },
+        {
+          "date": "2026-12-13",
+          "count": 94160
         }
       ],
       "direction": {
         "move": "cooling",
-        "pct": -65
+        "pct": -59
       },
       "newToday": false
     },
@@ -374,7 +514,7 @@
       "name": "Pat Bryant",
       "team": "DEN",
       "pos": "WR",
-      "count": 219936,
+      "count": 85016,
       "id": "bryant",
       "inPool": true,
       "rank": null,
@@ -408,106 +548,64 @@
         {
           "date": "2026-12-12",
           "count": 219936
+        },
+        {
+          "date": "2026-12-13",
+          "count": 85016
         }
       ],
       "direction": {
         "move": "cooling",
-        "pct": -77
+        "pct": -61
       },
       "newToday": false
     },
     {
-      "name": "Brenton Strange",
-      "team": "JAX",
-      "pos": "TE",
-      "count": 206757,
-      "id": "strange",
-      "inPool": true,
-      "rank": "TE13",
-      "status": "Healthy",
+      "name": "Konata Mumpfield",
+      "team": "LAR",
+      "pos": "WR",
+      "count": 78192,
+      "id": null,
+      "inPool": false,
+      "rank": null,
+      "status": null,
       "depth": {
-        "position": "TE",
+        "position": "WR",
         "rank": 1,
-        "of": 7,
+        "of": 12,
         "behind": [],
-        "reading": "listed first at TE on the published chart"
+        "reading": "listed first at WR on the published chart"
       },
       "series": [
         {
-          "date": "2026-11-28",
-          "count": 135342
+          "date": "2026-11-27",
+          "count": 275562
         },
         {
-          "date": "2026-11-29",
-          "count": 191385
+          "date": "2026-12-02",
+          "count": 550872
         },
         {
-          "date": "2026-12-01",
-          "count": 115596
+          "date": "2026-12-03",
+          "count": 662760
         },
         {
-          "date": "2026-12-12",
-          "count": 206757
+          "date": "2026-12-04",
+          "count": 285543
+        },
+        {
+          "date": "2026-12-13",
+          "count": 78192
         }
       ],
       "direction": null,
       "newToday": true
     },
     {
-      "name": "Darren Waller",
-      "team": "CAR",
-      "pos": "TE",
-      "count": 197514,
-      "id": "waller",
-      "inPool": true,
-      "rank": null,
-      "status": "Questionable (Knee)",
-      "depth": {
-        "position": "TE",
-        "rank": 2,
-        "of": 10,
-        "behind": [
-          "Tommy Tremble"
-        ],
-        "reading": "listed 2nd at TE, behind Tommy Tremble"
-      },
-      "series": [
-        {
-          "date": "2026-11-29",
-          "count": 228555
-        },
-        {
-          "date": "2026-12-01",
-          "count": 522090
-        },
-        {
-          "date": "2026-12-08",
-          "count": 343332
-        },
-        {
-          "date": "2026-12-10",
-          "count": 844371
-        },
-        {
-          "date": "2026-12-11",
-          "count": 597969
-        },
-        {
-          "date": "2026-12-12",
-          "count": 197514
-        }
-      ],
-      "direction": {
-        "move": "cooling",
-        "pct": -67
-      },
-      "newToday": false
-    },
-    {
       "name": "Audric Estime",
       "team": "NO",
       "pos": "RB",
-      "count": 189852,
+      "count": 73026,
       "id": "estime",
       "inPool": true,
       "rank": null,
@@ -537,73 +635,15 @@
         {
           "date": "2026-12-12",
           "count": 189852
-        }
-      ],
-      "direction": {
-        "move": "cooling",
-        "pct": -67
-      },
-      "newToday": false
-    },
-    {
-      "name": "Omar Cooper Jr.",
-      "team": "NYJ",
-      "pos": "WR",
-      "count": 177480,
-      "id": "cooper",
-      "inPool": true,
-      "rank": null,
-      "status": "Healthy",
-      "depth": {
-        "position": "WR",
-        "rank": 3,
-        "of": 20,
-        "behind": [
-          "Garrett Wilson",
-          "Adonai Mitchell"
-        ],
-        "reading": "listed 3rd at WR, behind Garrett Wilson and Adonai Mitchell"
-      },
-      "series": [
-        {
-          "date": "2026-12-12",
-          "count": 177480
-        }
-      ],
-      "direction": null,
-      "newToday": true
-    },
-    {
-      "name": "Jordan Addison",
-      "team": "MIN",
-      "pos": "WR",
-      "count": 177192,
-      "id": "addison",
-      "inPool": true,
-      "rank": null,
-      "status": "Healthy",
-      "depth": {
-        "position": "WR",
-        "rank": 2,
-        "of": 17,
-        "behind": [
-          "Justin Jefferson"
-        ],
-        "reading": "listed 2nd at WR, behind Justin Jefferson"
-      },
-      "series": [
-        {
-          "date": "2026-12-11",
-          "count": 353322
         },
         {
-          "date": "2026-12-12",
-          "count": 177192
+          "date": "2026-12-13",
+          "count": 73026
         }
       ],
       "direction": {
         "move": "cooling",
-        "pct": -50
+        "pct": -62
       },
       "newToday": false
     }
@@ -613,7 +653,7 @@
       "name": "Devin Singletary",
       "team": "NYG",
       "pos": "RB",
-      "count": 359001,
+      "count": 264357,
       "id": null,
       "inPool": false,
       "rank": null,
@@ -637,38 +677,8 @@
           "count": 2675484
         },
         {
-          "date": "2026-12-12",
-          "count": 359001
-        }
-      ],
-      "direction": null,
-      "newToday": true
-    },
-    {
-      "name": "David Montgomery",
-      "team": "HOU",
-      "pos": "RB",
-      "count": 325452,
-      "id": "montgomery",
-      "inPool": true,
-      "rank": "RB23",
-      "status": "IR (Foot)",
-      "depth": {
-        "position": "RB",
-        "rank": 4,
-        "of": 11,
-        "behind": [
-          "Woody Marks",
-          "Emari Demercado",
-          "British Brooks",
-          "Jawhar Jordan"
-        ],
-        "reading": "listed 4th at RB, behind Woody Marks, Emari Demercado, British Brooks and Jawhar Jordan"
-      },
-      "series": [
-        {
-          "date": "2026-12-12",
-          "count": 325452
+          "date": "2026-12-13",
+          "count": 264357
         }
       ],
       "direction": null,
@@ -678,7 +688,7 @@
       "name": "Chris Rodriguez Jr.",
       "team": "JAX",
       "pos": "RB",
-      "count": 294084,
+      "count": 166698,
       "id": "rodriguez",
       "inPool": true,
       "rank": null,
@@ -695,10 +705,6 @@
         "reading": "listed 4th at RB, behind Bhayshul Tuten, J.K. Dobbins and Ameer Abdullah"
       },
       "series": [
-        {
-          "date": "2026-11-26",
-          "count": 1541493
-        },
         {
           "date": "2026-11-27",
           "count": 373212
@@ -724,8 +730,38 @@
           "count": 268803
         },
         {
-          "date": "2026-12-12",
-          "count": 294084
+          "date": "2026-12-13",
+          "count": 166698
+        }
+      ],
+      "direction": null,
+      "newToday": true
+    },
+    {
+      "name": "David Montgomery",
+      "team": "HOU",
+      "pos": "RB",
+      "count": 124494,
+      "id": "montgomery",
+      "inPool": true,
+      "rank": "RB23",
+      "status": "IR (Foot)",
+      "depth": {
+        "position": "RB",
+        "rank": 4,
+        "of": 11,
+        "behind": [
+          "Woody Marks",
+          "Emari Demercado",
+          "British Brooks",
+          "Jawhar Jordan"
+        ],
+        "reading": "listed 4th at RB, behind Woody Marks, Emari Demercado, British Brooks and Jawhar Jordan"
+      },
+      "series": [
+        {
+          "date": "2026-12-13",
+          "count": 124494
         }
       ],
       "direction": null,
@@ -735,7 +771,7 @@
       "name": "Sam Roush",
       "team": "CHI",
       "pos": "TE",
-      "count": 240352,
+      "count": 119070,
       "id": null,
       "inPool": false,
       "rank": null,
@@ -787,8 +823,8 @@
           "count": 232407
         },
         {
-          "date": "2026-12-12",
-          "count": 240352
+          "date": "2026-12-13",
+          "count": 119070
         }
       ],
       "direction": null,
@@ -798,17 +834,13 @@
       "name": "Washington Commanders",
       "team": "WAS",
       "pos": "DEF",
-      "count": 231567,
+      "count": 86646,
       "id": null,
       "inPool": false,
       "rank": null,
       "status": null,
       "depth": null,
       "series": [
-        {
-          "date": "2026-11-26",
-          "count": 1737771
-        },
         {
           "date": "2026-11-27",
           "count": 616294
@@ -822,113 +854,8 @@
           "count": 150346
         },
         {
-          "date": "2026-12-12",
-          "count": 231567
-        }
-      ],
-      "direction": null,
-      "newToday": true
-    },
-    {
-      "name": "Brandon Aubrey",
-      "team": "DAL",
-      "pos": "K",
-      "count": 187110,
-      "id": null,
-      "inPool": false,
-      "rank": null,
-      "status": null,
-      "depth": null,
-      "series": [
-        {
-          "date": "2026-12-12",
-          "count": 187110
-        }
-      ],
-      "direction": null,
-      "newToday": true
-    },
-    {
-      "name": "Chimere Dike",
-      "team": "TEN",
-      "pos": "WR",
-      "count": 156240,
-      "id": "dike",
-      "inPool": true,
-      "rank": null,
-      "status": "IR (Shoulder)",
-      "depth": {
-        "position": "WR",
-        "rank": 6,
-        "of": 14,
-        "behind": [
-          "Carnell Tate",
-          "Elic Ayomanor",
-          "Xavier Restrepo",
-          "Calvin Ridley",
-          "Wan'Dale Robinson",
-          "K.J. Osborn"
-        ],
-        "reading": "listed 6th at WR, behind Carnell Tate, Elic Ayomanor, Xavier Restrepo, Calvin Ridley, Wan'Dale Robinson and K.J. Osborn"
-      },
-      "series": [
-        {
-          "date": "2026-11-26",
-          "count": 571068
-        },
-        {
-          "date": "2026-11-27",
-          "count": 215595
-        },
-        {
-          "date": "2026-11-28",
-          "count": 123813
-        },
-        {
-          "date": "2026-12-02",
-          "count": 448164
-        },
-        {
-          "date": "2026-12-03",
-          "count": 808659
-        },
-        {
-          "date": "2026-12-04",
-          "count": 299115
-        },
-        {
-          "date": "2026-12-12",
-          "count": 156240
-        }
-      ],
-      "direction": null,
-      "newToday": true
-    },
-    {
-      "name": "Jadarian Price",
-      "team": "SEA",
-      "pos": "RB",
-      "count": 140211,
-      "id": "price",
-      "inPool": true,
-      "rank": null,
-      "status": "IR (Knee - ACL)",
-      "depth": {
-        "position": "RB",
-        "rank": 5,
-        "of": 11,
-        "behind": [
-          "Zach Charbonnet",
-          "Emanuel Wilson",
-          "Velus Jones Jr.",
-          "George Holani"
-        ],
-        "reading": "listed 5th at RB, behind Zach Charbonnet, Emanuel Wilson, Velus Jones Jr. and George Holani"
-      },
-      "series": [
-        {
-          "date": "2026-12-12",
-          "count": 140211
+          "date": "2026-12-13",
+          "count": 86646
         }
       ],
       "direction": null,
@@ -938,7 +865,7 @@
       "name": "Sean Tucker",
       "team": "TB",
       "pos": "RB",
-      "count": 136782,
+      "count": 75915,
       "id": "tucker",
       "inPool": true,
       "rank": null,
@@ -967,18 +894,120 @@
           "count": 473337
         },
         {
-          "date": "2026-12-12",
-          "count": 136782
+          "date": "2026-12-13",
+          "count": 75915
         }
       ],
       "direction": null,
       "newToday": true
     },
     {
+      "name": "Darren Waller",
+      "team": "CAR",
+      "pos": "TE",
+      "count": 72765,
+      "id": "waller",
+      "inPool": true,
+      "rank": null,
+      "status": "Questionable (Knee)",
+      "depth": {
+        "position": "TE",
+        "rank": 2,
+        "of": 10,
+        "behind": [
+          "Tommy Tremble"
+        ],
+        "reading": "listed 2nd at TE, behind Tommy Tremble"
+      },
+      "series": [
+        {
+          "date": "2026-11-29",
+          "count": 228555
+        },
+        {
+          "date": "2026-12-01",
+          "count": 522090
+        },
+        {
+          "date": "2026-12-08",
+          "count": 343332
+        },
+        {
+          "date": "2026-12-10",
+          "count": 844371
+        },
+        {
+          "date": "2026-12-11",
+          "count": 597969
+        },
+        {
+          "date": "2026-12-12",
+          "count": 197514
+        },
+        {
+          "date": "2026-12-13",
+          "count": 72765
+        }
+      ],
+      "direction": {
+        "move": "cooling",
+        "pct": -63
+      },
+      "newToday": false
+    },
+    {
+      "name": "Isiah Pacheco",
+      "team": "DET",
+      "pos": "RB",
+      "count": 72536,
+      "id": "pacheco",
+      "inPool": true,
+      "rank": null,
+      "status": "Questionable (Back)",
+      "depth": {
+        "position": "RB",
+        "rank": 4,
+        "of": 8,
+        "behind": [
+          "Jahmyr Gibbs",
+          "Sione Vaki",
+          "Jacob Saylors"
+        ],
+        "reading": "listed 4th at RB, behind Jahmyr Gibbs, Sione Vaki and Jacob Saylors"
+      },
+      "series": [
+        {
+          "date": "2026-12-08",
+          "count": 253728
+        },
+        {
+          "date": "2026-12-10",
+          "count": 631448
+        },
+        {
+          "date": "2026-12-11",
+          "count": 668384
+        },
+        {
+          "date": "2026-12-12",
+          "count": 420456
+        },
+        {
+          "date": "2026-12-13",
+          "count": 72536
+        }
+      ],
+      "direction": {
+        "move": "cooling",
+        "pct": -83
+      },
+      "newToday": false
+    },
+    {
       "name": "Jordyn Tyson",
       "team": "NO",
       "pos": "WR",
-      "count": 125432,
+      "count": 71216,
       "id": "tyson",
       "inPool": true,
       "rank": null,
@@ -994,46 +1023,64 @@
       },
       "series": [
         {
-          "date": "2026-12-12",
-          "count": 125432
+          "date": "2026-12-13",
+          "count": 71216
         }
       ],
       "direction": null,
       "newToday": true
     },
     {
-      "name": "Ryan Flournoy",
-      "team": "DAL",
-      "pos": "WR",
-      "count": 123704,
-      "id": "flournoy",
-      "inPool": true,
+      "name": "Sione Vaki",
+      "team": "DET",
+      "pos": "RB",
+      "count": 70504,
+      "id": null,
+      "inPool": false,
       "rank": null,
-      "status": "Healthy",
+      "status": null,
       "depth": {
-        "position": "WR",
-        "rank": 3,
-        "of": 15,
+        "position": "RB",
+        "rank": 2,
+        "of": 8,
         "behind": [
-          "CeeDee Lamb",
-          "George Pickens"
+          "Jahmyr Gibbs"
         ],
-        "reading": "listed 3rd at WR, behind CeeDee Lamb and George Pickens"
+        "reading": "listed 2nd at RB, behind Jahmyr Gibbs"
       },
       "series": [
         {
+          "date": "2026-12-08",
+          "count": 1573649
+        },
+        {
+          "date": "2026-12-10",
+          "count": 3328374
+        },
+        {
+          "date": "2026-12-11",
+          "count": 1857247
+        },
+        {
           "date": "2026-12-12",
-          "count": 123704
+          "count": 534681
+        },
+        {
+          "date": "2026-12-13",
+          "count": 70504
         }
       ],
-      "direction": null,
-      "newToday": true
+      "direction": {
+        "move": "cooling",
+        "pct": -87
+      },
+      "newToday": false
     },
     {
       "name": "Emanuel Wilson",
       "team": "SEA",
       "pos": "RB",
-      "count": 115803,
+      "count": 70209,
       "id": "wilson-e",
       "inPool": true,
       "rank": null,
@@ -1065,40 +1112,79 @@
           "count": 418797
         },
         {
-          "date": "2026-12-12",
-          "count": 115803
+          "date": "2026-12-13",
+          "count": 70209
         }
       ],
-      "direction": {
-        "move": "cooling",
-        "pct": -72
-      },
-      "newToday": false
+      "direction": null,
+      "newToday": true
     },
     {
-      "name": "Alvin Kamara",
-      "team": "NO",
-      "pos": "RB",
-      "count": 112312,
-      "id": "kamara",
+      "name": "Chimere Dike",
+      "team": "TEN",
+      "pos": "WR",
+      "count": 67959,
+      "id": "dike",
       "inPool": true,
       "rank": null,
-      "status": "Healthy",
+      "status": "IR (Shoulder)",
       "depth": {
-        "position": "RB",
-        "rank": 3,
-        "of": 9,
+        "position": "WR",
+        "rank": 6,
+        "of": 14,
         "behind": [
-          "Travis Etienne Jr.",
-          "Audric Estime",
-          "Kendre Miller"
+          "Carnell Tate",
+          "Elic Ayomanor",
+          "Xavier Restrepo",
+          "Calvin Ridley",
+          "Wan'Dale Robinson",
+          "K.J. Osborn"
         ],
-        "reading": "listed 3rd at RB, behind Travis Etienne Jr., Audric Estime and Kendre Miller"
+        "reading": "listed 6th at WR, behind Carnell Tate, Elic Ayomanor, Xavier Restrepo, Calvin Ridley, Wan'Dale Robinson and K.J. Osborn"
       },
       "series": [
         {
-          "date": "2026-12-12",
-          "count": 112312
+          "date": "2026-11-27",
+          "count": 215595
+        },
+        {
+          "date": "2026-11-28",
+          "count": 123813
+        },
+        {
+          "date": "2026-12-02",
+          "count": 448164
+        },
+        {
+          "date": "2026-12-03",
+          "count": 808659
+        },
+        {
+          "date": "2026-12-04",
+          "count": 299115
+        },
+        {
+          "date": "2026-12-13",
+          "count": 67959
+        }
+      ],
+      "direction": null,
+      "newToday": true
+    },
+    {
+      "name": "Brandon Aubrey",
+      "team": "DAL",
+      "pos": "K",
+      "count": 64617,
+      "id": null,
+      "inPool": false,
+      "rank": null,
+      "status": null,
+      "depth": null,
+      "series": [
+        {
+          "date": "2026-12-13",
+          "count": 64617
         }
       ],
       "direction": null,
@@ -1108,7 +1194,7 @@
       "name": "Kyle Pitts Sr.",
       "team": "ATL",
       "pos": "TE",
-      "count": 105763,
+      "count": 64421,
       "id": "pitts",
       "inPool": true,
       "rank": "TE8",
@@ -1138,35 +1224,59 @@
           "count": 187096
         },
         {
-          "date": "2026-12-12",
-          "count": 105763
+          "date": "2026-12-13",
+          "count": 64421
         }
       ],
       "direction": null,
       "newToday": true
     },
     {
-      "name": "Emmett Johnson",
-      "team": "KC",
-      "pos": "RB",
-      "count": 98190,
-      "id": "johnson-e",
+      "name": "Malachi Fields",
+      "team": "NYG",
+      "pos": "WR",
+      "count": 58795,
+      "id": "fields",
       "inPool": true,
       "rank": null,
       "status": "Healthy",
       "depth": {
-        "position": "RB",
+        "position": "WR",
         "rank": 2,
-        "of": 8,
+        "of": 19,
         "behind": [
-          "Kenneth Walker III"
+          "Malik Nabers"
         ],
-        "reading": "listed 2nd at RB, behind Kenneth Walker III"
+        "reading": "listed 2nd at WR, behind Malik Nabers"
       },
       "series": [
         {
-          "date": "2026-12-12",
-          "count": 98190
+          "date": "2026-12-01",
+          "count": 260840
+        },
+        {
+          "date": "2026-12-02",
+          "count": 1408365
+        },
+        {
+          "date": "2026-12-03",
+          "count": 1440905
+        },
+        {
+          "date": "2026-12-04",
+          "count": 387345
+        },
+        {
+          "date": "2026-12-05",
+          "count": 267050
+        },
+        {
+          "date": "2026-12-06",
+          "count": 181495
+        },
+        {
+          "date": "2026-12-13",
+          "count": 58795
         }
       ],
       "direction": null,
@@ -1174,6 +1284,26 @@
     }
   ],
   "depthMoves": [
+    {
+      "date": "2026-12-13",
+      "id": "bradley",
+      "name": "Jaden Bradley",
+      "team": "WAS",
+      "position": "WR",
+      "fromRank": 3,
+      "toRank": 6,
+      "kind": "traded"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "tipton",
+      "name": "Mason Tipton",
+      "team": "NO",
+      "position": "WR",
+      "fromRank": 6,
+      "toRank": 7,
+      "kind": "demoted"
+    },
     {
       "date": "2026-12-12",
       "id": "williams-k",
@@ -3583,16 +3713,6 @@
       "fromRank": 5,
       "toRank": 6,
       "kind": "demoted"
-    },
-    {
-      "date": "2026-11-21",
-      "id": "richardson",
-      "name": "Anthony Richardson Sr.",
-      "team": "IND",
-      "position": "QB",
-      "fromRank": 2,
-      "toRank": 1,
-      "kind": "promoted"
     }
   ]
 }
