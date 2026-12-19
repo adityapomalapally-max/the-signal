@@ -1,7 +1,7 @@
 {
   "meta": {
     "builtBy": "scripts/fetch-advstats.js",
-    "builtAt": "2026-12-18T16:41:58.081Z",
+    "builtAt": "2026-12-19T15:46:39.539Z",
     "seasons": [
       2024,
       2025,
@@ -16,7 +16,7 @@
     ],
     "defenseNote": "aggregated across every charted defender on the team; rates recomputed from totals rather than averaged across players, so a nickel corner's 12 targets do not weigh the same as a No.1 corner's season",
     "coverage": {
-      "players": 328,
+      "players": 329,
       "of": 351
     }
   },
@@ -2150,7 +2150,8 @@
             "yardsAfterCatch": 143,
             "yacPerRec": 3.2,
             "aDOT": 14,
-            "brokenTackles": 0,
+            "brokenTackles": 1,
+            "recPerBrokenTackle": 45,
             "drops": 1,
             "dropPct": 0.014,
             "passerRatingWhenTargeted": 119.1
@@ -3420,7 +3421,8 @@
             "yardsAfterCatch": 111,
             "yacPerRec": 5.8,
             "aDOT": 5.4,
-            "brokenTackles": 0,
+            "brokenTackles": 1,
+            "recPerBrokenTackle": 19,
             "drops": 2,
             "dropPct": 0.071,
             "passerRatingWhenTargeted": 73.2
@@ -4585,9 +4587,10 @@
             "yardsAfterCatch": 223,
             "yacPerRec": 7.7,
             "aDOT": 12.8,
-            "brokenTackles": 0,
-            "drops": 3,
-            "dropPct": 0.053,
+            "brokenTackles": 2,
+            "recPerBrokenTackle": 14.5,
+            "drops": 5,
+            "dropPct": 0.088,
             "passerRatingWhenTargeted": 86.4
           },
           "rushing": {
@@ -5398,10 +5401,10 @@
             "attempts": 21,
             "yards": 211,
             "firstDowns": 7,
-            "yardsBeforeContact": 125,
-            "ybcPerAttempt": 6,
-            "yardsAfterContact": 86,
-            "yacPerAttempt": 4.1,
+            "yardsBeforeContact": 123,
+            "ybcPerAttempt": 5.9,
+            "yardsAfterContact": 88,
+            "yacPerAttempt": 4.2,
             "brokenTackles": 3,
             "attPerBrokenTackle": 7
           }
@@ -5728,6 +5731,85 @@
             "yardsAfterContact": 3,
             "yacPerAttempt": 0.8,
             "brokenTackles": 0
+          }
+        }
+      }
+    },
+    "legette": {
+      "name": "Xavier Legette",
+      "pos": "WR",
+      "seasons": {
+        "2024": {
+          "receiving": {
+            "targets": 84,
+            "rec": 49,
+            "yards": 497,
+            "firstDowns": 27,
+            "yardsBeforeCatch": 385,
+            "ybcPerRec": 7.9,
+            "yardsAfterCatch": 112,
+            "yacPerRec": 2.3,
+            "aDOT": 12.3,
+            "brokenTackles": 2,
+            "recPerBrokenTackle": 24.5,
+            "drops": 7,
+            "dropPct": 0.083,
+            "passerRatingWhenTargeted": 86.3
+          },
+          "rushing": {
+            "attempts": 6,
+            "yards": 24,
+            "firstDowns": 2,
+            "yardsBeforeContact": 18,
+            "ybcPerAttempt": 3,
+            "yardsAfterContact": 6,
+            "yacPerAttempt": 1,
+            "brokenTackles": 1,
+            "attPerBrokenTackle": 6
+          }
+        },
+        "2025": {
+          "receiving": {
+            "targets": 64,
+            "rec": 35,
+            "yards": 363,
+            "firstDowns": 18,
+            "yardsBeforeCatch": 288,
+            "ybcPerRec": 8.2,
+            "yardsAfterCatch": 75,
+            "yacPerRec": 2.1,
+            "aDOT": 9.6,
+            "brokenTackles": 0,
+            "drops": 2,
+            "dropPct": 0.031,
+            "passerRatingWhenTargeted": 67.4
+          },
+          "rushing": {
+            "attempts": 1,
+            "yards": 0,
+            "firstDowns": 0,
+            "yardsBeforeContact": 0,
+            "ybcPerAttempt": 0,
+            "yardsAfterContact": 0,
+            "yacPerAttempt": 0,
+            "brokenTackles": 0
+          }
+        },
+        "2026": {
+          "receiving": {
+            "targets": 6,
+            "rec": 2,
+            "yards": 64,
+            "firstDowns": 1,
+            "yardsBeforeCatch": 54,
+            "ybcPerRec": 27,
+            "yardsAfterCatch": 10,
+            "yacPerRec": 5,
+            "aDOT": 16.2,
+            "brokenTackles": 0,
+            "drops": 1,
+            "dropPct": 0.167,
+            "passerRatingWhenTargeted": 74.3
           }
         }
       }
@@ -11514,8 +11596,8 @@
             "yardsAfterCatch": 519,
             "yacPerRec": 8.4,
             "aDOT": 2.7,
-            "brokenTackles": 6,
-            "recPerBrokenTackle": 10.3,
+            "brokenTackles": 10,
+            "recPerBrokenTackle": 6.2,
             "drops": 0,
             "dropPct": 0,
             "passerRatingWhenTargeted": 128.5
@@ -11524,10 +11606,10 @@
             "attempts": 186,
             "yards": 826,
             "firstDowns": 43,
-            "yardsBeforeContact": 470,
+            "yardsBeforeContact": 458,
             "ybcPerAttempt": 2.5,
-            "yardsAfterContact": 356,
-            "yacPerAttempt": 1.9,
+            "yardsAfterContact": 368,
+            "yacPerAttempt": 2,
             "brokenTackles": 7,
             "attPerBrokenTackle": 26.6
           }
@@ -14561,9 +14643,9 @@
             "attempts": 54,
             "yards": 191,
             "firstDowns": 6,
-            "yardsBeforeContact": 112,
-            "ybcPerAttempt": 2.1,
-            "yardsAfterContact": 79,
+            "yardsBeforeContact": 110,
+            "ybcPerAttempt": 2,
+            "yardsAfterContact": 81,
             "yacPerAttempt": 1.5,
             "brokenTackles": 5,
             "attPerBrokenTackle": 10.8
@@ -16479,10 +16561,10 @@
             "attempts": 204,
             "yards": 808,
             "firstDowns": 44,
-            "yardsBeforeContact": 452,
-            "ybcPerAttempt": 2.2,
-            "yardsAfterContact": 356,
-            "yacPerAttempt": 1.7,
+            "yardsBeforeContact": 429,
+            "ybcPerAttempt": 2.1,
+            "yardsAfterContact": 379,
+            "yacPerAttempt": 1.9,
             "brokenTackles": 13,
             "attPerBrokenTackle": 15.7
           }
@@ -17662,46 +17744,6 @@
             "yacPerAttempt": 1.9,
             "brokenTackles": 9,
             "attPerBrokenTackle": 17.9
-          }
-        }
-      }
-    },
-    "collins-b": {
-      "name": "Beaux Collins",
-      "pos": "WR",
-      "seasons": {
-        "2025": {
-          "receiving": {
-            "targets": 6,
-            "rec": 2,
-            "yards": 25,
-            "firstDowns": 1,
-            "yardsBeforeCatch": 19,
-            "ybcPerRec": 9.5,
-            "yardsAfterCatch": 6,
-            "yacPerRec": 3,
-            "aDOT": 12.2,
-            "brokenTackles": 0,
-            "drops": 0,
-            "dropPct": 0,
-            "passerRatingWhenTargeted": 7.6
-          }
-        },
-        "2026": {
-          "receiving": {
-            "targets": 4,
-            "rec": 1,
-            "yards": 6,
-            "firstDowns": 0,
-            "yardsBeforeCatch": 5,
-            "ybcPerRec": 5,
-            "yardsAfterCatch": 1,
-            "yacPerRec": 1,
-            "aDOT": 21.3,
-            "brokenTackles": 0,
-            "drops": 1,
-            "dropPct": 0.25,
-            "passerRatingWhenTargeted": 39.6
           }
         }
       }
@@ -19077,6 +19119,39 @@
         }
       }
     },
+    "coleman-kevin": {
+      "name": "Kevin Coleman Jr.",
+      "pos": "WR",
+      "seasons": {
+        "2026": {
+          "receiving": {
+            "targets": 39,
+            "rec": 15,
+            "yards": 177,
+            "firstDowns": 9,
+            "yardsBeforeCatch": 142,
+            "ybcPerRec": 9.5,
+            "yardsAfterCatch": 35,
+            "yacPerRec": 2.3,
+            "aDOT": 13.8,
+            "brokenTackles": 0,
+            "drops": 2,
+            "dropPct": 0.051,
+            "passerRatingWhenTargeted": 48.8
+          },
+          "rushing": {
+            "attempts": 4,
+            "yards": 28,
+            "firstDowns": 2,
+            "yardsBeforeContact": 19,
+            "ybcPerAttempt": 4.8,
+            "yardsAfterContact": 9,
+            "yacPerAttempt": 2.3,
+            "brokenTackles": 0
+          }
+        }
+      }
+    },
     "lane": {
       "name": "Ja'Kobi Lane",
       "pos": "WR",
@@ -19294,12 +19369,12 @@
             "attempts": 109,
             "yards": 480,
             "firstDowns": 23,
-            "yardsBeforeContact": 279,
-            "ybcPerAttempt": 2.6,
-            "yardsAfterContact": 201,
-            "yacPerAttempt": 1.8,
-            "brokenTackles": 9,
-            "attPerBrokenTackle": 12.1
+            "yardsBeforeContact": 259,
+            "ybcPerAttempt": 2.4,
+            "yardsAfterContact": 221,
+            "yacPerAttempt": 2,
+            "brokenTackles": 10,
+            "attPerBrokenTackle": 10.9
           }
         }
       }
@@ -19872,10 +19947,10 @@
             "attempts": 15,
             "yards": 59,
             "firstDowns": 3,
-            "yardsBeforeContact": 41,
-            "ybcPerAttempt": 2.7,
-            "yardsAfterContact": 18,
-            "yacPerAttempt": 1.2,
+            "yardsBeforeContact": 36,
+            "ybcPerAttempt": 2.4,
+            "yardsAfterContact": 23,
+            "yacPerAttempt": 1.5,
             "brokenTackles": 0
           }
         }
@@ -20067,29 +20142,29 @@
             "attempts": 64,
             "yards": 352,
             "firstDowns": 20,
-            "yardsBeforeContact": 229,
-            "ybcPerAttempt": 3.6,
-            "yardsAfterContact": 123,
-            "yacPerAttempt": 1.9,
-            "brokenTackles": 7,
-            "attPerBrokenTackle": 9.1
+            "yardsBeforeContact": 221,
+            "ybcPerAttempt": 3.5,
+            "yardsAfterContact": 131,
+            "yacPerAttempt": 2,
+            "brokenTackles": 8,
+            "attPerBrokenTackle": 8
           },
           "passing": {
             "attempts": 373,
-            "throwaways": 12,
-            "spikes": 2,
-            "dropsByReceivers": 21,
-            "dropPctByReceivers": 5.8,
-            "badThrows": 45,
-            "badThrowPct": 12.5,
-            "pocketTime": 2.1,
-            "timesBlitzed": 95,
-            "timesHurried": 25,
-            "timesHit": 35,
-            "timesPressured": 108,
-            "pressurePct": 23.2,
-            "onTargetThrows": 231,
-            "onTargetPct": 64.3,
+            "throwaways": 14,
+            "spikes": 3,
+            "dropsByReceivers": 23,
+            "dropPctByReceivers": 6.5,
+            "badThrows": 51,
+            "badThrowPct": 14.3,
+            "pocketTime": 2.3,
+            "timesBlitzed": 107,
+            "timesHurried": 28,
+            "timesHit": 39,
+            "timesPressured": 115,
+            "pressurePct": 24.7,
+            "onTargetThrows": 262,
+            "onTargetPct": 73.6,
             "rpoPlays": 33,
             "rpoYards": 79
           }
@@ -20675,10 +20750,10 @@
             "attempts": 56,
             "yards": 275,
             "firstDowns": 30,
-            "yardsBeforeContact": 258,
+            "yardsBeforeContact": 255,
             "ybcPerAttempt": 4.6,
-            "yardsAfterContact": 17,
-            "yacPerAttempt": 0.3,
+            "yardsAfterContact": 20,
+            "yacPerAttempt": 0.4,
             "brokenTackles": 0
           },
           "passing": {
@@ -20687,18 +20762,18 @@
             "spikes": 2,
             "dropsByReceivers": 3,
             "dropPctByReceivers": 0.8,
-            "badThrows": 48,
-            "badThrowPct": 12.8,
-            "pocketTime": 2.2,
-            "timesBlitzed": 100,
-            "timesHurried": 27,
-            "timesHit": 28,
-            "timesPressured": 75,
-            "pressurePct": 17.3,
-            "onTargetThrows": 272,
-            "onTargetPct": 72.7,
-            "rpoPlays": 24,
-            "rpoYards": 201
+            "badThrows": 55,
+            "badThrowPct": 14.7,
+            "pocketTime": 2.4,
+            "timesBlitzed": 110,
+            "timesHurried": 30,
+            "timesHit": 33,
+            "timesPressured": 83,
+            "pressurePct": 19.2,
+            "onTargetThrows": 296,
+            "onTargetPct": 79.1,
+            "rpoPlays": 27,
+            "rpoYards": 212
           }
         }
       }
@@ -23238,21 +23313,21 @@
         "missedTacklePct": 8.9
       },
       "2026": {
-        "targets": 391,
-        "completions": 263,
-        "yards": 3091,
-        "td": 20,
+        "targets": 424,
+        "completions": 287,
+        "yards": 3418,
+        "td": 23,
         "int": 11,
-        "blitzes": 147,
-        "hurries": 16,
-        "pressures": 91,
+        "blitzes": 159,
+        "hurries": 19,
+        "pressures": 99,
         "sacks": 27,
         "tackles": 933,
-        "missedTackles": 65,
+        "missedTackles": 72,
         "charted": 29,
-        "completionPctAllowed": 67.3,
-        "yardsPerTargetAllowed": 7.91,
-        "missedTacklePct": 6.5
+        "completionPctAllowed": 67.7,
+        "yardsPerTargetAllowed": 8.06,
+        "missedTacklePct": 7.2
       }
     },
     "MIA": {
@@ -23402,13 +23477,13 @@
         "yards": 3219,
         "td": 24,
         "int": 5,
-        "blitzes": 113,
+        "blitzes": 112,
         "hurries": 71,
         "pressures": 138,
         "sacks": 33,
         "tackles": 865,
         "missedTackles": 63,
-        "charted": 33,
+        "charted": 32,
         "completionPctAllowed": 69.1,
         "yardsPerTargetAllowed": 8.3,
         "missedTacklePct": 6.8
@@ -23455,9 +23530,9 @@
         "yards": 3619,
         "td": 20,
         "int": 9,
-        "blitzes": 128,
-        "hurries": 54,
-        "pressures": 110,
+        "blitzes": 127,
+        "hurries": 53,
+        "pressures": 109,
         "sacks": 26,
         "tackles": 904,
         "missedTackles": 53,
@@ -23508,13 +23583,13 @@
         "yards": 2266,
         "td": 13,
         "int": 13,
-        "blitzes": 193,
+        "blitzes": 192,
         "hurries": 42,
         "pressures": 133,
         "sacks": 36,
         "tackles": 796,
         "missedTackles": 71,
-        "charted": 27,
+        "charted": 26,
         "completionPctAllowed": 60.9,
         "yardsPerTargetAllowed": 5.57,
         "missedTacklePct": 8.2
@@ -23768,21 +23843,21 @@
         "missedTacklePct": 7.4
       },
       "2026": {
-        "targets": 467,
-        "completions": 305,
-        "yards": 3066,
-        "td": 20,
+        "targets": 509,
+        "completions": 334,
+        "yards": 3357,
+        "td": 22,
         "int": 14,
-        "blitzes": 144,
-        "hurries": 44,
-        "pressures": 139,
+        "blitzes": 161,
+        "hurries": 48,
+        "pressures": 147,
         "sacks": 35,
-        "tackles": 924,
-        "missedTackles": 69,
-        "charted": 33,
-        "completionPctAllowed": 65.3,
-        "yardsPerTargetAllowed": 6.57,
-        "missedTacklePct": 6.9
+        "tackles": 927,
+        "missedTackles": 74,
+        "charted": 34,
+        "completionPctAllowed": 65.6,
+        "yardsPerTargetAllowed": 6.6,
+        "missedTacklePct": 7.4
       }
     },
     "CHI": {
@@ -23985,16 +24060,16 @@
         "yards": 3251,
         "td": 19,
         "int": 12,
-        "blitzes": 172,
+        "blitzes": 171,
         "hurries": 60,
         "pressures": 124,
         "sacks": 27,
-        "tackles": 837,
+        "tackles": 829,
         "missedTackles": 69,
-        "charted": 29,
+        "charted": 28,
         "completionPctAllowed": 64.4,
         "yardsPerTargetAllowed": 6.77,
-        "missedTacklePct": 7.6
+        "missedTacklePct": 7.7
       }
     },
     "BUF": {
@@ -24038,16 +24113,16 @@
         "yards": 3111,
         "td": 20,
         "int": 8,
-        "blitzes": 165,
+        "blitzes": 164,
         "hurries": 37,
         "pressures": 137,
         "sacks": 29,
-        "tackles": 823,
+        "tackles": 820,
         "missedTackles": 67,
-        "charted": 33,
+        "charted": 32,
         "completionPctAllowed": 57,
         "yardsPerTargetAllowed": 6.38,
-        "missedTacklePct": 7.5
+        "missedTacklePct": 7.6
       }
     },
     "DEN": {
@@ -24203,7 +24278,7 @@
         "sacks": 24,
         "tackles": 781,
         "missedTackles": 69,
-        "charted": 28,
+        "charted": 27,
         "completionPctAllowed": 62.8,
         "yardsPerTargetAllowed": 6.75,
         "missedTacklePct": 8.1
@@ -24362,7 +24437,7 @@
         "sacks": 25,
         "tackles": 804,
         "missedTackles": 80,
-        "charted": 30,
+        "charted": 29,
         "completionPctAllowed": 62.4,
         "yardsPerTargetAllowed": 6.78,
         "missedTacklePct": 9
