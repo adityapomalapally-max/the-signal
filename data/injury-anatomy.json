@@ -1,7 +1,7 @@
 {
   "meta": {
     "builtBy": "scripts/build-injury-anatomy.js",
-    "builtAt": "2026-12-19T15:48:13.540Z",
+    "builtAt": "2026-12-20T16:04:12.750Z",
     "layers": {
       "frequency": "counted from data/injuries.json — the official NFL injury reports for this pool",
       "recovery": "from data/injury-curves.json, derived from those same reports",
@@ -12,7 +12,7 @@
       "A named condition without a research entry is listed because it genuinely occurs at that region, NOT because we have data on it. The page says so rather than printing a timeline nobody can check.",
       "Recovery figures are the median across this pool over three seasons, not a prognosis for any individual. Sample sizes are stated and several are small."
     ],
-    "totalEpisodes": 1670,
+    "totalEpisodes": 1665,
     "unmappedParts": [
       {
         "part": "Undisclosed",
@@ -48,22 +48,22 @@
       }
     ],
     "coverage": {
-      "mappedEpisodes": 1434,
-      "totalEpisodes": 1670,
+      "mappedEpisodes": 1430,
+      "totalEpisodes": 1665,
       "pct": 85.9
     }
   },
   "regions": {
     "head": {
       "label": "Head & neck",
-      "episodes": 101,
-      "players": 85,
-      "shareOfAll": 6,
+      "episodes": 99,
+      "players": 83,
+      "shareOfAll": 5.9,
       "reportedAs": [
         {
           "part": "Concussion",
-          "episodes": 73,
-          "players": 65
+          "episodes": 71,
+          "players": 63
         },
         {
           "part": "Neck",
@@ -183,14 +183,14 @@
     },
     "shoulder": {
       "label": "Shoulder",
-      "episodes": 119,
-      "players": 91,
-      "shareOfAll": 7.1,
+      "episodes": 120,
+      "players": 92,
+      "shareOfAll": 7.2,
       "reportedAs": [
         {
           "part": "Shoulder",
-          "episodes": 111,
-          "players": 85
+          "episodes": 112,
+          "players": 86
         },
         {
           "part": "Right Shoulder",
@@ -521,9 +521,9 @@
     },
     "core": {
       "label": "Ribs, chest & core",
-      "episodes": 79,
-      "players": 61,
-      "shareOfAll": 4.7,
+      "episodes": 80,
+      "players": 62,
+      "shareOfAll": 4.8,
       "reportedAs": [
         {
           "part": "Chest",
@@ -541,14 +541,14 @@
           "players": 14
         },
         {
-          "part": "Oblique",
+          "part": "Abdomen",
           "episodes": 10,
           "players": 9
         },
         {
-          "part": "Abdomen",
-          "episodes": 9,
-          "players": 8
+          "part": "Oblique",
+          "episodes": 10,
+          "players": 9
         },
         {
           "part": "Pectoral",
@@ -593,14 +593,14 @@
     },
     "back": {
       "label": "Back",
-      "episodes": 55,
-      "players": 44,
-      "shareOfAll": 3.3,
+      "episodes": 54,
+      "players": 43,
+      "shareOfAll": 3.2,
       "reportedAs": [
         {
           "part": "Back",
-          "episodes": 55,
-          "players": 44
+          "episodes": 54,
+          "players": 43
         }
       ],
       "recovery": null,
@@ -643,13 +643,13 @@
     },
     "hip": {
       "label": "Hip & groin",
-      "episodes": 137,
+      "episodes": 136,
       "players": 97,
       "shareOfAll": 8.2,
       "reportedAs": [
         {
           "part": "Hip",
-          "episodes": 74,
+          "episodes": 73,
           "players": 59
         },
         {
@@ -666,15 +666,20 @@
       "recovery": {
         "source": "injury-curves.json",
         "bucket": "Hip / Groin",
-        "absences": 6,
-        "players": 6,
-        "medianGamesMissed": 3.5,
-        "baselinePpg": 6.1,
+        "absences": 7,
+        "players": 7,
+        "medianGamesMissed": 3,
+        "baselinePpg": 5.1,
         "returnCurve": [
           {
             "label": "Games 1–2 back",
+            "n": 7,
+            "pct": 67
+          },
+          {
+            "label": "Games 3–5",
             "n": 6,
-            "pct": 70
+            "pct": 75
           }
         ],
         "examples": [
@@ -750,14 +755,14 @@
     },
     "thigh": {
       "label": "Hamstring, quad & thigh",
-      "episodes": 190,
-      "players": 126,
+      "episodes": 189,
+      "players": 125,
       "shareOfAll": 11.4,
       "reportedAs": [
         {
           "part": "Hamstring",
-          "episodes": 138,
-          "players": 95
+          "episodes": 137,
+          "players": 94
         },
         {
           "part": "Quadricep",
@@ -773,25 +778,25 @@
       "recovery": {
         "source": "injury-curves.json",
         "bucket": "Hamstring",
-        "absences": 22,
-        "players": 19,
+        "absences": 21,
+        "players": 18,
         "medianGamesMissed": 3,
-        "baselinePpg": 10.7,
+        "baselinePpg": 11.9,
         "returnCurve": [
           {
             "label": "Games 1–2 back",
-            "n": 22,
-            "pct": 78
+            "n": 21,
+            "pct": 76
           },
           {
             "label": "Games 3–5",
-            "n": 20,
+            "n": 19,
             "pct": 74
           },
           {
             "label": "Games 6–8",
-            "n": 16,
-            "pct": 73
+            "n": 15,
+            "pct": 71
           }
         ],
         "examples": [
@@ -867,38 +872,38 @@
     },
     "knee": {
       "label": "Knee",
-      "episodes": 228,
-      "players": 134,
-      "shareOfAll": 13.7,
+      "episodes": 225,
+      "players": 132,
+      "shareOfAll": 13.5,
       "reportedAs": [
         {
           "part": "Knee",
-          "episodes": 228,
-          "players": 134
+          "episodes": 225,
+          "players": 132
         }
       ],
       "recovery": {
         "source": "injury-curves.json",
         "bucket": "Knee",
-        "absences": 18,
-        "players": 18,
+        "absences": 19,
+        "players": 19,
         "medianGamesMissed": 3,
-        "baselinePpg": 12.4,
+        "baselinePpg": 10.5,
         "returnCurve": [
           {
             "label": "Games 1–2 back",
-            "n": 18,
+            "n": 19,
             "pct": 77
           },
           {
             "label": "Games 3–5",
-            "n": 17,
+            "n": 18,
             "pct": 98
           },
           {
             "label": "Games 6–8",
-            "n": 13,
-            "pct": 98
+            "n": 14,
+            "pct": 96
           }
         ],
         "examples": [
@@ -915,14 +920,14 @@
             "missed": 7
           },
           {
-            "id": "watson",
-            "name": "Christian Watson",
+            "id": "wilson-c",
+            "name": "Cedrick Wilson Jr.",
             "season": 2025,
-            "missed": 6
+            "missed": 7
           },
           {
-            "id": "pearsall",
-            "name": "Ricky Pearsall",
+            "id": "watson",
+            "name": "Christian Watson",
             "season": 2025,
             "missed": 6
           }
@@ -1035,8 +1040,8 @@
     },
     "calf": {
       "label": "Calf & shin",
-      "episodes": 61,
-      "players": 50,
+      "episodes": 62,
+      "players": 51,
       "shareOfAll": 3.7,
       "reportedAs": [
         {
@@ -1045,14 +1050,14 @@
           "players": 44
         },
         {
-          "part": "Shin",
-          "episodes": 4,
+          "part": "Fibula",
+          "episodes": 5,
           "players": 4
         },
         {
-          "part": "Fibula",
+          "part": "Shin",
           "episodes": 4,
-          "players": 3
+          "players": 4
         }
       ],
       "recovery": {
@@ -1135,38 +1140,38 @@
     },
     "ankle": {
       "label": "Ankle",
-      "episodes": 230,
-      "players": 144,
-      "shareOfAll": 13.8,
+      "episodes": 232,
+      "players": 145,
+      "shareOfAll": 13.9,
       "reportedAs": [
         {
           "part": "Ankle",
-          "episodes": 230,
-          "players": 144
+          "episodes": 232,
+          "players": 145
         }
       ],
       "recovery": {
         "source": "injury-curves.json",
         "bucket": "Ankle",
-        "absences": 17,
-        "players": 16,
+        "absences": 16,
+        "players": 15,
         "medianGamesMissed": 3,
-        "baselinePpg": 7.1,
+        "baselinePpg": 8,
         "returnCurve": [
           {
             "label": "Games 1–2 back",
-            "n": 17,
-            "pct": 81
+            "n": 16,
+            "pct": 80
           },
           {
             "label": "Games 3–5",
-            "n": 17,
-            "pct": 142
+            "n": 16,
+            "pct": 141
           },
           {
             "label": "Games 6–8",
-            "n": 10,
-            "pct": 101
+            "n": 9,
+            "pct": 98
           }
         ],
         "examples": [
@@ -1174,12 +1179,6 @@
             "id": "willis",
             "name": "Malik Willis",
             "season": 2025,
-            "missed": 9
-          },
-          {
-            "id": "thornton",
-            "name": "Tyquan Thornton",
-            "season": 2024,
             "missed": 9
           },
           {
@@ -1192,6 +1191,12 @@
             "id": "godwin",
             "name": "Chris Godwin Jr.",
             "season": 2025,
+            "missed": 5
+          },
+          {
+            "id": "mason",
+            "name": "Jordan Mason",
+            "season": 2024,
             "missed": 5
           }
         ]
@@ -1252,8 +1257,8 @@
     },
     "foot": {
       "label": "Foot & toe",
-      "episodes": 126,
-      "players": 80,
+      "episodes": 125,
+      "players": 79,
       "shareOfAll": 7.5,
       "reportedAs": [
         {
@@ -1263,8 +1268,8 @@
         },
         {
           "part": "Toe",
-          "episodes": 36,
-          "players": 31
+          "episodes": 35,
+          "players": 30
         },
         {
           "part": "Achilles",
