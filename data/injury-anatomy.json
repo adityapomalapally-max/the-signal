@@ -1,7 +1,7 @@
 {
   "meta": {
     "builtBy": "scripts/build-injury-anatomy.js",
-    "builtAt": "2026-12-23T17:51:13.277Z",
+    "builtAt": "2026-12-24T17:40:05.192Z",
     "layers": {
       "frequency": "counted from data/injuries.json — the official NFL injury reports for this pool",
       "recovery": "from data/injury-curves.json, derived from those same reports",
@@ -12,7 +12,7 @@
       "A named condition without a research entry is listed because it genuinely occurs at that region, NOT because we have data on it. The page says so rather than printing a timeline nobody can check.",
       "Recovery figures are the median across this pool over three seasons, not a prognosis for any individual. Sample sizes are stated and several are small."
     ],
-    "totalEpisodes": 1670,
+    "totalEpisodes": 1688,
     "unmappedParts": [
       {
         "part": "Undisclosed",
@@ -48,27 +48,27 @@
       }
     ],
     "coverage": {
-      "mappedEpisodes": 1434,
-      "totalEpisodes": 1670,
-      "pct": 85.9
+      "mappedEpisodes": 1449,
+      "totalEpisodes": 1688,
+      "pct": 85.8
     }
   },
   "regions": {
     "head": {
       "label": "Head & neck",
-      "episodes": 102,
-      "players": 85,
-      "shareOfAll": 6.1,
+      "episodes": 104,
+      "players": 86,
+      "shareOfAll": 6.2,
       "reportedAs": [
         {
           "part": "Concussion",
-          "episodes": 73,
-          "players": 65
+          "episodes": 74,
+          "players": 66
         },
         {
           "part": "Neck",
-          "episodes": 27,
-          "players": 23
+          "episodes": 28,
+          "players": 24
         },
         {
           "part": "Head",
@@ -183,14 +183,14 @@
     },
     "shoulder": {
       "label": "Shoulder",
-      "episodes": 119,
-      "players": 91,
-      "shareOfAll": 7.1,
+      "episodes": 121,
+      "players": 93,
+      "shareOfAll": 7.2,
       "reportedAs": [
         {
           "part": "Shoulder",
-          "episodes": 111,
-          "players": 85
+          "episodes": 113,
+          "players": 87
         },
         {
           "part": "Right Shoulder",
@@ -332,8 +332,8 @@
     },
     "arm": {
       "label": "Arm, elbow & hand",
-      "episodes": 108,
-      "players": 81,
+      "episodes": 109,
+      "players": 82,
       "shareOfAll": 6.5,
       "reportedAs": [
         {
@@ -347,14 +347,14 @@
           "players": 18
         },
         {
+          "part": "Thumb",
+          "episodes": 19,
+          "players": 16
+        },
+        {
           "part": "Elbow",
           "episodes": 18,
           "players": 11
-        },
-        {
-          "part": "Thumb",
-          "episodes": 18,
-          "players": 15
         },
         {
           "part": "Finger",
@@ -523,7 +523,7 @@
       "label": "Ribs, chest & core",
       "episodes": 78,
       "players": 60,
-      "shareOfAll": 4.7,
+      "shareOfAll": 4.6,
       "reportedAs": [
         {
           "part": "Chest",
@@ -643,8 +643,8 @@
     },
     "hip": {
       "label": "Hip & groin",
-      "episodes": 134,
-      "players": 95,
+      "episodes": 135,
+      "players": 96,
       "shareOfAll": 8,
       "reportedAs": [
         {
@@ -654,8 +654,8 @@
         },
         {
           "part": "Groin",
-          "episodes": 55,
-          "players": 39
+          "episodes": 56,
+          "players": 40
         },
         {
           "part": "Glute",
@@ -750,7 +750,7 @@
     },
     "thigh": {
       "label": "Hamstring, quad & thigh",
-      "episodes": 191,
+      "episodes": 192,
       "players": 126,
       "shareOfAll": 11.4,
       "reportedAs": [
@@ -761,7 +761,7 @@
         },
         {
           "part": "Quadricep",
-          "episodes": 47,
+          "episodes": 48,
           "players": 38
         },
         {
@@ -867,14 +867,14 @@
     },
     "knee": {
       "label": "Knee",
-      "episodes": 228,
-      "players": 133,
-      "shareOfAll": 13.7,
+      "episodes": 234,
+      "players": 139,
+      "shareOfAll": 13.9,
       "reportedAs": [
         {
           "part": "Knee",
-          "episodes": 228,
-          "players": 133
+          "episodes": 234,
+          "players": 139
         }
       ],
       "recovery": {
@@ -1037,7 +1037,7 @@
       "label": "Calf & shin",
       "episodes": 61,
       "players": 50,
-      "shareOfAll": 3.7,
+      "shareOfAll": 3.6,
       "reportedAs": [
         {
           "part": "Calf",
@@ -1135,14 +1135,14 @@
     },
     "ankle": {
       "label": "Ankle",
-      "episodes": 233,
-      "players": 146,
-      "shareOfAll": 14,
+      "episodes": 234,
+      "players": 147,
+      "shareOfAll": 13.9,
       "reportedAs": [
         {
           "part": "Ankle",
-          "episodes": 233,
-          "players": 146
+          "episodes": 234,
+          "players": 147
         }
       ],
       "recovery": {
@@ -1252,14 +1252,14 @@
     },
     "foot": {
       "label": "Foot & toe",
-      "episodes": 126,
-      "players": 79,
+      "episodes": 127,
+      "players": 80,
       "shareOfAll": 7.5,
       "reportedAs": [
         {
           "part": "Foot",
-          "episodes": 71,
-          "players": 51
+          "episodes": 72,
+          "players": 52
         },
         {
           "part": "Toe",
