@@ -1,7 +1,7 @@
 {
   "meta": {
     "builtBy": "scripts/build-injury-anatomy.js",
-    "builtAt": "2026-12-30T18:23:45.256Z",
+    "builtAt": "2026-12-31T18:35:45.438Z",
     "layers": {
       "frequency": "counted from data/injuries.json — the official NFL injury reports for this pool",
       "recovery": "from data/injury-curves.json, derived from those same reports",
@@ -12,7 +12,7 @@
       "A named condition without a research entry is listed because it genuinely occurs at that region, NOT because we have data on it. The page says so rather than printing a timeline nobody can check.",
       "Recovery figures are the median across this pool over three seasons, not a prognosis for any individual. Sample sizes are stated and several are small."
     ],
-    "totalEpisodes": 1714,
+    "totalEpisodes": 1730,
     "unmappedParts": [
       {
         "part": "Undisclosed",
@@ -48,22 +48,22 @@
       }
     ],
     "coverage": {
-      "mappedEpisodes": 1470,
-      "totalEpisodes": 1714,
-      "pct": 85.8
+      "mappedEpisodes": 1480,
+      "totalEpisodes": 1730,
+      "pct": 85.5
     }
   },
   "regions": {
     "head": {
       "label": "Head & neck",
-      "episodes": 104,
-      "players": 86,
+      "episodes": 106,
+      "players": 87,
       "shareOfAll": 6.1,
       "reportedAs": [
         {
           "part": "Concussion",
-          "episodes": 74,
-          "players": 66
+          "episodes": 76,
+          "players": 67
         },
         {
           "part": "Neck",
@@ -183,13 +183,13 @@
     },
     "shoulder": {
       "label": "Shoulder",
-      "episodes": 123,
+      "episodes": 124,
       "players": 94,
       "shareOfAll": 7.2,
       "reportedAs": [
         {
           "part": "Shoulder",
-          "episodes": 115,
+          "episodes": 116,
           "players": 88
         },
         {
@@ -332,10 +332,15 @@
     },
     "arm": {
       "label": "Arm, elbow & hand",
-      "episodes": 110,
+      "episodes": 111,
       "players": 83,
       "shareOfAll": 6.4,
       "reportedAs": [
+        {
+          "part": "Hand",
+          "episodes": 20,
+          "players": 19
+        },
         {
           "part": "Thumb",
           "episodes": 20,
@@ -345,11 +350,6 @@
           "part": "Wrist",
           "episodes": 19,
           "players": 17
-        },
-        {
-          "part": "Hand",
-          "episodes": 19,
-          "players": 18
         },
         {
           "part": "Elbow",
@@ -595,7 +595,7 @@
       "label": "Back",
       "episodes": 54,
       "players": 43,
-      "shareOfAll": 3.2,
+      "shareOfAll": 3.1,
       "reportedAs": [
         {
           "part": "Back",
@@ -644,18 +644,18 @@
     "hip": {
       "label": "Hip & groin",
       "episodes": 139,
-      "players": 98,
-      "shareOfAll": 8.1,
+      "players": 99,
+      "shareOfAll": 8,
       "reportedAs": [
         {
           "part": "Hip",
-          "episodes": 74,
-          "players": 59
+          "episodes": 76,
+          "players": 61
         },
         {
           "part": "Groin",
-          "episodes": 58,
-          "players": 41
+          "episodes": 56,
+          "players": 40
         },
         {
           "part": "Glute",
@@ -666,15 +666,15 @@
       "recovery": {
         "source": "injury-curves.json",
         "bucket": "Hip / Groin",
-        "absences": 7,
-        "players": 7,
-        "medianGamesMissed": 4,
-        "baselinePpg": 4.9,
+        "absences": 6,
+        "players": 6,
+        "medianGamesMissed": 3.5,
+        "baselinePpg": 6.1,
         "returnCurve": [
           {
             "label": "Games 1–2 back",
-            "n": 7,
-            "pct": 67
+            "n": 6,
+            "pct": 70
           }
         ],
         "examples": [
@@ -683,12 +683,6 @@
             "name": "Rashid Shaheed",
             "season": 2024,
             "missed": 11
-          },
-          {
-            "id": "vaki",
-            "name": "Sione Vaki",
-            "season": 2025,
-            "missed": 8
           },
           {
             "id": "strange",
@@ -701,6 +695,12 @@
             "name": "Brycen Tremayne",
             "season": 2025,
             "missed": 4
+          },
+          {
+            "id": "kamara",
+            "name": "Alvin Kamara",
+            "season": 2024,
+            "missed": 3
           }
         ]
       },
@@ -752,17 +752,17 @@
       "label": "Hamstring, quad & thigh",
       "episodes": 197,
       "players": 130,
-      "shareOfAll": 11.5,
+      "shareOfAll": 11.4,
       "reportedAs": [
         {
           "part": "Hamstring",
-          "episodes": 142,
-          "players": 98
+          "episodes": 141,
+          "players": 97
         },
         {
           "part": "Quadricep",
-          "episodes": 49,
-          "players": 38
+          "episodes": 50,
+          "players": 39
         },
         {
           "part": "Thigh",
@@ -867,14 +867,14 @@
     },
     "knee": {
       "label": "Knee",
-      "episodes": 238,
-      "players": 142,
-      "shareOfAll": 13.9,
+      "episodes": 242,
+      "players": 141,
+      "shareOfAll": 14,
       "reportedAs": [
         {
           "part": "Knee",
-          "episodes": 238,
-          "players": 142
+          "episodes": 242,
+          "players": 141
         }
       ],
       "recovery": {
@@ -1035,24 +1035,24 @@
     },
     "calf": {
       "label": "Calf & shin",
-      "episodes": 61,
-      "players": 50,
+      "episodes": 63,
+      "players": 52,
       "shareOfAll": 3.6,
       "reportedAs": [
         {
           "part": "Calf",
-          "episodes": 53,
-          "players": 44
+          "episodes": 54,
+          "players": 45
+        },
+        {
+          "part": "Fibula",
+          "episodes": 5,
+          "players": 4
         },
         {
           "part": "Shin",
           "episodes": 4,
           "players": 4
-        },
-        {
-          "part": "Fibula",
-          "episodes": 4,
-          "players": 3
         }
       ],
       "recovery": {
@@ -1137,7 +1137,7 @@
       "label": "Ankle",
       "episodes": 237,
       "players": 149,
-      "shareOfAll": 13.8,
+      "shareOfAll": 13.7,
       "reportedAs": [
         {
           "part": "Ankle",
@@ -1254,7 +1254,7 @@
       "label": "Foot & toe",
       "episodes": 128,
       "players": 81,
-      "shareOfAll": 7.5,
+      "shareOfAll": 7.4,
       "reportedAs": [
         {
           "part": "Foot",
