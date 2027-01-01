@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-31T18:37:27.858Z",
+    "generated": "2027-01-01T18:52:27.581Z",
     "builtBy": "scripts/build-scheme.js via lib/xfp.js",
     "seasons": [
       2024,
@@ -11,9 +11,9 @@
     "scoring": "Full PPR — 1 per reception, 0.1 per yard, 6 per touchdown — matching nflverse fantasy_points_ppr, which is what every other points figure on this site already is.",
     "method": "EMPIRICAL, NOT FITTED. A cell's price is the mean fantasy points the plays in that cell actually produced. No regression, no coefficients, nothing trained — anyone with the same CSV recomputes the same number. A season prices itself once it has the plays to do it; until then it borrows the last finished season's table, and meta.build.pricedFrom says which season paid for the prices above.",
     "build": {
-      "opportunities": 27563,
-      "targets": 14888,
-      "carries": 12675,
+      "opportunities": 27692,
+      "targets": 14975,
+      "carries": 12717,
       "playersQualified": 282,
       "passersDropped": 31,
       "minPasserAttempts": 20,
@@ -21,9 +21,9 @@
       "minOpportunities": 20,
       "fallbackPct": 1.81,
       "skippedNoLine": 0,
-      "leagueFp": 30081.8,
-      "leagueXfp": 30174.6,
-      "leagueRatio": 0.9969,
+      "leagueFp": 30256.6,
+      "leagueXfp": 30355.2,
+      "leagueRatio": 0.9968,
       "season": 2026
     },
     "caveats": [
@@ -37,15 +37,15 @@
   "cells": {
     "targets": {
       "deep|21+": {
-        "n": 1023,
+        "n": 1028,
         "catchRate": 39.5,
-        "yardsPer": 13.2,
+        "yardsPer": 13.22,
         "tdRate": 1.2,
-        "price": 1.785,
+        "price": 1.787,
         "thin": false
       },
       "inter|21+": {
-        "n": 2456,
+        "n": 2475,
         "catchRate": 60,
         "yardsPer": 10.9,
         "tdRate": 0.7,
@@ -53,35 +53,35 @@
         "thin": false
       },
       "short|21+": {
-        "n": 5772,
+        "n": 5801,
         "catchRate": 75.8,
-        "yardsPer": 6.66,
+        "yardsPer": 6.67,
         "tdRate": 0.5,
         "price": 1.455,
         "thin": false
       },
       "short|11-20": {
-        "n": 537,
-        "catchRate": 76.4,
-        "yardsPer": 6.24,
+        "n": 540,
+        "catchRate": 76.5,
+        "yardsPer": 6.25,
         "tdRate": 3.7,
-        "price": 1.611,
+        "price": 1.612,
         "thin": false
       },
       "inter|11-20": {
-        "n": 265,
-        "catchRate": 58.5,
-        "yardsPer": 9.59,
-        "tdRate": 2.3,
-        "price": 1.68,
+        "n": 267,
+        "catchRate": 58.4,
+        "yardsPer": 9.62,
+        "tdRate": 2.2,
+        "price": 1.681,
         "thin": false
       },
       "deep|6-10": {
-        "n": 116,
-        "catchRate": 35.3,
-        "yardsPer": 12.81,
-        "tdRate": 11.2,
-        "price": 2.307,
+        "n": 118,
+        "catchRate": 34.7,
+        "yardsPer": 12.59,
+        "tdRate": 11,
+        "price": 2.268,
         "thin": false
       },
       "behind|11-20": {
@@ -93,19 +93,19 @@
         "thin": false
       },
       "short|6-10": {
-        "n": 241,
-        "catchRate": 75.1,
-        "yardsPer": 5.71,
-        "tdRate": 7.9,
-        "price": 1.795,
+        "n": 243,
+        "catchRate": 75.3,
+        "yardsPer": 5.7,
+        "tdRate": 7.8,
+        "price": 1.792,
         "thin": false
       },
       "inter|endzone": {
-        "n": 308,
-        "catchRate": 37.3,
-        "yardsPer": 5.07,
-        "tdRate": 37.3,
-        "price": 3.121,
+        "n": 310,
+        "catchRate": 37.4,
+        "yardsPer": 5.08,
+        "tdRate": 37.4,
+        "price": 3.128,
         "thin": false
       },
       "short|1-5": {
@@ -117,35 +117,35 @@
         "thin": false
       },
       "behind|21+": {
-        "n": 2421,
+        "n": 2436,
         "catchRate": 80.3,
-        "yardsPer": 4.7,
+        "yardsPer": 4.72,
         "tdRate": 0.8,
-        "price": 1.319,
+        "price": 1.325,
         "thin": false
       },
       "short|endzone": {
-        "n": 471,
-        "catchRate": 46.9,
-        "yardsPer": 1.99,
-        "tdRate": 46.9,
-        "price": 3.483,
+        "n": 474,
+        "catchRate": 47.3,
+        "yardsPer": 2.02,
+        "tdRate": 47.3,
+        "price": 3.51,
         "thin": false
       },
       "deep|1-5": {
-        "n": 168,
-        "catchRate": 34.5,
-        "yardsPer": 11.77,
-        "tdRate": 20.8,
-        "price": 2.773,
+        "n": 169,
+        "catchRate": 34.3,
+        "yardsPer": 11.7,
+        "tdRate": 20.7,
+        "price": 2.756,
         "thin": false
       },
       "deep|endzone": {
-        "n": 216,
-        "catchRate": 31,
-        "yardsPer": 9.43,
-        "tdRate": 31,
-        "price": 3.114,
+        "n": 218,
+        "catchRate": 30.7,
+        "yardsPer": 9.34,
+        "tdRate": 30.7,
+        "price": 3.086,
         "thin": false
       },
       "inter|6-10": {
@@ -165,19 +165,19 @@
         "thin": true
       },
       "deep|11-20": {
-        "n": 256,
-        "catchRate": 34.8,
-        "yardsPer": 12.27,
+        "n": 257,
+        "catchRate": 34.6,
+        "yardsPer": 12.22,
         "tdRate": 5.1,
-        "price": 1.879,
+        "price": 1.872,
         "thin": false
       },
       "inter|1-5": {
-        "n": 89,
-        "catchRate": 41.6,
-        "yardsPer": 6.48,
-        "tdRate": 18,
-        "price": 2.143,
+        "n": 90,
+        "catchRate": 41.1,
+        "yardsPer": 6.41,
+        "tdRate": 17.8,
+        "price": 2.119,
         "thin": true
       },
       "behind|1-5": {
@@ -191,7 +191,7 @@
     },
     "carries": {
       "mid|early": {
-        "n": 3404,
+        "n": 3416,
         "catchRate": 0,
         "yardsPer": 4.62,
         "tdRate": 1.2,
@@ -207,27 +207,27 @@
         "thin": false
       },
       "mid|lateShort": {
-        "n": 398,
+        "n": 401,
         "catchRate": 0,
-        "yardsPer": 3.06,
+        "yardsPer": 3.04,
         "tdRate": 1,
-        "price": 0.366,
+        "price": 0.364,
         "thin": false
       },
       "rz|early": {
-        "n": 891,
+        "n": 893,
         "catchRate": 0,
-        "yardsPer": 4.03,
-        "tdRate": 4,
-        "price": 0.646,
+        "yardsPer": 4.05,
+        "tdRate": 4.1,
+        "price": 0.653,
         "thin": false
       },
       "in10|early": {
-        "n": 392,
+        "n": 394,
         "catchRate": 0,
-        "yardsPer": 2.82,
-        "tdRate": 9.7,
-        "price": 0.864,
+        "yardsPer": 2.83,
+        "tdRate": 9.9,
+        "price": 0.877,
         "thin": false
       },
       "gl|early": {
@@ -239,11 +239,11 @@
         "thin": false
       },
       "back|early": {
-        "n": 5602,
+        "n": 5623,
         "catchRate": 0,
-        "yardsPer": 4.65,
+        "yardsPer": 4.66,
         "tdRate": 0.2,
-        "price": 0.476,
+        "price": 0.477,
         "thin": false
       },
       "in10|lateLong": {
@@ -271,7 +271,7 @@
         "thin": true
       },
       "back|lateShort": {
-        "n": 399,
+        "n": 400,
         "catchRate": 0,
         "yardsPer": 3.8,
         "tdRate": 0.8,
@@ -295,11 +295,11 @@
         "thin": true
       },
       "rz|lateShort": {
-        "n": 98,
+        "n": 99,
         "catchRate": 0,
-        "yardsPer": 2.19,
-        "tdRate": 3.1,
-        "price": 0.403,
+        "yardsPer": 2.17,
+        "tdRate": 3,
+        "price": 0.399,
         "thin": true
       },
       "in10|lateShort": {
@@ -313,69 +313,69 @@
     },
     "targetsMarginal": {
       "21+": {
-        "n": 11672,
+        "n": 11740,
         "catchRate": 70.2,
-        "yardsPer": 7.72,
+        "yardsPer": 7.73,
         "tdRate": 0.7,
-        "price": 1.515,
+        "price": 1.516,
         "thin": false
       },
       "11-20": {
-        "n": 1248,
+        "n": 1254,
         "catchRate": 64.6,
         "yardsPer": 7.75,
         "tdRate": 4.3,
-        "price": 1.68,
+        "price": 1.679,
         "thin": false
       },
       "6-10": {
-        "n": 492,
-        "catchRate": 61.8,
-        "yardsPer": 7.69,
+        "n": 496,
+        "catchRate": 61.7,
+        "yardsPer": 7.65,
         "tdRate": 8.9,
-        "price": 1.924,
+        "price": 1.914,
         "thin": false
       },
       "endzone": {
-        "n": 995,
-        "catchRate": 40.5,
+        "n": 1002,
+        "catchRate": 40.6,
         "yardsPer": 4.56,
-        "tdRate": 40.5,
-        "price": 3.291,
+        "tdRate": 40.6,
+        "price": 3.299,
         "thin": false
       },
       "1-5": {
-        "n": 481,
-        "catchRate": 51.6,
-        "yardsPer": 7.11,
-        "tdRate": 27.4,
-        "price": 2.873,
+        "n": 483,
+        "catchRate": 51.3,
+        "yardsPer": 7.08,
+        "tdRate": 27.3,
+        "price": 2.861,
         "thin": false
       }
     },
     "carriesMarginal": {
       "mid": {
-        "n": 4113,
+        "n": 4128,
         "catchRate": 0,
         "yardsPer": 4.56,
         "tdRate": 1.2,
-        "price": 0.526,
+        "price": 0.525,
         "thin": false
       },
       "rz": {
-        "n": 1059,
+        "n": 1062,
         "catchRate": 0,
-        "yardsPer": 3.95,
-        "tdRate": 3.9,
-        "price": 0.627,
+        "yardsPer": 3.96,
+        "tdRate": 4,
+        "price": 0.633,
         "thin": false
       },
       "in10": {
-        "n": 459,
+        "n": 461,
         "catchRate": 0,
-        "yardsPer": 2.89,
-        "tdRate": 11.1,
-        "price": 0.956,
+        "yardsPer": 2.9,
+        "tdRate": 11.3,
+        "price": 0.967,
         "thin": false
       },
       "gl": {
@@ -387,9 +387,9 @@
         "thin": false
       },
       "back": {
-        "n": 6313,
+        "n": 6335,
         "catchRate": 0,
-        "yardsPer": 4.72,
+        "yardsPer": 4.73,
         "tdRate": 0.2,
         "price": 0.485,
         "thin": false
@@ -55836,16 +55836,16 @@
         "targets": 146,
         "carries": 1,
         "fp": 237.7,
-        "xfp": 257.3,
-        "diff": -19.6,
+        "xfp": 257.5,
+        "diff": -19.8,
         "fpPerG": 15.85,
-        "xfpPerG": 17.16,
-        "diffPerG": -1.31,
+        "xfpPerG": 17.17,
+        "diffPerG": -1.32,
         "weeks": [
           {
             "week": 1,
             "fp": 24.5,
-            "xfp": 24,
+            "xfp": 24.1,
             "opps": 13
           },
           {
@@ -55869,7 +55869,7 @@
           {
             "week": 5,
             "fp": 21.6,
-            "xfp": 17.3,
+            "xfp": 17.4,
             "opps": 10
           },
           {
@@ -55940,11 +55940,11 @@
         "targets": 32,
         "carries": 175,
         "fp": 154.7,
-        "xfp": 146.8,
-        "diff": 7.9,
+        "xfp": 147.1,
+        "diff": 7.6,
         "fpPerG": 10.31,
-        "xfpPerG": 9.78,
-        "diffPerG": 0.53,
+        "xfpPerG": 9.81,
+        "diffPerG": 0.51,
         "weeks": [
           {
             "week": 1,
@@ -55979,13 +55979,13 @@
           {
             "week": 6,
             "fp": 5.8,
-            "xfp": 12.5,
+            "xfp": 12.6,
             "opps": 20
           },
           {
             "week": 7,
             "fp": 7.9,
-            "xfp": 8.3,
+            "xfp": 8.4,
             "opps": 11
           },
           {
@@ -56003,7 +56003,7 @@
           {
             "week": 10,
             "fp": 1.4,
-            "xfp": 3.9,
+            "xfp": 4,
             "opps": 6
           },
           {
@@ -56021,7 +56021,7 @@
           {
             "week": 13,
             "fp": 21.8,
-            "xfp": 18.4,
+            "xfp": 18.5,
             "opps": 31
           },
           {
@@ -56044,10 +56044,10 @@
         "targets": 55,
         "carries": 0,
         "fp": 105.8,
-        "xfp": 102.6,
-        "diff": 3.2,
+        "xfp": 102.5,
+        "diff": 3.3,
         "fpPerG": 8.82,
-        "xfpPerG": 8.55,
+        "xfpPerG": 8.54,
         "diffPerG": 0.27,
         "weeks": [
           {
@@ -56095,7 +56095,7 @@
           {
             "week": 12,
             "fp": 16.3,
-            "xfp": 7.8,
+            "xfp": 7.7,
             "opps": 4
           },
           {
@@ -56130,11 +56130,11 @@
         "targets": 17,
         "carries": 89,
         "fp": 67.2,
-        "xfp": 78.1,
-        "diff": -10.9,
+        "xfp": 78.2,
+        "diff": -11,
         "fpPerG": 9.6,
-        "xfpPerG": 11.16,
-        "diffPerG": -1.56,
+        "xfpPerG": 11.18,
+        "diffPerG": -1.58,
         "weeks": [
           {
             "week": 1,
@@ -56151,7 +56151,7 @@
           {
             "week": 3,
             "fp": 21.9,
-            "xfp": 20.5,
+            "xfp": 20.6,
             "opps": 26
           },
           {
@@ -56190,7 +56190,7 @@
         "diff": -8.9,
         "fpPerG": 7.56,
         "xfpPerG": 8.83,
-        "diffPerG": -1.27,
+        "diffPerG": -1.28,
         "weeks": [
           {
             "week": 1,
@@ -56242,11 +56242,11 @@
         "targets": 26,
         "carries": 227,
         "fp": 159.1,
-        "xfp": 180.7,
-        "diff": -21.6,
+        "xfp": 181.1,
+        "diff": -22,
         "fpPerG": 10.61,
-        "xfpPerG": 12.04,
-        "diffPerG": -1.44,
+        "xfpPerG": 12.08,
+        "diffPerG": -1.47,
         "weeks": [
           {
             "week": 1,
@@ -56275,7 +56275,7 @@
           {
             "week": 5,
             "fp": 4.9,
-            "xfp": 8.7,
+            "xfp": 8.8,
             "opps": 15
           },
           {
@@ -56329,13 +56329,13 @@
           {
             "week": 15,
             "fp": 10.6,
-            "xfp": 15.2,
+            "xfp": 15.3,
             "opps": 17
           },
           {
             "week": 16,
             "fp": 10.8,
-            "xfp": 15.3,
+            "xfp": 15.4,
             "opps": 25
           }
         ]
@@ -56415,7 +56415,7 @@
           {
             "week": 15,
             "fp": 6.3,
-            "xfp": 7.4,
+            "xfp": 7.3,
             "opps": 4
           },
           {
@@ -56435,8 +56435,8 @@
         "xfp": 78.6,
         "diff": -20.1,
         "fpPerG": 4.18,
-        "xfpPerG": 5.61,
-        "diffPerG": -1.43,
+        "xfpPerG": 5.62,
+        "diffPerG": -1.44,
         "weeks": [
           {
             "week": 1,
@@ -56459,7 +56459,7 @@
           {
             "week": 4,
             "fp": 11.3,
-            "xfp": 12.9,
+            "xfp": 13,
             "opps": 16
           },
           {
@@ -56539,7 +56539,7 @@
           {
             "week": 1,
             "fp": 10.6,
-            "xfp": 11.9,
+            "xfp": 11.8,
             "opps": 7
           },
           {
@@ -56557,13 +56557,13 @@
           {
             "week": 4,
             "fp": 16.5,
-            "xfp": 26.4,
+            "xfp": 26.5,
             "opps": 13
           },
           {
             "week": 5,
             "fp": 7,
-            "xfp": 11.7,
+            "xfp": 11.6,
             "opps": 7
           },
           {
@@ -56581,7 +56581,7 @@
           {
             "week": 8,
             "fp": 26.8,
-            "xfp": 34.1,
+            "xfp": 34,
             "opps": 16
           },
           {
@@ -56601,8 +56601,8 @@
         "xfp": 54.4,
         "diff": -11.5,
         "fpPerG": 5.36,
-        "xfpPerG": 6.79,
-        "diffPerG": -1.43,
+        "xfpPerG": 6.8,
+        "diffPerG": -1.44,
         "weeks": [
           {
             "week": 1,
@@ -56664,7 +56664,7 @@
         "diff": -6.9,
         "fpPerG": 7.76,
         "xfpPerG": 8.26,
-        "diffPerG": -0.5,
+        "diffPerG": -0.49,
         "weeks": [
           {
             "week": 1,
@@ -56693,7 +56693,7 @@
           {
             "week": 6,
             "fp": 6.7,
-            "xfp": 6,
+            "xfp": 5.9,
             "opps": 3
           },
           {
@@ -56705,7 +56705,7 @@
           {
             "week": 9,
             "fp": 13.3,
-            "xfp": 8.7,
+            "xfp": 8.6,
             "opps": 5
           },
           {
@@ -56735,7 +56735,7 @@
           {
             "week": 14,
             "fp": 24.6,
-            "xfp": 13.3,
+            "xfp": 13.4,
             "opps": 8
           },
           {
@@ -56833,7 +56833,7 @@
           {
             "week": 14,
             "fp": 10.3,
-            "xfp": 3.3,
+            "xfp": 3.2,
             "opps": 2
           },
           {
@@ -56936,16 +56936,16 @@
         "targets": 58,
         "carries": 212,
         "fp": 192.5,
-        "xfp": 196.1,
-        "diff": -3.6,
+        "xfp": 196.5,
+        "diff": -4,
         "fpPerG": 12.83,
-        "xfpPerG": 13.07,
-        "diffPerG": -0.24,
+        "xfpPerG": 13.1,
+        "diffPerG": -0.27,
         "weeks": [
           {
             "week": 1,
             "fp": 12.3,
-            "xfp": 15.1,
+            "xfp": 15.2,
             "opps": 16
           },
           {
@@ -56963,13 +56963,13 @@
           {
             "week": 4,
             "fp": 15.6,
-            "xfp": 16.9,
+            "xfp": 17,
             "opps": 23
           },
           {
             "week": 5,
             "fp": 36.8,
-            "xfp": 15.7,
+            "xfp": 15.8,
             "opps": 21
           },
           {
@@ -57005,13 +57005,13 @@
           {
             "week": 12,
             "fp": 5.6,
-            "xfp": 12.7,
+            "xfp": 12.8,
             "opps": 22
           },
           {
             "week": 13,
             "fp": 11.7,
-            "xfp": 14.1,
+            "xfp": 14.2,
             "opps": 21
           },
           {
@@ -57040,11 +57040,11 @@
         "targets": 109,
         "carries": 1,
         "fp": 148.5,
-        "xfp": 196.6,
-        "diff": -48.1,
+        "xfp": 196.5,
+        "diff": -48,
         "fpPerG": 9.9,
-        "xfpPerG": 13.11,
-        "diffPerG": -3.21,
+        "xfpPerG": 13.1,
+        "diffPerG": -3.2,
         "weeks": [
           {
             "week": 1,
@@ -57067,7 +57067,7 @@
           {
             "week": 4,
             "fp": 16.5,
-            "xfp": 14.5,
+            "xfp": 14.6,
             "opps": 9
           },
           {
@@ -57079,19 +57079,19 @@
           {
             "week": 6,
             "fp": 20.3,
-            "xfp": 24.9,
+            "xfp": 25,
             "opps": 15
           },
           {
             "week": 7,
             "fp": 7.6,
-            "xfp": 11.9,
+            "xfp": 11.8,
             "opps": 6
           },
           {
             "week": 8,
             "fp": 1.4,
-            "xfp": 11.2,
+            "xfp": 11.3,
             "opps": 6
           },
           {
@@ -57121,7 +57121,7 @@
           {
             "week": 14,
             "fp": 12.1,
-            "xfp": 10.5,
+            "xfp": 10.4,
             "opps": 6
           },
           {
@@ -57144,16 +57144,16 @@
         "targets": 65,
         "carries": 258,
         "fp": 265.7,
-        "xfp": 256.9,
-        "diff": 8.8,
+        "xfp": 257.3,
+        "diff": 8.4,
         "fpPerG": 18.98,
-        "xfpPerG": 18.35,
-        "diffPerG": 0.63,
+        "xfpPerG": 18.38,
+        "diffPerG": 0.6,
         "weeks": [
           {
             "week": 1,
             "fp": 31.3,
-            "xfp": 23.9,
+            "xfp": 24,
             "opps": 31
           },
           {
@@ -57177,7 +57177,7 @@
           {
             "week": 5,
             "fp": 15.8,
-            "xfp": 21.1,
+            "xfp": 21.2,
             "opps": 24
           },
           {
@@ -57201,13 +57201,13 @@
           {
             "week": 9,
             "fp": 26.7,
-            "xfp": 21.9,
+            "xfp": 22,
             "opps": 26
           },
           {
             "week": 10,
             "fp": 17.7,
-            "xfp": 17.9,
+            "xfp": 18,
             "opps": 21
           },
           {
@@ -57219,7 +57219,7 @@
           {
             "week": 13,
             "fp": 15.2,
-            "xfp": 24.1,
+            "xfp": 24.2,
             "opps": 26
           },
           {
@@ -57242,11 +57242,11 @@
         "targets": 37,
         "carries": 94,
         "fp": 83.5,
-        "xfp": 108.2,
-        "diff": -24.7,
+        "xfp": 108.4,
+        "diff": -24.9,
         "fpPerG": 6.96,
-        "xfpPerG": 9.01,
-        "diffPerG": -2.05,
+        "xfpPerG": 9.03,
+        "diffPerG": -2.07,
         "weeks": [
           {
             "week": 1,
@@ -57269,7 +57269,7 @@
           {
             "week": 7,
             "fp": 14.6,
-            "xfp": 13.5,
+            "xfp": 13.6,
             "opps": 15
           },
           {
@@ -57305,7 +57305,7 @@
           {
             "week": 14,
             "fp": 4.5,
-            "xfp": 7.2,
+            "xfp": 7.3,
             "opps": 9
           },
           {
@@ -57328,11 +57328,11 @@
         "targets": 59,
         "carries": 8,
         "fp": 132,
-        "xfp": 108.4,
-        "diff": 23.6,
+        "xfp": 108.5,
+        "diff": 23.5,
         "fpPerG": 9.43,
-        "xfpPerG": 7.74,
-        "diffPerG": 1.69,
+        "xfpPerG": 7.75,
+        "diffPerG": 1.68,
         "weeks": [
           {
             "week": 1,
@@ -57355,7 +57355,7 @@
           {
             "week": 4,
             "fp": 10.7,
-            "xfp": 9.6,
+            "xfp": 9.7,
             "opps": 5
           },
           {
@@ -57429,8 +57429,8 @@
         "xfp": 34.7,
         "diff": -8.2,
         "fpPerG": 3.31,
-        "xfpPerG": 4.33,
-        "diffPerG": -1.02,
+        "xfpPerG": 4.34,
+        "diffPerG": -1.03,
         "weeks": [
           {
             "week": 1,
@@ -57471,7 +57471,7 @@
           {
             "week": 15,
             "fp": 0.9,
-            "xfp": 6.5,
+            "xfp": 6.6,
             "opps": 3
           },
           {
@@ -57488,11 +57488,11 @@
         "targets": 11,
         "carries": 72,
         "fp": 65.1,
-        "xfp": 56.6,
-        "diff": 8.5,
+        "xfp": 56.7,
+        "diff": 8.4,
         "fpPerG": 8.14,
-        "xfpPerG": 7.07,
-        "diffPerG": 1.06,
+        "xfpPerG": 7.09,
+        "diffPerG": 1.05,
         "weeks": [
           {
             "week": 1,
@@ -57527,7 +57527,7 @@
           {
             "week": 6,
             "fp": 3,
-            "xfp": 4.5,
+            "xfp": 4.6,
             "opps": 4
           },
           {
@@ -57550,11 +57550,11 @@
         "targets": 74,
         "carries": 0,
         "fp": 123.4,
-        "xfp": 126.4,
-        "diff": -3,
+        "xfp": 126.5,
+        "diff": -3.1,
         "fpPerG": 8.23,
-        "xfpPerG": 8.43,
-        "diffPerG": -0.2,
+        "xfpPerG": 8.44,
+        "diffPerG": -0.21,
         "weeks": [
           {
             "week": 1,
@@ -57583,7 +57583,7 @@
           {
             "week": 5,
             "fp": 15.2,
-            "xfp": 12.4,
+            "xfp": 12.5,
             "opps": 6
           },
           {
@@ -57595,7 +57595,7 @@
           {
             "week": 7,
             "fp": 13.2,
-            "xfp": 9,
+            "xfp": 9.1,
             "opps": 5
           },
           {
@@ -57613,7 +57613,7 @@
           {
             "week": 10,
             "fp": 9,
-            "xfp": 7.7,
+            "xfp": 7.8,
             "opps": 5
           },
           {
@@ -57654,10 +57654,10 @@
         "targets": 57,
         "carries": 0,
         "fp": 105,
-        "xfp": 107,
-        "diff": -2,
+        "xfp": 106.9,
+        "diff": -1.9,
         "fpPerG": 8.08,
-        "xfpPerG": 8.23,
+        "xfpPerG": 8.22,
         "diffPerG": -0.15,
         "weeks": [
           {
@@ -57844,16 +57844,16 @@
         "targets": 39,
         "carries": 0,
         "fp": 67.7,
-        "xfp": 72.8,
-        "diff": -5.1,
+        "xfp": 72.7,
+        "diff": -5,
         "fpPerG": 6.15,
-        "xfpPerG": 6.62,
-        "diffPerG": -0.46,
+        "xfpPerG": 6.61,
+        "diffPerG": -0.45,
         "weeks": [
           {
             "week": 1,
             "fp": 5.6,
-            "xfp": 12.2,
+            "xfp": 12.1,
             "opps": 6
           },
           {
@@ -57865,7 +57865,7 @@
           {
             "week": 3,
             "fp": 15,
-            "xfp": 10.8,
+            "xfp": 10.7,
             "opps": 6
           },
           {
@@ -57998,11 +57998,11 @@
         "targets": 43,
         "carries": 0,
         "fp": 85,
-        "xfp": 77.5,
-        "diff": 7.5,
+        "xfp": 77.7,
+        "diff": 7.3,
         "fpPerG": 6.07,
-        "xfpPerG": 5.54,
-        "diffPerG": 0.53,
+        "xfpPerG": 5.55,
+        "diffPerG": 0.52,
         "weeks": [
           {
             "week": 1,
@@ -58096,11 +58096,11 @@
         "targets": 93,
         "carries": 0,
         "fp": 149.3,
-        "xfp": 158.9,
-        "diff": -9.6,
+        "xfp": 159,
+        "diff": -9.7,
         "fpPerG": 9.95,
-        "xfpPerG": 10.59,
-        "diffPerG": -0.64,
+        "xfpPerG": 10.6,
+        "diffPerG": -0.65,
         "weeks": [
           {
             "week": 1,
@@ -58153,7 +58153,7 @@
           {
             "week": 10,
             "fp": 11.1,
-            "xfp": 11.3,
+            "xfp": 11.4,
             "opps": 7
           },
           {
@@ -58189,7 +58189,7 @@
           {
             "week": 16,
             "fp": 14.9,
-            "xfp": 15.9,
+            "xfp": 16,
             "opps": 8
           }
         ]
@@ -58209,13 +58209,13 @@
           {
             "week": 1,
             "fp": 5.7,
-            "xfp": 6.7,
+            "xfp": 6.6,
             "opps": 4
           },
           {
             "week": 2,
             "fp": 14.2,
-            "xfp": 15.5,
+            "xfp": 15.4,
             "opps": 9
           },
           {
@@ -58310,11 +58310,11 @@
         "targets": 60,
         "carries": 264,
         "fp": 260.1,
-        "xfp": 274.4,
-        "diff": -14.3,
+        "xfp": 274.8,
+        "diff": -14.7,
         "fpPerG": 17.34,
-        "xfpPerG": 18.29,
-        "diffPerG": -0.95,
+        "xfpPerG": 18.32,
+        "diffPerG": -0.98,
         "weeks": [
           {
             "week": 1,
@@ -58361,13 +58361,13 @@
           {
             "week": 8,
             "fp": 8.7,
-            "xfp": 14.9,
+            "xfp": 15,
             "opps": 13
           },
           {
             "week": 9,
             "fp": 11.4,
-            "xfp": 14.5,
+            "xfp": 14.6,
             "opps": 18
           },
           {
@@ -58379,7 +58379,7 @@
           {
             "week": 11,
             "fp": 6.7,
-            "xfp": 12.3,
+            "xfp": 12.4,
             "opps": 16
           },
           {
@@ -58410,15 +58410,15 @@
       },
       "00-0039064": {
         "team": "BAL",
-        "games": 14,
-        "targets": 118,
-        "carries": 10,
-        "fp": 221.4,
-        "xfp": 189.1,
-        "diff": 32.3,
-        "fpPerG": 15.81,
-        "xfpPerG": 13.51,
-        "diffPerG": 2.3,
+        "games": 15,
+        "targets": 129,
+        "carries": 11,
+        "fp": 244.3,
+        "xfp": 208,
+        "diff": 36.3,
+        "fpPerG": 16.29,
+        "xfpPerG": 13.87,
+        "diffPerG": 2.42,
         "weeks": [
           {
             "week": 1,
@@ -58429,7 +58429,7 @@
           {
             "week": 3,
             "fp": 15.4,
-            "xfp": 11.7,
+            "xfp": 11.6,
             "opps": 7
           },
           {
@@ -58447,7 +58447,7 @@
           {
             "week": 6,
             "fp": 12.7,
-            "xfp": 17.7,
+            "xfp": 17.8,
             "opps": 12
           },
           {
@@ -58495,7 +58495,7 @@
           {
             "week": 15,
             "fp": 10.4,
-            "xfp": 14.4,
+            "xfp": 14.5,
             "opps": 10
           },
           {
@@ -58503,20 +58503,26 @@
             "fp": 10.9,
             "xfp": 15.9,
             "opps": 10
+          },
+          {
+            "week": 17,
+            "fp": 22.9,
+            "xfp": 18.7,
+            "opps": 12
           }
         ]
       },
       "00-0032764": {
         "team": "BAL",
-        "games": 15,
-        "targets": 32,
-        "carries": 260,
-        "fp": 216.5,
-        "xfp": 228.5,
-        "diff": -12,
-        "fpPerG": 14.43,
-        "xfpPerG": 15.24,
-        "diffPerG": -0.8,
+        "games": 16,
+        "targets": 33,
+        "carries": 276,
+        "fp": 241.2,
+        "xfp": 238.6,
+        "diff": 2.6,
+        "fpPerG": 15.07,
+        "xfpPerG": 14.91,
+        "diffPerG": 0.16,
         "weeks": [
           {
             "week": 1,
@@ -58527,25 +58533,25 @@
           {
             "week": 2,
             "fp": 17.7,
-            "xfp": 14.6,
+            "xfp": 14.7,
             "opps": 19
           },
           {
             "week": 3,
             "fp": 21.9,
-            "xfp": 27.9,
+            "xfp": 28,
             "opps": 27
           },
           {
             "week": 4,
             "fp": 15.9,
-            "xfp": 19,
+            "xfp": 19.1,
             "opps": 25
           },
           {
             "week": 5,
             "fp": 19,
-            "xfp": 19.3,
+            "xfp": 19.4,
             "opps": 26
           },
           {
@@ -58557,13 +58563,13 @@
           {
             "week": 7,
             "fp": 5.9,
-            "xfp": 12.1,
+            "xfp": 12.2,
             "opps": 19
           },
           {
             "week": 8,
             "fp": 14,
-            "xfp": 10.8,
+            "xfp": 10.9,
             "opps": 13
           },
           {
@@ -58581,7 +58587,7 @@
           {
             "week": 11,
             "fp": 21.1,
-            "xfp": 13.8,
+            "xfp": 13.9,
             "opps": 18
           },
           {
@@ -58593,7 +58599,7 @@
           {
             "week": 14,
             "fp": 8.6,
-            "xfp": 13.3,
+            "xfp": 13.4,
             "opps": 16
           },
           {
@@ -58607,6 +58613,12 @@
             "fp": 2.4,
             "xfp": 8.7,
             "opps": 17
+          },
+          {
+            "week": 17,
+            "fp": 24.7,
+            "xfp": 9.5,
+            "opps": 17
           }
         ]
       },
@@ -58616,11 +58628,11 @@
         "targets": 51,
         "carries": 0,
         "fp": 69.2,
-        "xfp": 93.5,
-        "diff": -24.3,
+        "xfp": 93.4,
+        "diff": -24.2,
         "fpPerG": 4.61,
         "xfpPerG": 6.23,
-        "diffPerG": -1.62,
+        "diffPerG": -1.61,
         "weeks": [
           {
             "week": 1,
@@ -58649,7 +58661,7 @@
           {
             "week": 5,
             "fp": 5.4,
-            "xfp": 17.1,
+            "xfp": 17,
             "opps": 8
           },
           {
@@ -58716,15 +58728,15 @@
       },
       "00-0040879": {
         "team": "BAL",
-        "games": 10,
-        "targets": 22,
+        "games": 11,
+        "targets": 25,
         "carries": 0,
-        "fp": 42.7,
-        "xfp": 34.6,
-        "diff": 8.1,
-        "fpPerG": 4.27,
-        "xfpPerG": 3.46,
-        "diffPerG": 0.81,
+        "fp": 52.3,
+        "xfp": 39.1,
+        "diff": 13.2,
+        "fpPerG": 4.75,
+        "xfpPerG": 3.55,
+        "diffPerG": 1.2,
         "weeks": [
           {
             "week": 1,
@@ -58735,7 +58747,7 @@
           {
             "week": 3,
             "fp": 10.3,
-            "xfp": 4.9,
+            "xfp": 5,
             "opps": 2
           },
           {
@@ -58785,6 +58797,12 @@
             "fp": 5.8,
             "xfp": 5.8,
             "opps": 4
+          },
+          {
+            "week": 17,
+            "fp": 9.6,
+            "xfp": 4.5,
+            "opps": 3
           }
         ]
       },
@@ -58794,11 +58812,11 @@
         "targets": 96,
         "carries": 4,
         "fp": 144.2,
-        "xfp": 159.3,
-        "diff": -15.1,
+        "xfp": 159.4,
+        "diff": -15.2,
         "fpPerG": 11.09,
         "xfpPerG": 12.26,
-        "diffPerG": -1.16,
+        "diffPerG": -1.17,
         "weeks": [
           {
             "week": 1,
@@ -58809,7 +58827,7 @@
           {
             "week": 2,
             "fp": 14.4,
-            "xfp": 12.2,
+            "xfp": 12.3,
             "opps": 8
           },
           {
@@ -58882,15 +58900,15 @@
       },
       "00-0034753": {
         "team": "BAL",
-        "games": 15,
-        "targets": 69,
+        "games": 16,
+        "targets": 72,
         "carries": 2,
-        "fp": 102.4,
-        "xfp": 111.7,
-        "diff": -9.3,
-        "fpPerG": 6.83,
-        "xfpPerG": 7.45,
-        "diffPerG": -0.62,
+        "fp": 105.6,
+        "xfp": 116.4,
+        "diff": -10.8,
+        "fpPerG": 6.6,
+        "xfpPerG": 7.27,
+        "diffPerG": -0.67,
         "weeks": [
           {
             "week": 1,
@@ -58913,7 +58931,7 @@
           {
             "week": 4,
             "fp": 13.7,
-            "xfp": 12.4,
+            "xfp": 12.5,
             "opps": 6
           },
           {
@@ -58981,20 +58999,26 @@
             "fp": 8.9,
             "xfp": 8.6,
             "opps": 6
+          },
+          {
+            "week": 17,
+            "fp": 3.2,
+            "xfp": 4.6,
+            "opps": 3
           }
         ]
       },
       "00-0040870": {
         "team": "BAL",
-        "games": 8,
-        "targets": 43,
+        "games": 9,
+        "targets": 46,
         "carries": 0,
-        "fp": 61.1,
-        "xfp": 83.8,
-        "diff": -22.7,
-        "fpPerG": 7.64,
-        "xfpPerG": 10.48,
-        "diffPerG": -2.84,
+        "fp": 65.7,
+        "xfp": 88.5,
+        "diff": -22.8,
+        "fpPerG": 7.3,
+        "xfpPerG": 9.83,
+        "diffPerG": -2.53,
         "weeks": [
           {
             "week": 1,
@@ -59023,19 +59047,19 @@
           {
             "week": 10,
             "fp": 9.1,
-            "xfp": 22.2,
+            "xfp": 22.1,
             "opps": 11
           },
           {
             "week": 14,
             "fp": 11,
-            "xfp": 8.7,
+            "xfp": 8.8,
             "opps": 4
           },
           {
             "week": 15,
             "fp": 10.3,
-            "xfp": 14.1,
+            "xfp": 14,
             "opps": 7
           },
           {
@@ -59043,20 +59067,26 @@
             "fp": 12.8,
             "xfp": 11.5,
             "opps": 7
+          },
+          {
+            "week": 17,
+            "fp": 4.6,
+            "xfp": 4.6,
+            "opps": 3
           }
         ]
       },
       "00-0034975": {
         "team": "BAL",
-        "games": 15,
-        "targets": 55,
-        "carries": 77,
-        "fp": 147.2,
-        "xfp": 121.5,
-        "diff": 25.7,
-        "fpPerG": 9.81,
-        "xfpPerG": 8.1,
-        "diffPerG": 1.71,
+        "games": 16,
+        "targets": 61,
+        "carries": 87,
+        "fp": 162.2,
+        "xfp": 134.7,
+        "diff": 27.5,
+        "fpPerG": 10.14,
+        "xfpPerG": 8.42,
+        "diffPerG": 1.72,
         "weeks": [
           {
             "week": 1,
@@ -59067,7 +59097,7 @@
           {
             "week": 2,
             "fp": 3.8,
-            "xfp": 3.6,
+            "xfp": 3.7,
             "opps": 4
           },
           {
@@ -59103,7 +59133,7 @@
           {
             "week": 8,
             "fp": 7.5,
-            "xfp": 14.7,
+            "xfp": 14.8,
             "opps": 11
           },
           {
@@ -59133,13 +59163,13 @@
           {
             "week": 14,
             "fp": 12.9,
-            "xfp": 7.9,
+            "xfp": 8,
             "opps": 7
           },
           {
             "week": 15,
             "fp": 13,
-            "xfp": 13.1,
+            "xfp": 13.2,
             "opps": 14
           },
           {
@@ -59147,6 +59177,12 @@
             "fp": 17.3,
             "xfp": 10.5,
             "opps": 18
+          },
+          {
+            "week": 17,
+            "fp": 15,
+            "xfp": 12.9,
+            "opps": 16
           }
         ]
       },
@@ -59156,11 +59192,11 @@
         "targets": 26,
         "carries": 4,
         "fp": 38.5,
-        "xfp": 49.3,
-        "diff": -10.8,
+        "xfp": 49.4,
+        "diff": -10.9,
         "fpPerG": 3.85,
-        "xfpPerG": 4.93,
-        "diffPerG": -1.08,
+        "xfpPerG": 4.94,
+        "diffPerG": -1.09,
         "weeks": [
           {
             "week": 1,
@@ -59219,7 +59255,7 @@
           {
             "week": 16,
             "fp": 5,
-            "xfp": 9.9,
+            "xfp": 10,
             "opps": 6
           }
         ]
@@ -59230,11 +59266,11 @@
         "targets": 45,
         "carries": 0,
         "fp": 77.3,
-        "xfp": 83.3,
-        "diff": -6,
+        "xfp": 83.2,
+        "diff": -5.9,
         "fpPerG": 5.95,
-        "xfpPerG": 6.41,
-        "diffPerG": -0.46,
+        "xfpPerG": 6.4,
+        "diffPerG": -0.45,
         "weeks": [
           {
             "week": 1,
@@ -59245,13 +59281,13 @@
           {
             "week": 2,
             "fp": 21.8,
-            "xfp": 16.7,
+            "xfp": 16.6,
             "opps": 9
           },
           {
             "week": 3,
             "fp": 5.7,
-            "xfp": 6.7,
+            "xfp": 6.8,
             "opps": 3
           },
           {
@@ -59293,7 +59329,7 @@
           {
             "week": 10,
             "fp": 7.2,
-            "xfp": 9.2,
+            "xfp": 9.1,
             "opps": 5
           },
           {
@@ -59322,10 +59358,10 @@
         "targets": 8,
         "carries": 67,
         "fp": 63.8,
-        "xfp": 52.8,
-        "diff": 11,
+        "xfp": 52.9,
+        "diff": 10.9,
         "fpPerG": 4.91,
-        "xfpPerG": 4.06,
+        "xfpPerG": 4.07,
         "diffPerG": 0.84,
         "weeks": [
           {
@@ -59349,7 +59385,7 @@
           {
             "week": 4,
             "fp": 4.8,
-            "xfp": 6.3,
+            "xfp": 6.4,
             "opps": 8
           },
           {
@@ -59373,7 +59409,7 @@
           {
             "week": 8,
             "fp": 2.9,
-            "xfp": 2.5,
+            "xfp": 2.6,
             "opps": 5
           },
           {
@@ -59385,7 +59421,7 @@
           {
             "week": 10,
             "fp": 13.7,
-            "xfp": 8.2,
+            "xfp": 8.3,
             "opps": 12
           },
           {
@@ -59414,22 +59450,22 @@
         "targets": 31,
         "carries": 306,
         "fp": 276.9,
-        "xfp": 245.2,
-        "diff": 31.7,
+        "xfp": 245.7,
+        "diff": 31.2,
         "fpPerG": 18.46,
-        "xfpPerG": 16.35,
-        "diffPerG": 2.11,
+        "xfpPerG": 16.38,
+        "diffPerG": 2.08,
         "weeks": [
           {
             "week": 1,
             "fp": 9.9,
-            "xfp": 12.5,
+            "xfp": 12.6,
             "opps": 17
           },
           {
             "week": 2,
             "fp": 20.9,
-            "xfp": 20.8,
+            "xfp": 20.9,
             "opps": 24
           },
           {
@@ -59441,19 +59477,19 @@
           {
             "week": 4,
             "fp": 16.3,
-            "xfp": 9.8,
+            "xfp": 9.9,
             "opps": 14
           },
           {
             "week": 5,
             "fp": 24.8,
-            "xfp": 20.3,
+            "xfp": 20.4,
             "opps": 26
           },
           {
             "week": 6,
             "fp": 24.3,
-            "xfp": 17.7,
+            "xfp": 17.8,
             "opps": 25
           },
           {
@@ -59465,7 +59501,7 @@
           {
             "week": 9,
             "fp": 16.7,
-            "xfp": 19.9,
+            "xfp": 20,
             "opps": 32
           },
           {
@@ -59477,13 +59513,13 @@
           {
             "week": 11,
             "fp": 17.2,
-            "xfp": 16,
+            "xfp": 16.1,
             "opps": 24
           },
           {
             "week": 12,
             "fp": 19.5,
-            "xfp": 25,
+            "xfp": 25.1,
             "opps": 33
           },
           {
@@ -59495,7 +59531,7 @@
           {
             "week": 14,
             "fp": 26.7,
-            "xfp": 11.7,
+            "xfp": 11.8,
             "opps": 17
           },
           {
@@ -59581,7 +59617,7 @@
           {
             "week": 14,
             "fp": 0.6,
-            "xfp": 0.6,
+            "xfp": 0.7,
             "opps": 1
           },
           {
@@ -59593,7 +59629,7 @@
           {
             "week": 16,
             "fp": 0.3,
-            "xfp": 2.4,
+            "xfp": 2.3,
             "opps": 2
           }
         ]
@@ -59604,16 +59640,16 @@
         "targets": 19,
         "carries": 98,
         "fp": 73.4,
-        "xfp": 87.7,
-        "diff": -14.3,
+        "xfp": 87.9,
+        "diff": -14.5,
         "fpPerG": 9.18,
-        "xfpPerG": 10.97,
-        "diffPerG": -1.79,
+        "xfpPerG": 10.99,
+        "diffPerG": -1.81,
         "weeks": [
           {
             "week": 1,
             "fp": 28.9,
-            "xfp": 22.6,
+            "xfp": 22.7,
             "opps": 23
           },
           {
@@ -59669,7 +59705,7 @@
         "xfp": 104.5,
         "diff": -9.8,
         "fpPerG": 6.76,
-        "xfpPerG": 7.47,
+        "xfpPerG": 7.46,
         "diffPerG": -0.7,
         "weeks": [
           {
@@ -59687,7 +59723,7 @@
           {
             "week": 3,
             "fp": 4.7,
-            "xfp": 4.6,
+            "xfp": 4.5,
             "opps": 2
           },
           {
@@ -59747,7 +59783,7 @@
           {
             "week": 15,
             "fp": 11.3,
-            "xfp": 11.6,
+            "xfp": 11.5,
             "opps": 6
           },
           {
@@ -59764,8 +59800,8 @@
         "targets": 96,
         "carries": 3,
         "fp": 179.8,
-        "xfp": 173.4,
-        "diff": 6.4,
+        "xfp": 173.3,
+        "diff": 6.5,
         "fpPerG": 13.83,
         "xfpPerG": 13.33,
         "diffPerG": 0.5,
@@ -59773,7 +59809,7 @@
           {
             "week": 1,
             "fp": 21.2,
-            "xfp": 20.5,
+            "xfp": 20.4,
             "opps": 11
           },
           {
@@ -59785,7 +59821,7 @@
           {
             "week": 5,
             "fp": 10.6,
-            "xfp": 12.8,
+            "xfp": 12.7,
             "opps": 7
           },
           {
@@ -59797,7 +59833,7 @@
           {
             "week": 7,
             "fp": 2.6,
-            "xfp": 7.7,
+            "xfp": 7.8,
             "opps": 5
           },
           {
@@ -59856,11 +59892,11 @@
         "targets": 44,
         "carries": 158,
         "fp": 118.1,
-        "xfp": 158.2,
-        "diff": -40.1,
+        "xfp": 158.5,
+        "diff": -40.4,
         "fpPerG": 8.44,
-        "xfpPerG": 11.3,
-        "diffPerG": -2.86,
+        "xfpPerG": 11.32,
+        "diffPerG": -2.89,
         "weeks": [
           {
             "week": 1,
@@ -59883,13 +59919,13 @@
           {
             "week": 4,
             "fp": 8.2,
-            "xfp": 5,
+            "xfp": 5.1,
             "opps": 7
           },
           {
             "week": 5,
             "fp": 12.5,
-            "xfp": 15.9,
+            "xfp": 16,
             "opps": 19
           },
           {
@@ -59901,7 +59937,7 @@
           {
             "week": 7,
             "fp": 9.1,
-            "xfp": 13.1,
+            "xfp": 13.2,
             "opps": 20
           },
           {
@@ -59919,7 +59955,7 @@
           {
             "week": 12,
             "fp": 8.8,
-            "xfp": 14.3,
+            "xfp": 14.4,
             "opps": 14
           },
           {
@@ -59931,7 +59967,7 @@
           {
             "week": 14,
             "fp": 8.5,
-            "xfp": 20.3,
+            "xfp": 20.4,
             "opps": 18
           },
           {
@@ -59963,7 +59999,7 @@
           {
             "week": 1,
             "fp": 3.1,
-            "xfp": 3.7,
+            "xfp": 3.6,
             "opps": 2
           },
           {
@@ -60028,11 +60064,11 @@
         "targets": 91,
         "carries": 7,
         "fp": 195.4,
-        "xfp": 153,
-        "diff": 42.4,
+        "xfp": 153.2,
+        "diff": 42.2,
         "fpPerG": 13.03,
-        "xfpPerG": 10.2,
-        "diffPerG": 2.83,
+        "xfpPerG": 10.21,
+        "diffPerG": 2.82,
         "weeks": [
           {
             "week": 1,
@@ -60132,10 +60168,10 @@
         "targets": 67,
         "carries": 0,
         "fp": 137.6,
-        "xfp": 118.9,
-        "diff": 18.7,
+        "xfp": 119,
+        "diff": 18.6,
         "fpPerG": 9.83,
-        "xfpPerG": 8.49,
+        "xfpPerG": 8.5,
         "diffPerG": 1.33,
         "weeks": [
           {
@@ -60234,18 +60270,18 @@
         "diff": -9.2,
         "fpPerG": 7.45,
         "xfpPerG": 8.06,
-        "diffPerG": -0.61,
+        "diffPerG": -0.62,
         "weeks": [
           {
             "week": 1,
             "fp": 7.5,
-            "xfp": 11.6,
+            "xfp": 11.7,
             "opps": 8
           },
           {
             "week": 2,
             "fp": 26,
-            "xfp": 21.6,
+            "xfp": 21.5,
             "opps": 14
           },
           {
@@ -60263,7 +60299,7 @@
           {
             "week": 5,
             "fp": 6,
-            "xfp": 7.8,
+            "xfp": 7.7,
             "opps": 4
           },
           {
@@ -60299,7 +60335,7 @@
           {
             "week": 12,
             "fp": 11.6,
-            "xfp": 9.7,
+            "xfp": 9.8,
             "opps": 5
           },
           {
@@ -60334,10 +60370,10 @@
         "targets": 89,
         "carries": 4,
         "fp": 126.4,
-        "xfp": 153.8,
-        "diff": -27.4,
+        "xfp": 153.9,
+        "diff": -27.5,
         "fpPerG": 8.43,
-        "xfpPerG": 10.25,
+        "xfpPerG": 10.26,
         "diffPerG": -1.83,
         "weeks": [
           {
@@ -60379,7 +60415,7 @@
           {
             "week": 7,
             "fp": 11.9,
-            "xfp": 14.5,
+            "xfp": 14.6,
             "opps": 8
           },
           {
@@ -60438,11 +60474,11 @@
         "targets": 79,
         "carries": 6,
         "fp": 182.3,
-        "xfp": 157.4,
-        "diff": 24.9,
+        "xfp": 157.3,
+        "diff": 25,
         "fpPerG": 14.02,
-        "xfpPerG": 12.11,
-        "diffPerG": 1.91,
+        "xfpPerG": 12.1,
+        "diffPerG": 1.92,
         "weeks": [
           {
             "week": 1,
@@ -60477,7 +60513,7 @@
           {
             "week": 9,
             "fp": 6.6,
-            "xfp": 10.2,
+            "xfp": 10.1,
             "opps": 6
           },
           {
@@ -60513,13 +60549,13 @@
           {
             "week": 15,
             "fp": 29.3,
-            "xfp": 17.6,
+            "xfp": 17.5,
             "opps": 8
           },
           {
             "week": 16,
             "fp": 16,
-            "xfp": 9.5,
+            "xfp": 9.4,
             "opps": 4
           }
         ]
@@ -60533,8 +60569,8 @@
         "xfp": 41.1,
         "diff": 25.6,
         "fpPerG": 9.53,
-        "xfpPerG": 5.87,
-        "diffPerG": 3.66,
+        "xfpPerG": 5.88,
+        "diffPerG": 3.65,
         "weeks": [
           {
             "week": 1,
@@ -60586,10 +60622,10 @@
         "targets": 30,
         "carries": 1,
         "fp": 39.3,
-        "xfp": 58.8,
-        "diff": -19.5,
+        "xfp": 58.9,
+        "diff": -19.6,
         "fpPerG": 2.81,
-        "xfpPerG": 4.2,
+        "xfpPerG": 4.21,
         "diffPerG": -1.4,
         "weeks": [
           {
@@ -60601,7 +60637,7 @@
           {
             "week": 2,
             "fp": 8.5,
-            "xfp": 4.9,
+            "xfp": 5,
             "opps": 2
           },
           {
@@ -60637,7 +60673,7 @@
           {
             "week": 9,
             "fp": 7.7,
-            "xfp": 9.3,
+            "xfp": 9.4,
             "opps": 5
           },
           {
@@ -60661,7 +60697,7 @@
           {
             "week": 13,
             "fp": 3,
-            "xfp": 7.7,
+            "xfp": 7.6,
             "opps": 3
           },
           {
@@ -60684,28 +60720,28 @@
         "targets": 47,
         "carries": 217,
         "fp": 242.9,
-        "xfp": 230.7,
-        "diff": 12.2,
+        "xfp": 231.1,
+        "diff": 11.8,
         "fpPerG": 17.35,
-        "xfpPerG": 16.48,
-        "diffPerG": 0.87,
+        "xfpPerG": 16.5,
+        "diffPerG": 0.85,
         "weeks": [
           {
             "week": 1,
             "fp": 32.4,
-            "xfp": 17.6,
+            "xfp": 17.7,
             "opps": 19
           },
           {
             "week": 2,
             "fp": 14.9,
-            "xfp": 21,
+            "xfp": 21.1,
             "opps": 22
           },
           {
             "week": 3,
             "fp": 10.8,
-            "xfp": 19.4,
+            "xfp": 19.5,
             "opps": 23
           },
           {
@@ -60723,7 +60759,7 @@
           {
             "week": 6,
             "fp": 23,
-            "xfp": 22.3,
+            "xfp": 22.4,
             "opps": 21
           },
           {
@@ -60735,7 +60771,7 @@
           {
             "week": 8,
             "fp": 27.9,
-            "xfp": 28.4,
+            "xfp": 28.5,
             "opps": 30
           },
           {
@@ -60753,7 +60789,7 @@
           {
             "week": 12,
             "fp": 29.2,
-            "xfp": 18.1,
+            "xfp": 18.2,
             "opps": 17
           },
           {
@@ -60771,7 +60807,7 @@
           {
             "week": 16,
             "fp": 22,
-            "xfp": 15.3,
+            "xfp": 15.4,
             "opps": 21
           }
         ]
@@ -60782,11 +60818,11 @@
         "targets": 99,
         "carries": 10,
         "fp": 200.1,
-        "xfp": 171.1,
-        "diff": 29,
+        "xfp": 171.3,
+        "diff": 28.8,
         "fpPerG": 13.34,
-        "xfpPerG": 11.4,
-        "diffPerG": 1.94,
+        "xfpPerG": 11.42,
+        "diffPerG": 1.92,
         "weeks": [
           {
             "week": 1,
@@ -60863,13 +60899,13 @@
           {
             "week": 14,
             "fp": 14.1,
-            "xfp": 7.1,
+            "xfp": 7.2,
             "opps": 5
           },
           {
             "week": 15,
             "fp": 21.2,
-            "xfp": 14.4,
+            "xfp": 14.5,
             "opps": 8
           },
           {
@@ -60886,11 +60922,11 @@
         "targets": 60,
         "carries": 1,
         "fp": 120.6,
-        "xfp": 104,
-        "diff": 16.6,
+        "xfp": 104.1,
+        "diff": 16.5,
         "fpPerG": 8.04,
-        "xfpPerG": 6.93,
-        "diffPerG": 1.11,
+        "xfpPerG": 6.94,
+        "diffPerG": 1.1,
         "weeks": [
           {
             "week": 1,
@@ -60943,7 +60979,7 @@
           {
             "week": 10,
             "fp": 8.8,
-            "xfp": 9.5,
+            "xfp": 9.6,
             "opps": 5
           },
           {
@@ -60955,13 +60991,13 @@
           {
             "week": 12,
             "fp": 1.5,
-            "xfp": 3.3,
+            "xfp": 3.2,
             "opps": 2
           },
           {
             "week": 13,
             "fp": 8,
-            "xfp": 7.3,
+            "xfp": 7.4,
             "opps": 5
           },
           {
@@ -60990,16 +61026,16 @@
         "targets": 58,
         "carries": 301,
         "fp": 349.2,
-        "xfp": 302.4,
-        "diff": 46.8,
+        "xfp": 303,
+        "diff": 46.2,
         "fpPerG": 23.28,
-        "xfpPerG": 20.16,
-        "diffPerG": 3.12,
+        "xfpPerG": 20.2,
+        "diffPerG": 3.08,
         "weeks": [
           {
             "week": 1,
             "fp": 23.7,
-            "xfp": 14,
+            "xfp": 14.1,
             "opps": 13
           },
           {
@@ -61053,31 +61089,31 @@
           {
             "week": 11,
             "fp": 24,
-            "xfp": 20.7,
+            "xfp": 20.8,
             "opps": 27
           },
           {
             "week": 12,
             "fp": 44,
-            "xfp": 30,
+            "xfp": 30.1,
             "opps": 30
           },
           {
             "week": 13,
             "fp": 13.2,
-            "xfp": 13.9,
+            "xfp": 14,
             "opps": 17
           },
           {
             "week": 14,
             "fp": 39.5,
-            "xfp": 32.8,
+            "xfp": 32.9,
             "opps": 33
           },
           {
             "week": 15,
             "fp": 26,
-            "xfp": 21.4,
+            "xfp": 21.5,
             "opps": 24
           },
           {
@@ -61094,11 +61130,11 @@
         "targets": 94,
         "carries": 2,
         "fp": 163.7,
-        "xfp": 168.9,
-        "diff": -5.2,
+        "xfp": 169,
+        "diff": -5.3,
         "fpPerG": 11.69,
-        "xfpPerG": 12.06,
-        "diffPerG": -0.37,
+        "xfpPerG": 12.07,
+        "diffPerG": -0.38,
         "weeks": [
           {
             "week": 1,
@@ -61133,7 +61169,7 @@
           {
             "week": 8,
             "fp": 11.5,
-            "xfp": 7.4,
+            "xfp": 7.5,
             "opps": 5
           },
           {
@@ -61145,7 +61181,7 @@
           {
             "week": 10,
             "fp": 0.3,
-            "xfp": 10.6,
+            "xfp": 10.7,
             "opps": 5
           },
           {
@@ -61192,11 +61228,11 @@
         "targets": 30,
         "carries": 1,
         "fp": 64.6,
-        "xfp": 50,
-        "diff": 14.6,
+        "xfp": 50.1,
+        "diff": 14.5,
         "fpPerG": 4.61,
-        "xfpPerG": 3.57,
-        "diffPerG": 1.04,
+        "xfpPerG": 3.58,
+        "diffPerG": 1.03,
         "weeks": [
           {
             "week": 1,
@@ -61347,7 +61383,7 @@
           {
             "week": 9,
             "fp": 7.2,
-            "xfp": 11,
+            "xfp": 11.1,
             "opps": 7
           },
           {
@@ -61365,7 +61401,7 @@
           {
             "week": 13,
             "fp": 2.8,
-            "xfp": 5.5,
+            "xfp": 5.6,
             "opps": 4
           },
           {
@@ -61394,11 +61430,11 @@
         "targets": 14,
         "carries": 131,
         "fp": 122.2,
-        "xfp": 118.5,
-        "diff": 3.7,
+        "xfp": 118.7,
+        "diff": 3.5,
         "fpPerG": 12.22,
-        "xfpPerG": 11.85,
-        "diffPerG": 0.37,
+        "xfpPerG": 11.87,
+        "diffPerG": 0.35,
         "weeks": [
           {
             "week": 1,
@@ -61445,13 +61481,13 @@
           {
             "week": 14,
             "fp": 16.2,
-            "xfp": 17.9,
+            "xfp": 18,
             "opps": 23
           },
           {
             "week": 15,
             "fp": 12.9,
-            "xfp": 5.9,
+            "xfp": 6,
             "opps": 10
           },
           {
@@ -61501,7 +61537,7 @@
           {
             "week": 5,
             "fp": 7,
-            "xfp": 18.6,
+            "xfp": 18.7,
             "opps": 9
           },
           {
@@ -61549,7 +61585,7 @@
           {
             "week": 14,
             "fp": 10.3,
-            "xfp": 10.7,
+            "xfp": 10.6,
             "opps": 6
           },
           {
@@ -61575,8 +61611,8 @@
         "xfp": 33.3,
         "diff": 0.7,
         "fpPerG": 5.67,
-        "xfpPerG": 5.55,
-        "diffPerG": 0.12,
+        "xfpPerG": 5.56,
+        "diffPerG": 0.11,
         "weeks": [
           {
             "week": 1,
@@ -61593,7 +61629,7 @@
           {
             "week": 13,
             "fp": 2.8,
-            "xfp": 3.6,
+            "xfp": 3.7,
             "opps": 4
           },
           {
@@ -61626,7 +61662,7 @@
         "diff": 21.7,
         "fpPerG": 17.35,
         "xfpPerG": 15.9,
-        "diffPerG": 1.45,
+        "diffPerG": 1.44,
         "weeks": [
           {
             "week": 1,
@@ -61637,13 +61673,13 @@
           {
             "week": 2,
             "fp": 15.1,
-            "xfp": 22.1,
+            "xfp": 22.2,
             "opps": 10
           },
           {
             "week": 3,
             "fp": 3.7,
-            "xfp": 10.1,
+            "xfp": 10.2,
             "opps": 5
           },
           {
@@ -61673,7 +61709,7 @@
           {
             "week": 9,
             "fp": 15.6,
-            "xfp": 11.9,
+            "xfp": 12,
             "opps": 6
           },
           {
@@ -61783,7 +61819,7 @@
           {
             "week": 10,
             "fp": 4.4,
-            "xfp": 7.5,
+            "xfp": 7.4,
             "opps": 4
           },
           {
@@ -61812,10 +61848,10 @@
         "targets": 66,
         "carries": 0,
         "fp": 103.9,
-        "xfp": 111.9,
-        "diff": -8,
+        "xfp": 112,
+        "diff": -8.1,
         "fpPerG": 8.66,
-        "xfpPerG": 9.32,
+        "xfpPerG": 9.33,
         "diffPerG": -0.67,
         "weeks": [
           {
@@ -61948,11 +61984,11 @@
         "targets": 35,
         "carries": 159,
         "fp": 132.2,
-        "xfp": 151.3,
-        "diff": -19.1,
+        "xfp": 151.5,
+        "diff": -19.3,
         "fpPerG": 11.02,
-        "xfpPerG": 12.6,
-        "diffPerG": -1.59,
+        "xfpPerG": 12.63,
+        "diffPerG": -1.61,
         "weeks": [
           {
             "week": 1,
@@ -62005,7 +62041,7 @@
           {
             "week": 10,
             "fp": 16.1,
-            "xfp": 14,
+            "xfp": 14.1,
             "opps": 15
           },
           {
@@ -62034,11 +62070,11 @@
         "targets": 94,
         "carries": 12,
         "fp": 158.8,
-        "xfp": 154.2,
-        "diff": 4.6,
+        "xfp": 154.4,
+        "diff": 4.4,
         "fpPerG": 10.59,
-        "xfpPerG": 10.28,
-        "diffPerG": 0.31,
+        "xfpPerG": 10.29,
+        "diffPerG": 0.3,
         "weeks": [
           {
             "week": 1,
@@ -62049,7 +62085,7 @@
           {
             "week": 2,
             "fp": 8.2,
-            "xfp": 9.2,
+            "xfp": 9.3,
             "opps": 7
           },
           {
@@ -62079,7 +62115,7 @@
           {
             "week": 7,
             "fp": 23.2,
-            "xfp": 17.2,
+            "xfp": 17.3,
             "opps": 13
           },
           {
@@ -62097,7 +62133,7 @@
           {
             "week": 10,
             "fp": 11.7,
-            "xfp": 15.4,
+            "xfp": 15.5,
             "opps": 9
           },
           {
@@ -62201,7 +62237,7 @@
           {
             "week": 12,
             "fp": 18,
-            "xfp": 17.5,
+            "xfp": 17.4,
             "opps": 8
           },
           {
@@ -62236,11 +62272,11 @@
         "targets": 26,
         "carries": 214,
         "fp": 195.1,
-        "xfp": 177,
-        "diff": 18.1,
+        "xfp": 177.5,
+        "diff": 17.6,
         "fpPerG": 15.01,
-        "xfpPerG": 13.62,
-        "diffPerG": 1.39,
+        "xfpPerG": 13.65,
+        "diffPerG": 1.36,
         "weeks": [
           {
             "week": 1,
@@ -62263,25 +62299,25 @@
           {
             "week": 4,
             "fp": 11.1,
-            "xfp": 11.8,
+            "xfp": 11.9,
             "opps": 19
           },
           {
             "week": 5,
             "fp": 11.6,
-            "xfp": 18.2,
+            "xfp": 18.3,
             "opps": 25
           },
           {
             "week": 6,
             "fp": 24.7,
-            "xfp": 13.8,
+            "xfp": 13.9,
             "opps": 16
           },
           {
             "week": 8,
             "fp": 29.9,
-            "xfp": 11.3,
+            "xfp": 11.4,
             "opps": 18
           },
           {
@@ -62293,7 +62329,7 @@
           {
             "week": 10,
             "fp": 20.3,
-            "xfp": 29,
+            "xfp": 29.1,
             "opps": 30
           },
           {
@@ -62305,7 +62341,7 @@
           {
             "week": 14,
             "fp": 13.9,
-            "xfp": 15.4,
+            "xfp": 15.5,
             "opps": 21
           },
           {
@@ -62328,11 +62364,11 @@
         "targets": 97,
         "carries": 3,
         "fp": 163.2,
-        "xfp": 187.4,
-        "diff": -24.2,
+        "xfp": 187.6,
+        "diff": -24.4,
         "fpPerG": 10.88,
-        "xfpPerG": 12.49,
-        "diffPerG": -1.61,
+        "xfpPerG": 12.51,
+        "diffPerG": -1.63,
         "weeks": [
           {
             "week": 1,
@@ -62409,7 +62445,7 @@
           {
             "week": 14,
             "fp": 23.8,
-            "xfp": 22.2,
+            "xfp": 22.3,
             "opps": 12
           },
           {
@@ -62432,11 +62468,11 @@
         "targets": 9,
         "carries": 87,
         "fp": 86.8,
-        "xfp": 78.6,
-        "diff": 8.2,
+        "xfp": 78.7,
+        "diff": 8.1,
         "fpPerG": 6.2,
-        "xfpPerG": 5.61,
-        "diffPerG": 0.59,
+        "xfpPerG": 5.62,
+        "diffPerG": 0.58,
         "weeks": [
           {
             "week": 1,
@@ -62459,7 +62495,7 @@
           {
             "week": 4,
             "fp": 9.5,
-            "xfp": 3.5,
+            "xfp": 3.6,
             "opps": 6
           },
           {
@@ -62533,19 +62569,19 @@
         "xfp": 185.6,
         "diff": -19.8,
         "fpPerG": 13.82,
-        "xfpPerG": 15.47,
+        "xfpPerG": 15.46,
         "diffPerG": -1.65,
         "weeks": [
           {
             "week": 1,
             "fp": 19.3,
-            "xfp": 11.2,
+            "xfp": 11.1,
             "opps": 6
           },
           {
             "week": 2,
             "fp": 16.8,
-            "xfp": 20.6,
+            "xfp": 20.5,
             "opps": 12
           },
           {
@@ -62569,7 +62605,7 @@
           {
             "week": 6,
             "fp": 10.4,
-            "xfp": 22.5,
+            "xfp": 22.4,
             "opps": 11
           },
           {
@@ -62587,7 +62623,7 @@
           {
             "week": 10,
             "fp": 28.2,
-            "xfp": 17.1,
+            "xfp": 17.2,
             "opps": 9
           },
           {
@@ -62599,13 +62635,13 @@
           {
             "week": 15,
             "fp": 8.3,
-            "xfp": 13.8,
+            "xfp": 13.9,
             "opps": 8
           },
           {
             "week": 16,
             "fp": 1.4,
-            "xfp": 13.3,
+            "xfp": 13.2,
             "opps": 7
           }
         ]
@@ -62616,11 +62652,11 @@
         "targets": 100,
         "carries": 1,
         "fp": 190.2,
-        "xfp": 160.8,
-        "diff": 29.4,
+        "xfp": 161,
+        "diff": 29.2,
         "fpPerG": 12.68,
-        "xfpPerG": 10.72,
-        "diffPerG": 1.96,
+        "xfpPerG": 10.73,
+        "diffPerG": 1.95,
         "weeks": [
           {
             "week": 1,
@@ -62667,7 +62703,7 @@
           {
             "week": 8,
             "fp": 25.4,
-            "xfp": 20.1,
+            "xfp": 20.2,
             "opps": 12
           },
           {
@@ -62685,7 +62721,7 @@
           {
             "week": 12,
             "fp": 10.9,
-            "xfp": 10.4,
+            "xfp": 10.5,
             "opps": 8
           },
           {
@@ -62697,7 +62733,7 @@
           {
             "week": 14,
             "fp": 16.5,
-            "xfp": 12.4,
+            "xfp": 12.5,
             "opps": 7
           },
           {
@@ -62720,11 +62756,11 @@
         "targets": 44,
         "carries": 0,
         "fp": 55.6,
-        "xfp": 91,
-        "diff": -35.4,
+        "xfp": 91.1,
+        "diff": -35.5,
         "fpPerG": 3.97,
-        "xfpPerG": 6.5,
-        "diffPerG": -2.53,
+        "xfpPerG": 6.51,
+        "diffPerG": -2.54,
         "weeks": [
           {
             "week": 1,
@@ -62783,7 +62819,7 @@
           {
             "week": 12,
             "fp": 1.7,
-            "xfp": 4.6,
+            "xfp": 4.5,
             "opps": 2
           },
           {
@@ -62795,7 +62831,7 @@
           {
             "week": 14,
             "fp": 2,
-            "xfp": 9.1,
+            "xfp": 9,
             "opps": 4
           },
           {
@@ -62845,7 +62881,7 @@
           {
             "week": 5,
             "fp": 7.3,
-            "xfp": 10.9,
+            "xfp": 11,
             "opps": 6
           },
           {
@@ -62904,11 +62940,11 @@
         "targets": 21,
         "carries": 0,
         "fp": 47,
-        "xfp": 38.7,
-        "diff": 8.3,
+        "xfp": 38.8,
+        "diff": 8.2,
         "fpPerG": 3.62,
         "xfpPerG": 2.98,
-        "diffPerG": 0.64,
+        "diffPerG": 0.63,
         "weeks": [
           {
             "week": 1,
@@ -62937,7 +62973,7 @@
           {
             "week": 6,
             "fp": 8.8,
-            "xfp": 4.9,
+            "xfp": 5,
             "opps": 2
           },
           {
@@ -62949,7 +62985,7 @@
           {
             "week": 9,
             "fp": 8.1,
-            "xfp": 6.7,
+            "xfp": 6.8,
             "opps": 3
           },
           {
@@ -63103,7 +63139,7 @@
           {
             "week": 5,
             "fp": 13.8,
-            "xfp": 13.1,
+            "xfp": 13,
             "opps": 8
           },
           {
@@ -63127,7 +63163,7 @@
           {
             "week": 10,
             "fp": 8.9,
-            "xfp": 6.7,
+            "xfp": 6.8,
             "opps": 3
           },
           {
@@ -63171,8 +63207,8 @@
         "xfp": 38.7,
         "diff": -2.6,
         "fpPerG": 4.51,
-        "xfpPerG": 4.83,
-        "diffPerG": -0.32,
+        "xfpPerG": 4.84,
+        "diffPerG": -0.33,
         "weeks": [
           {
             "week": 1,
@@ -63183,7 +63219,7 @@
           {
             "week": 2,
             "fp": 2.3,
-            "xfp": 2.7,
+            "xfp": 2.8,
             "opps": 4
           },
           {
@@ -63201,7 +63237,7 @@
           {
             "week": 9,
             "fp": 3,
-            "xfp": 4.5,
+            "xfp": 4.6,
             "opps": 7
           },
           {
@@ -63213,7 +63249,7 @@
           {
             "week": 13,
             "fp": 8.9,
-            "xfp": 8.8,
+            "xfp": 8.9,
             "opps": 14
           },
           {
@@ -63230,11 +63266,11 @@
         "targets": 15,
         "carries": 49,
         "fp": 60.3,
-        "xfp": 54,
-        "diff": 6.3,
+        "xfp": 54.1,
+        "diff": 6.2,
         "fpPerG": 6.7,
-        "xfpPerG": 6,
-        "diffPerG": 0.7,
+        "xfpPerG": 6.01,
+        "diffPerG": 0.69,
         "weeks": [
           {
             "week": 1,
@@ -63257,13 +63293,13 @@
           {
             "week": 4,
             "fp": 3.6,
-            "xfp": 3.6,
+            "xfp": 3.7,
             "opps": 4
           },
           {
             "week": 5,
             "fp": 2.3,
-            "xfp": 2.7,
+            "xfp": 2.8,
             "opps": 4
           },
           {
@@ -63298,16 +63334,16 @@
         "targets": 77,
         "carries": 0,
         "fp": 130.9,
-        "xfp": 152.4,
-        "diff": -21.5,
+        "xfp": 152.3,
+        "diff": -21.4,
         "fpPerG": 9.35,
-        "xfpPerG": 10.89,
-        "diffPerG": -1.54,
+        "xfpPerG": 10.88,
+        "diffPerG": -1.53,
         "weeks": [
           {
             "week": 1,
             "fp": 13.9,
-            "xfp": 10.8,
+            "xfp": 10.7,
             "opps": 4
           },
           {
@@ -63319,7 +63355,7 @@
           {
             "week": 3,
             "fp": 6.1,
-            "xfp": 8,
+            "xfp": 8.1,
             "opps": 4
           },
           {
@@ -63349,7 +63385,7 @@
           {
             "week": 8,
             "fp": 9.7,
-            "xfp": 25.7,
+            "xfp": 25.8,
             "opps": 12
           },
           {
@@ -63396,11 +63432,11 @@
         "targets": 43,
         "carries": 257,
         "fp": 248,
-        "xfp": 258.5,
-        "diff": -10.5,
+        "xfp": 259,
+        "diff": -11,
         "fpPerG": 16.53,
-        "xfpPerG": 17.23,
-        "diffPerG": -0.7,
+        "xfpPerG": 17.26,
+        "diffPerG": -0.73,
         "weeks": [
           {
             "week": 1,
@@ -63465,7 +63501,7 @@
           {
             "week": 11,
             "fp": 24.1,
-            "xfp": 20.5,
+            "xfp": 20.6,
             "opps": 21
           },
           {
@@ -63489,7 +63525,7 @@
           {
             "week": 16,
             "fp": 5.9,
-            "xfp": 10.5,
+            "xfp": 10.6,
             "opps": 13
           }
         ]
@@ -63500,16 +63536,16 @@
         "targets": 164,
         "carries": 2,
         "fp": 308.8,
-        "xfp": 302.1,
-        "diff": 6.7,
+        "xfp": 302.2,
+        "diff": 6.6,
         "fpPerG": 20.59,
-        "xfpPerG": 20.14,
-        "diffPerG": 0.45,
+        "xfpPerG": 20.15,
+        "diffPerG": 0.44,
         "weeks": [
           {
             "week": 1,
             "fp": 15.4,
-            "xfp": 16.6,
+            "xfp": 16.5,
             "opps": 9
           },
           {
@@ -63527,7 +63563,7 @@
           {
             "week": 4,
             "fp": 41.3,
-            "xfp": 35.7,
+            "xfp": 35.8,
             "opps": 22
           },
           {
@@ -63545,7 +63581,7 @@
           {
             "week": 7,
             "fp": 24.4,
-            "xfp": 24.8,
+            "xfp": 24.9,
             "opps": 12
           },
           {
@@ -63557,7 +63593,7 @@
           {
             "week": 9,
             "fp": 35.5,
-            "xfp": 29.5,
+            "xfp": 29.4,
             "opps": 16
           },
           {
@@ -63661,7 +63697,7 @@
           {
             "week": 10,
             "fp": 43.5,
-            "xfp": 34.8,
+            "xfp": 34.7,
             "opps": 18
           },
           {
@@ -63685,7 +63721,7 @@
           {
             "week": 15,
             "fp": 14,
-            "xfp": 22.3,
+            "xfp": 22.2,
             "opps": 11
           },
           {
@@ -63702,16 +63738,16 @@
         "targets": 28,
         "carries": 177,
         "fp": 144.4,
-        "xfp": 145.3,
-        "diff": -0.9,
+        "xfp": 145.6,
+        "diff": -1.2,
         "fpPerG": 12.03,
-        "xfpPerG": 12.11,
-        "diffPerG": -0.07,
+        "xfpPerG": 12.13,
+        "diffPerG": -0.1,
         "weeks": [
           {
             "week": 1,
             "fp": 14.1,
-            "xfp": 13.2,
+            "xfp": 13.3,
             "opps": 18
           },
           {
@@ -63723,13 +63759,13 @@
           {
             "week": 3,
             "fp": 13,
-            "xfp": 18.8,
+            "xfp": 18.9,
             "opps": 24
           },
           {
             "week": 4,
             "fp": 7.6,
-            "xfp": 11.1,
+            "xfp": 11.2,
             "opps": 19
           },
           {
@@ -63741,7 +63777,7 @@
           {
             "week": 7,
             "fp": 19.1,
-            "xfp": 9.5,
+            "xfp": 9.6,
             "opps": 18
           },
           {
@@ -63788,11 +63824,11 @@
         "targets": 16,
         "carries": 63,
         "fp": 58.1,
-        "xfp": 62.7,
-        "diff": -4.6,
+        "xfp": 62.8,
+        "diff": -4.7,
         "fpPerG": 5.28,
-        "xfpPerG": 5.7,
-        "diffPerG": -0.42,
+        "xfpPerG": 5.71,
+        "diffPerG": -0.43,
         "weeks": [
           {
             "week": 1,
@@ -63839,7 +63875,7 @@
           {
             "week": 12,
             "fp": 2.9,
-            "xfp": 7.5,
+            "xfp": 7.6,
             "opps": 9
           },
           {
@@ -63889,13 +63925,13 @@
           {
             "week": 3,
             "fp": 7.6,
-            "xfp": 8.7,
+            "xfp": 8.8,
             "opps": 6
           },
           {
             "week": 4,
             "fp": 23.2,
-            "xfp": 12.2,
+            "xfp": 12.1,
             "opps": 7
           },
           {
@@ -63907,7 +63943,7 @@
           {
             "week": 6,
             "fp": 28.5,
-            "xfp": 27.1,
+            "xfp": 27.2,
             "opps": 15
           },
           {
@@ -63972,11 +64008,11 @@
         "targets": 124,
         "carries": 0,
         "fp": 227.9,
-        "xfp": 214.4,
-        "diff": 13.5,
+        "xfp": 214.6,
+        "diff": 13.3,
         "fpPerG": 15.19,
-        "xfpPerG": 14.29,
-        "diffPerG": 0.9,
+        "xfpPerG": 14.31,
+        "diffPerG": 0.89,
         "weeks": [
           {
             "week": 1,
@@ -64041,7 +64077,7 @@
           {
             "week": 12,
             "fp": 4,
-            "xfp": 4.9,
+            "xfp": 5,
             "opps": 2
           },
           {
@@ -64053,7 +64089,7 @@
           {
             "week": 14,
             "fp": 19.6,
-            "xfp": 22.3,
+            "xfp": 22.4,
             "opps": 12
           },
           {
@@ -64174,10 +64210,10 @@
         "targets": 12,
         "carries": 45,
         "fp": 56,
-        "xfp": 45.6,
-        "diff": 10.4,
+        "xfp": 45.7,
+        "diff": 10.3,
         "fpPerG": 6.22,
-        "xfpPerG": 5.07,
+        "xfpPerG": 5.08,
         "diffPerG": 1.15,
         "weeks": [
           {
@@ -64207,7 +64243,7 @@
           {
             "week": 6,
             "fp": 18.5,
-            "xfp": 10.1,
+            "xfp": 10.2,
             "opps": 9
           },
           {
@@ -64242,11 +64278,11 @@
         "targets": 16,
         "carries": 8,
         "fp": 41,
-        "xfp": 31.3,
-        "diff": 9.7,
+        "xfp": 31.2,
+        "diff": 9.8,
         "fpPerG": 4.56,
         "xfpPerG": 3.47,
-        "diffPerG": 1.08,
+        "diffPerG": 1.09,
         "weeks": [
           {
             "week": 1,
@@ -64257,7 +64293,7 @@
           {
             "week": 2,
             "fp": 0.1,
-            "xfp": 0.6,
+            "xfp": 0.7,
             "opps": 1
           },
           {
@@ -64293,7 +64329,7 @@
           {
             "week": 15,
             "fp": 0.2,
-            "xfp": 0.6,
+            "xfp": 0.7,
             "opps": 1
           },
           {
@@ -64313,8 +64349,8 @@
         "xfp": 30.2,
         "diff": -10.7,
         "fpPerG": 3.25,
-        "xfpPerG": 5.03,
-        "diffPerG": -1.78,
+        "xfpPerG": 5.04,
+        "diffPerG": -1.79,
         "weeks": [
           {
             "week": 1,
@@ -64363,8 +64399,8 @@
         "xfp": 124.4,
         "diff": -25.1,
         "fpPerG": 6.62,
-        "xfpPerG": 8.3,
-        "diffPerG": -1.68,
+        "xfpPerG": 8.29,
+        "diffPerG": -1.67,
         "weeks": [
           {
             "week": 1,
@@ -64464,10 +64500,10 @@
         "targets": 68,
         "carries": 1,
         "fp": 120,
-        "xfp": 120.4,
-        "diff": -0.4,
+        "xfp": 120.5,
+        "diff": -0.5,
         "fpPerG": 8.57,
-        "xfpPerG": 8.6,
+        "xfpPerG": 8.61,
         "diffPerG": -0.03,
         "weeks": [
           {
@@ -64497,7 +64533,7 @@
           {
             "week": 5,
             "fp": 12,
-            "xfp": 6.1,
+            "xfp": 6.2,
             "opps": 4
           },
           {
@@ -64521,7 +64557,7 @@
           {
             "week": 9,
             "fp": 7.3,
-            "xfp": 6.7,
+            "xfp": 6.8,
             "opps": 3
           },
           {
@@ -64562,11 +64598,11 @@
         "targets": 42,
         "carries": 5,
         "fp": 49.1,
-        "xfp": 78.5,
-        "diff": -29.4,
+        "xfp": 78.3,
+        "diff": -29.2,
         "fpPerG": 3.78,
-        "xfpPerG": 6.04,
-        "diffPerG": -2.26,
+        "xfpPerG": 6.03,
+        "diffPerG": -2.25,
         "weeks": [
           {
             "week": 1,
@@ -64595,7 +64631,7 @@
           {
             "week": 5,
             "fp": 3.4,
-            "xfp": 13.9,
+            "xfp": 13.8,
             "opps": 7
           },
           {
@@ -64619,13 +64655,13 @@
           {
             "week": 10,
             "fp": 2.8,
-            "xfp": 7.7,
+            "xfp": 7.8,
             "opps": 5
           },
           {
             "week": 11,
             "fp": 0,
-            "xfp": 10.8,
+            "xfp": 10.7,
             "opps": 5
           },
           {
@@ -64654,11 +64690,11 @@
         "targets": 27,
         "carries": 0,
         "fp": 56.6,
-        "xfp": 49.7,
-        "diff": 6.9,
+        "xfp": 49.8,
+        "diff": 6.8,
         "fpPerG": 7.08,
-        "xfpPerG": 6.22,
-        "diffPerG": 0.86,
+        "xfpPerG": 6.23,
+        "diffPerG": 0.85,
         "weeks": [
           {
             "week": 1,
@@ -64716,11 +64752,11 @@
         "targets": 12,
         "carries": 135,
         "fp": 89.7,
-        "xfp": 103.9,
-        "diff": -14.2,
+        "xfp": 104.1,
+        "diff": -14.4,
         "fpPerG": 6.9,
-        "xfpPerG": 7.99,
-        "diffPerG": -1.09,
+        "xfpPerG": 8.01,
+        "diffPerG": -1.11,
         "weeks": [
           {
             "week": 1,
@@ -64785,13 +64821,13 @@
           {
             "week": 14,
             "fp": 10.7,
-            "xfp": 5.5,
+            "xfp": 5.6,
             "opps": 9
           },
           {
             "week": 15,
             "fp": 6.6,
-            "xfp": 9.1,
+            "xfp": 9.2,
             "opps": 15
           },
           {
@@ -64823,13 +64859,13 @@
           {
             "week": 2,
             "fp": 5.5,
-            "xfp": 7.8,
+            "xfp": 7.9,
             "opps": 4
           },
           {
             "week": 3,
             "fp": 7.6,
-            "xfp": 16.3,
+            "xfp": 16.4,
             "opps": 7
           },
           {
@@ -64853,7 +64889,7 @@
           {
             "week": 7,
             "fp": 7.5,
-            "xfp": 10.1,
+            "xfp": 10,
             "opps": 5
           },
           {
@@ -64877,7 +64913,7 @@
           {
             "week": 12,
             "fp": 1.4,
-            "xfp": 14.3,
+            "xfp": 14.2,
             "opps": 8
           },
           {
@@ -64906,11 +64942,11 @@
         "targets": 50,
         "carries": 243,
         "fp": 267.8,
-        "xfp": 245,
-        "diff": 22.8,
+        "xfp": 245.3,
+        "diff": 22.5,
         "fpPerG": 22.32,
-        "xfpPerG": 20.41,
-        "diffPerG": 1.9,
+        "xfpPerG": 20.44,
+        "diffPerG": 1.87,
         "weeks": [
           {
             "week": 1,
@@ -64927,7 +64963,7 @@
           {
             "week": 3,
             "fp": 21.3,
-            "xfp": 15.9,
+            "xfp": 16,
             "opps": 20
           },
           {
@@ -64992,11 +65028,11 @@
         "targets": 99,
         "carries": 1,
         "fp": 191.4,
-        "xfp": 167.2,
-        "diff": 24.2,
+        "xfp": 167.3,
+        "diff": 24.1,
         "fpPerG": 12.76,
-        "xfpPerG": 11.15,
-        "diffPerG": 1.61,
+        "xfpPerG": 11.16,
+        "diffPerG": 1.6,
         "weeks": [
           {
             "week": 1,
@@ -65073,13 +65109,13 @@
           {
             "week": 14,
             "fp": 23,
-            "xfp": 17.6,
+            "xfp": 17.7,
             "opps": 10
           },
           {
             "week": 15,
             "fp": 11.2,
-            "xfp": 12.3,
+            "xfp": 12.4,
             "opps": 8
           },
           {
@@ -65096,11 +65132,11 @@
         "targets": 67,
         "carries": 2,
         "fp": 89.5,
-        "xfp": 119.3,
-        "diff": -29.8,
+        "xfp": 119.2,
+        "diff": -29.7,
         "fpPerG": 5.97,
         "xfpPerG": 7.95,
-        "diffPerG": -1.99,
+        "diffPerG": -1.98,
         "weeks": [
           {
             "week": 1,
@@ -65123,7 +65159,7 @@
           {
             "week": 4,
             "fp": 11,
-            "xfp": 11.7,
+            "xfp": 11.6,
             "opps": 7
           },
           {
@@ -65171,13 +65207,13 @@
           {
             "week": 13,
             "fp": 8.5,
-            "xfp": 6.9,
+            "xfp": 6.8,
             "opps": 4
           },
           {
             "week": 14,
             "fp": 0,
-            "xfp": 4.6,
+            "xfp": 4.5,
             "opps": 2
           },
           {
@@ -65200,11 +65236,11 @@
         "targets": 52,
         "carries": 44,
         "fp": 125,
-        "xfp": 102.2,
-        "diff": 22.8,
+        "xfp": 102.3,
+        "diff": 22.7,
         "fpPerG": 12.5,
-        "xfpPerG": 10.22,
-        "diffPerG": 2.28,
+        "xfpPerG": 10.23,
+        "diffPerG": 2.27,
         "weeks": [
           {
             "week": 1,
@@ -65221,7 +65257,7 @@
           {
             "week": 4,
             "fp": 19.3,
-            "xfp": 17.2,
+            "xfp": 17.3,
             "opps": 17
           },
           {
@@ -65245,7 +65281,7 @@
           {
             "week": 13,
             "fp": 17.6,
-            "xfp": 8.9,
+            "xfp": 9,
             "opps": 9
           },
           {
@@ -65274,11 +65310,11 @@
         "targets": 62,
         "carries": 1,
         "fp": 159.8,
-        "xfp": 113.6,
-        "diff": 46.2,
+        "xfp": 113.7,
+        "diff": 46.1,
         "fpPerG": 14.53,
-        "xfpPerG": 10.33,
-        "diffPerG": 4.2,
+        "xfpPerG": 10.34,
+        "diffPerG": 4.19,
         "weeks": [
           {
             "week": 1,
@@ -65358,7 +65394,7 @@
         "diff": -1.4,
         "fpPerG": 3.32,
         "xfpPerG": 3.44,
-        "diffPerG": -0.12,
+        "diffPerG": -0.13,
         "weeks": [
           {
             "week": 1,
@@ -65434,8 +65470,8 @@
         "targets": 49,
         "carries": 1,
         "fp": 68.1,
-        "xfp": 84.7,
-        "diff": -16.6,
+        "xfp": 84.8,
+        "diff": -16.7,
         "fpPerG": 4.54,
         "xfpPerG": 5.65,
         "diffPerG": -1.11,
@@ -65521,7 +65557,7 @@
           {
             "week": 15,
             "fp": 5,
-            "xfp": 6.5,
+            "xfp": 6.6,
             "opps": 3
           },
           {
@@ -65538,11 +65574,11 @@
         "targets": 37,
         "carries": 98,
         "fp": 153.4,
-        "xfp": 106.8,
-        "diff": 46.6,
+        "xfp": 107.1,
+        "diff": 46.3,
         "fpPerG": 10.23,
-        "xfpPerG": 7.12,
-        "diffPerG": 3.1,
+        "xfpPerG": 7.14,
+        "diffPerG": 3.09,
         "weeks": [
           {
             "week": 1,
@@ -65601,7 +65637,7 @@
           {
             "week": 11,
             "fp": 24.3,
-            "xfp": 19.7,
+            "xfp": 19.8,
             "opps": 27
           },
           {
@@ -65642,11 +65678,11 @@
         "targets": 30,
         "carries": 2,
         "fp": 52.7,
-        "xfp": 54.8,
-        "diff": -2.1,
+        "xfp": 54.7,
+        "diff": -2,
         "fpPerG": 4.05,
         "xfpPerG": 4.21,
-        "diffPerG": -0.16,
+        "diffPerG": -0.15,
         "weeks": [
           {
             "week": 1,
@@ -65687,7 +65723,7 @@
           {
             "week": 10,
             "fp": 12.4,
-            "xfp": 8.5,
+            "xfp": 8.4,
             "opps": 4
           },
           {
@@ -65734,11 +65770,11 @@
         "targets": 91,
         "carries": 4,
         "fp": 138,
-        "xfp": 157.1,
-        "diff": -19.1,
+        "xfp": 157.2,
+        "diff": -19.2,
         "fpPerG": 9.2,
-        "xfpPerG": 10.47,
-        "diffPerG": -1.27,
+        "xfpPerG": 10.48,
+        "diffPerG": -1.28,
         "weeks": [
           {
             "week": 1,
@@ -65785,7 +65821,7 @@
           {
             "week": 8,
             "fp": 12.9,
-            "xfp": 11.1,
+            "xfp": 11.2,
             "opps": 6
           },
           {
@@ -65797,7 +65833,7 @@
           {
             "week": 11,
             "fp": 9.1,
-            "xfp": 12.1,
+            "xfp": 12,
             "opps": 6
           },
           {
@@ -65939,7 +65975,7 @@
         "xfp": 57.8,
         "diff": 7.7,
         "fpPerG": 4.37,
-        "xfpPerG": 3.85,
+        "xfpPerG": 3.86,
         "diffPerG": 0.51,
         "weeks": [
           {
@@ -66040,11 +66076,11 @@
         "targets": 73,
         "carries": 0,
         "fp": 131.6,
-        "xfp": 118.8,
-        "diff": 12.8,
+        "xfp": 119,
+        "diff": 12.6,
         "fpPerG": 10.97,
-        "xfpPerG": 9.9,
-        "diffPerG": 1.07,
+        "xfpPerG": 9.92,
+        "diffPerG": 1.05,
         "weeks": [
           {
             "week": 1,
@@ -66091,7 +66127,7 @@
           {
             "week": 12,
             "fp": 3.9,
-            "xfp": 11.6,
+            "xfp": 11.7,
             "opps": 5
           },
           {
@@ -66115,7 +66151,7 @@
           {
             "week": 16,
             "fp": 19.6,
-            "xfp": 16.4,
+            "xfp": 16.5,
             "opps": 9
           }
         ]
@@ -66126,11 +66162,11 @@
         "targets": 42,
         "carries": 185,
         "fp": 171,
-        "xfp": 169.8,
-        "diff": 1.2,
+        "xfp": 170.1,
+        "diff": 0.9,
         "fpPerG": 11.4,
-        "xfpPerG": 11.32,
-        "diffPerG": 0.08,
+        "xfpPerG": 11.34,
+        "diffPerG": 0.06,
         "weeks": [
           {
             "week": 1,
@@ -66153,7 +66189,7 @@
           {
             "week": 4,
             "fp": 16.8,
-            "xfp": 21.5,
+            "xfp": 21.6,
             "opps": 28
           },
           {
@@ -66219,7 +66255,7 @@
           {
             "week": 16,
             "fp": 12.5,
-            "xfp": 10.8,
+            "xfp": 10.9,
             "opps": 16
           }
         ]
@@ -66230,11 +66266,11 @@
         "targets": 67,
         "carries": 4,
         "fp": 111.1,
-        "xfp": 115.9,
-        "diff": -4.8,
+        "xfp": 116,
+        "diff": -4.9,
         "fpPerG": 8.55,
         "xfpPerG": 8.92,
-        "diffPerG": -0.37,
+        "diffPerG": -0.38,
         "weeks": [
           {
             "week": 1,
@@ -66251,13 +66287,13 @@
           {
             "week": 3,
             "fp": 6.6,
-            "xfp": 12.1,
+            "xfp": 12.2,
             "opps": 8
           },
           {
             "week": 4,
             "fp": 16.5,
-            "xfp": 14.9,
+            "xfp": 15,
             "opps": 8
           },
           {
@@ -66322,16 +66358,16 @@
         "targets": 19,
         "carries": 26,
         "fp": 44.1,
-        "xfp": 43.8,
-        "diff": 0.3,
+        "xfp": 43.9,
+        "diff": 0.2,
         "fpPerG": 4.9,
-        "xfpPerG": 4.86,
-        "diffPerG": 0.04,
+        "xfpPerG": 4.88,
+        "diffPerG": 0.02,
         "weeks": [
           {
             "week": 1,
             "fp": 2.9,
-            "xfp": 5.3,
+            "xfp": 5.4,
             "opps": 8
           },
           {
@@ -66355,7 +66391,7 @@
           {
             "week": 10,
             "fp": 1.3,
-            "xfp": 2.4,
+            "xfp": 2.5,
             "opps": 3
           },
           {
@@ -66379,7 +66415,7 @@
           {
             "week": 15,
             "fp": 14.4,
-            "xfp": 6.8,
+            "xfp": 6.9,
             "opps": 8
           }
         ]
@@ -66390,11 +66426,11 @@
         "targets": 132,
         "carries": 2,
         "fp": 255.2,
-        "xfp": 252.4,
-        "diff": 2.8,
+        "xfp": 252.3,
+        "diff": 2.9,
         "fpPerG": 17.01,
-        "xfpPerG": 16.83,
-        "diffPerG": 0.19,
+        "xfpPerG": 16.82,
+        "diffPerG": 0.2,
         "weeks": [
           {
             "week": 1,
@@ -66429,19 +66465,19 @@
           {
             "week": 6,
             "fp": 22.4,
-            "xfp": 29.4,
+            "xfp": 29.3,
             "opps": 13
           },
           {
             "week": 7,
             "fp": 10.4,
-            "xfp": 21.1,
+            "xfp": 21.2,
             "opps": 12
           },
           {
             "week": 8,
             "fp": 20.9,
-            "xfp": 26.2,
+            "xfp": 26.1,
             "opps": 13
           },
           {
@@ -66494,11 +66530,11 @@
         "targets": 139,
         "carries": 2,
         "fp": 228.2,
-        "xfp": 241.8,
-        "diff": -13.6,
+        "xfp": 242,
+        "diff": -13.8,
         "fpPerG": 16.3,
-        "xfpPerG": 17.27,
-        "diffPerG": -0.97,
+        "xfpPerG": 17.28,
+        "diffPerG": -0.98,
         "weeks": [
           {
             "week": 1,
@@ -66545,19 +66581,19 @@
           {
             "week": 10,
             "fp": 16.4,
-            "xfp": 23.5,
+            "xfp": 23.6,
             "opps": 13
           },
           {
             "week": 11,
             "fp": 15.7,
-            "xfp": 17.3,
+            "xfp": 17.2,
             "opps": 10
           },
           {
             "week": 12,
             "fp": 15.4,
-            "xfp": 22.1,
+            "xfp": 22,
             "opps": 13
           },
           {
@@ -66592,11 +66628,11 @@
         "targets": 14,
         "carries": 127,
         "fp": 85.8,
-        "xfp": 96.8,
-        "diff": -11,
+        "xfp": 97,
+        "diff": -11.2,
         "fpPerG": 7.8,
-        "xfpPerG": 8.8,
-        "diffPerG": -1,
+        "xfpPerG": 8.82,
+        "diffPerG": -1.02,
         "weeks": [
           {
             "week": 1,
@@ -66619,7 +66655,7 @@
           {
             "week": 9,
             "fp": 6.2,
-            "xfp": 7.2,
+            "xfp": 7.3,
             "opps": 9
           },
           {
@@ -66637,7 +66673,7 @@
           {
             "week": 12,
             "fp": 13.5,
-            "xfp": 10.9,
+            "xfp": 11,
             "opps": 13
           },
           {
@@ -66672,11 +66708,11 @@
         "targets": 86,
         "carries": 0,
         "fp": 162.8,
-        "xfp": 149.6,
-        "diff": 13.2,
+        "xfp": 149.7,
+        "diff": 13.1,
         "fpPerG": 11.63,
-        "xfpPerG": 10.69,
-        "diffPerG": 0.94,
+        "xfpPerG": 10.7,
+        "diffPerG": 0.93,
         "weeks": [
           {
             "week": 1,
@@ -66747,13 +66783,13 @@
           {
             "week": 14,
             "fp": 9.8,
-            "xfp": 12.5,
+            "xfp": 12.6,
             "opps": 8
           },
           {
             "week": 15,
             "fp": 15.2,
-            "xfp": 13.3,
+            "xfp": 13.2,
             "opps": 8
           },
           {
@@ -66770,28 +66806,28 @@
         "targets": 120,
         "carries": 0,
         "fp": 266.5,
-        "xfp": 223.2,
-        "diff": 43.3,
+        "xfp": 223.1,
+        "diff": 43.4,
         "fpPerG": 17.77,
-        "xfpPerG": 14.88,
-        "diffPerG": 2.89,
+        "xfpPerG": 14.87,
+        "diffPerG": 2.9,
         "weeks": [
           {
             "week": 1,
             "fp": 32.7,
-            "xfp": 16.4,
+            "xfp": 16.3,
             "opps": 8
           },
           {
             "week": 2,
             "fp": 14.1,
-            "xfp": 19.3,
+            "xfp": 19.4,
             "opps": 11
           },
           {
             "week": 3,
             "fp": 22.6,
-            "xfp": 20,
+            "xfp": 20.1,
             "opps": 10
           },
           {
@@ -66803,7 +66839,7 @@
           {
             "week": 5,
             "fp": 32.3,
-            "xfp": 17.4,
+            "xfp": 17.3,
             "opps": 8
           },
           {
@@ -66827,7 +66863,7 @@
           {
             "week": 9,
             "fp": 30.1,
-            "xfp": 15.9,
+            "xfp": 15.8,
             "opps": 8
           },
           {
@@ -66845,7 +66881,7 @@
           {
             "week": 13,
             "fp": 20.3,
-            "xfp": 12.6,
+            "xfp": 12.5,
             "opps": 7
           },
           {
@@ -66874,16 +66910,16 @@
         "targets": 62,
         "carries": 5,
         "fp": 98.8,
-        "xfp": 106.6,
-        "diff": -7.8,
+        "xfp": 106.5,
+        "diff": -7.7,
         "fpPerG": 8.98,
         "xfpPerG": 9.69,
-        "diffPerG": -0.71,
+        "diffPerG": -0.7,
         "weeks": [
           {
             "week": 1,
             "fp": 0,
-            "xfp": 3.7,
+            "xfp": 3.6,
             "opps": 2
           },
           {
@@ -66913,7 +66949,7 @@
           {
             "week": 8,
             "fp": 9.6,
-            "xfp": 14.8,
+            "xfp": 14.7,
             "opps": 8
           },
           {
@@ -66954,11 +66990,11 @@
         "targets": 21,
         "carries": 62,
         "fp": 62.8,
-        "xfp": 70.7,
-        "diff": -7.9,
+        "xfp": 70.8,
+        "diff": -8,
         "fpPerG": 6.28,
-        "xfpPerG": 7.07,
-        "diffPerG": -0.79,
+        "xfpPerG": 7.08,
+        "diffPerG": -0.8,
         "weeks": [
           {
             "week": 1,
@@ -66969,13 +67005,13 @@
           {
             "week": 2,
             "fp": 10.6,
-            "xfp": 6.8,
+            "xfp": 6.9,
             "opps": 8
           },
           {
             "week": 3,
             "fp": 3.8,
-            "xfp": 8.3,
+            "xfp": 8.4,
             "opps": 7
           },
           {
@@ -67005,7 +67041,7 @@
           {
             "week": 8,
             "fp": 2.6,
-            "xfp": 2.7,
+            "xfp": 2.8,
             "opps": 4
           },
           {
@@ -67031,8 +67067,8 @@
         "xfp": 37.9,
         "diff": -13.3,
         "fpPerG": 8.2,
-        "xfpPerG": 12.62,
-        "diffPerG": -4.42,
+        "xfpPerG": 12.65,
+        "diffPerG": -4.45,
         "weeks": [
           {
             "week": 1,
@@ -67081,7 +67117,7 @@
           {
             "week": 3,
             "fp": 11.1,
-            "xfp": 18.6,
+            "xfp": 18.5,
             "opps": 12
           },
           {
@@ -67093,7 +67129,7 @@
           {
             "week": 5,
             "fp": 12.1,
-            "xfp": 14.6,
+            "xfp": 14.5,
             "opps": 9
           },
           {
@@ -67140,16 +67176,16 @@
         "targets": 91,
         "carries": 198,
         "fp": 253.9,
-        "xfp": 266,
-        "diff": -12.1,
+        "xfp": 266.5,
+        "diff": -12.6,
         "fpPerG": 16.93,
-        "xfpPerG": 17.73,
-        "diffPerG": -0.81,
+        "xfpPerG": 17.76,
+        "diffPerG": -0.84,
         "weeks": [
           {
             "week": 1,
             "fp": 32.7,
-            "xfp": 23,
+            "xfp": 23.1,
             "opps": 29
           },
           {
@@ -67161,7 +67197,7 @@
           {
             "week": 3,
             "fp": 12.3,
-            "xfp": 18.8,
+            "xfp": 18.9,
             "opps": 22
           },
           {
@@ -67179,7 +67215,7 @@
           {
             "week": 6,
             "fp": 15.8,
-            "xfp": 18.1,
+            "xfp": 18.2,
             "opps": 16
           },
           {
@@ -67203,7 +67239,7 @@
           {
             "week": 10,
             "fp": 10.4,
-            "xfp": 11.5,
+            "xfp": 11.6,
             "opps": 13
           },
           {
@@ -67233,7 +67269,7 @@
           {
             "week": 16,
             "fp": 27.7,
-            "xfp": 21.1,
+            "xfp": 21.2,
             "opps": 26
           }
         ]
@@ -67244,8 +67280,8 @@
         "targets": 43,
         "carries": 0,
         "fp": 38.9,
-        "xfp": 81.8,
-        "diff": -42.9,
+        "xfp": 81.9,
+        "diff": -43,
         "fpPerG": 3.54,
         "xfpPerG": 7.44,
         "diffPerG": -3.9,
@@ -67313,7 +67349,7 @@
           {
             "week": 16,
             "fp": 1.5,
-            "xfp": 4.9,
+            "xfp": 5,
             "opps": 2
           }
         ]
@@ -67324,11 +67360,11 @@
         "targets": 69,
         "carries": 1,
         "fp": 116.8,
-        "xfp": 116.2,
-        "diff": 0.6,
+        "xfp": 116.4,
+        "diff": 0.4,
         "fpPerG": 8.34,
-        "xfpPerG": 8.3,
-        "diffPerG": 0.04,
+        "xfpPerG": 8.31,
+        "diffPerG": 0.03,
         "weeks": [
           {
             "week": 1,
@@ -67375,7 +67411,7 @@
           {
             "week": 8,
             "fp": 10.3,
-            "xfp": 11,
+            "xfp": 11.1,
             "opps": 6
           },
           {
@@ -67422,11 +67458,11 @@
         "targets": 81,
         "carries": 3,
         "fp": 152.6,
-        "xfp": 145.5,
-        "diff": 7.1,
+        "xfp": 145.4,
+        "diff": 7.2,
         "fpPerG": 10.17,
-        "xfpPerG": 9.7,
-        "diffPerG": 0.47,
+        "xfpPerG": 9.69,
+        "diffPerG": 0.48,
         "weeks": [
           {
             "week": 1,
@@ -67437,7 +67473,7 @@
           {
             "week": 2,
             "fp": 22.9,
-            "xfp": 13,
+            "xfp": 12.9,
             "opps": 7
           },
           {
@@ -67455,7 +67491,7 @@
           {
             "week": 5,
             "fp": 7.5,
-            "xfp": 9.9,
+            "xfp": 9.8,
             "opps": 7
           },
           {
@@ -67479,7 +67515,7 @@
           {
             "week": 9,
             "fp": 9.5,
-            "xfp": 14.7,
+            "xfp": 14.8,
             "opps": 8
           },
           {
@@ -67503,7 +67539,7 @@
           {
             "week": 14,
             "fp": 19.7,
-            "xfp": 13.3,
+            "xfp": 13.2,
             "opps": 7
           },
           {
@@ -67526,8 +67562,8 @@
         "targets": 27,
         "carries": 0,
         "fp": 52.2,
-        "xfp": 45.5,
-        "diff": 6.7,
+        "xfp": 45.6,
+        "diff": 6.6,
         "fpPerG": 7.46,
         "xfpPerG": 6.51,
         "diffPerG": 0.95,
@@ -67621,7 +67657,7 @@
           {
             "week": 10,
             "fp": 10.1,
-            "xfp": 13.7,
+            "xfp": 13.6,
             "opps": 8
           },
           {
@@ -67668,11 +67704,11 @@
         "targets": 9,
         "carries": 124,
         "fp": 63.3,
-        "xfp": 95.5,
-        "diff": -32.2,
+        "xfp": 95.6,
+        "diff": -32.3,
         "fpPerG": 4.22,
-        "xfpPerG": 6.36,
-        "diffPerG": -2.14,
+        "xfpPerG": 6.38,
+        "diffPerG": -2.16,
         "weeks": [
           {
             "week": 1,
@@ -67749,13 +67785,13 @@
           {
             "week": 14,
             "fp": 5.8,
-            "xfp": 4.4,
+            "xfp": 4.5,
             "opps": 8
           },
           {
             "week": 15,
             "fp": 6.4,
-            "xfp": 8.2,
+            "xfp": 8.3,
             "opps": 12
           },
           {
@@ -67772,11 +67808,11 @@
         "targets": 25,
         "carries": 0,
         "fp": 48.3,
-        "xfp": 48.1,
-        "diff": 0.2,
+        "xfp": 48.2,
+        "diff": 0.1,
         "fpPerG": 4.39,
         "xfpPerG": 4.38,
-        "diffPerG": 0.02,
+        "diffPerG": 0.01,
         "weeks": [
           {
             "week": 1,
@@ -67787,13 +67823,13 @@
           {
             "week": 2,
             "fp": 16.4,
-            "xfp": 6.2,
+            "xfp": 6.3,
             "opps": 2
           },
           {
             "week": 3,
             "fp": 7.4,
-            "xfp": 6.5,
+            "xfp": 6.6,
             "opps": 3
           },
           {
@@ -67852,11 +67888,11 @@
         "targets": 64,
         "carries": 0,
         "fp": 90.2,
-        "xfp": 105,
-        "diff": -14.8,
+        "xfp": 105.1,
+        "diff": -14.9,
         "fpPerG": 6.44,
-        "xfpPerG": 7.5,
-        "diffPerG": -1.06,
+        "xfpPerG": 7.51,
+        "diffPerG": -1.07,
         "weeks": [
           {
             "week": 1,
@@ -67971,7 +68007,7 @@
           {
             "week": 3,
             "fp": 10.7,
-            "xfp": 17.7,
+            "xfp": 17.6,
             "opps": 8
           },
           {
@@ -68048,11 +68084,11 @@
         "targets": 11,
         "carries": 57,
         "fp": 31.7,
-        "xfp": 45.3,
-        "diff": -13.6,
+        "xfp": 45.4,
+        "diff": -13.7,
         "fpPerG": 2.44,
-        "xfpPerG": 3.49,
-        "diffPerG": -1.05,
+        "xfpPerG": 3.5,
+        "diffPerG": -1.06,
         "weeks": [
           {
             "week": 1,
@@ -68140,8 +68176,8 @@
         "targets": 44,
         "carries": 5,
         "fp": 62.4,
-        "xfp": 84.5,
-        "diff": -22.1,
+        "xfp": 84.6,
+        "diff": -22.2,
         "fpPerG": 4.46,
         "xfpPerG": 6.04,
         "diffPerG": -1.58,
@@ -68238,16 +68274,16 @@
         "targets": 17,
         "carries": 64,
         "fp": 51.3,
-        "xfp": 62.4,
-        "diff": -11.1,
+        "xfp": 62.5,
+        "diff": -11.2,
         "fpPerG": 7.33,
-        "xfpPerG": 8.92,
-        "diffPerG": -1.59,
+        "xfpPerG": 8.93,
+        "diffPerG": -1.6,
         "weeks": [
           {
             "week": 1,
             "fp": 7.8,
-            "xfp": 7.6,
+            "xfp": 7.7,
             "opps": 12
           },
           {
@@ -68294,8 +68330,8 @@
         "targets": 148,
         "carries": 4,
         "fp": 381.4,
-        "xfp": 267.2,
-        "diff": 114.2,
+        "xfp": 267.3,
+        "diff": 114.1,
         "fpPerG": 25.43,
         "xfpPerG": 17.82,
         "diffPerG": 7.61,
@@ -68321,7 +68357,7 @@
           {
             "week": 4,
             "fp": 12.6,
-            "xfp": 10.8,
+            "xfp": 10.7,
             "opps": 6
           },
           {
@@ -68381,7 +68417,7 @@
           {
             "week": 15,
             "fp": 17.5,
-            "xfp": 18.1,
+            "xfp": 18.2,
             "opps": 8
           },
           {
@@ -68398,11 +68434,11 @@
         "targets": 15,
         "carries": 37,
         "fp": 38.5,
-        "xfp": 51,
-        "diff": -12.5,
+        "xfp": 51.1,
+        "diff": -12.6,
         "fpPerG": 4.81,
-        "xfpPerG": 6.38,
-        "diffPerG": -1.57,
+        "xfpPerG": 6.39,
+        "diffPerG": -1.58,
         "weeks": [
           {
             "week": 1,
@@ -68464,7 +68500,7 @@
         "diff": -13.2,
         "fpPerG": 4.44,
         "xfpPerG": 5.45,
-        "diffPerG": -1.01,
+        "diffPerG": -1.02,
         "weeks": [
           {
             "week": 1,
@@ -68505,7 +68541,7 @@
           {
             "week": 7,
             "fp": 2.1,
-            "xfp": 6.1,
+            "xfp": 6.2,
             "opps": 3
           },
           {
@@ -68552,11 +68588,11 @@
         "targets": 58,
         "carries": 185,
         "fp": 205.5,
-        "xfp": 192.1,
-        "diff": 13.4,
+        "xfp": 192.4,
+        "diff": 13.1,
         "fpPerG": 13.7,
-        "xfpPerG": 12.81,
-        "diffPerG": 0.89,
+        "xfpPerG": 12.83,
+        "diffPerG": 0.87,
         "weeks": [
           {
             "week": 1,
@@ -68585,7 +68621,7 @@
           {
             "week": 5,
             "fp": 17.5,
-            "xfp": 13.2,
+            "xfp": 13.3,
             "opps": 16
           },
           {
@@ -68597,7 +68633,7 @@
           {
             "week": 7,
             "fp": 22.5,
-            "xfp": 11.1,
+            "xfp": 11.2,
             "opps": 11
           },
           {
@@ -68665,7 +68701,7 @@
           {
             "week": 1,
             "fp": 9.1,
-            "xfp": 9.4,
+            "xfp": 9.5,
             "opps": 5
           },
           {
@@ -68683,7 +68719,7 @@
           {
             "week": 4,
             "fp": 8.3,
-            "xfp": 6.9,
+            "xfp": 6.8,
             "opps": 4
           },
           {
@@ -68768,11 +68804,11 @@
         "targets": 17,
         "carries": 168,
         "fp": 120.7,
-        "xfp": 129.8,
-        "diff": -9.1,
+        "xfp": 130,
+        "diff": -9.3,
         "fpPerG": 10.97,
-        "xfpPerG": 11.8,
-        "diffPerG": -0.83,
+        "xfpPerG": 11.82,
+        "diffPerG": -0.85,
         "weeks": [
           {
             "week": 1,
@@ -68783,7 +68819,7 @@
           {
             "week": 2,
             "fp": 9.2,
-            "xfp": 22.4,
+            "xfp": 22.5,
             "opps": 22
           },
           {
@@ -68795,13 +68831,13 @@
           {
             "week": 4,
             "fp": 27,
-            "xfp": 16.6,
+            "xfp": 16.7,
             "opps": 25
           },
           {
             "week": 5,
             "fp": 15.2,
-            "xfp": 15.7,
+            "xfp": 15.8,
             "opps": 22
           },
           {
@@ -68848,11 +68884,11 @@
         "targets": 52,
         "carries": 0,
         "fp": 110.2,
-        "xfp": 98.2,
-        "diff": 12,
+        "xfp": 98.3,
+        "diff": 11.9,
         "fpPerG": 7.35,
         "xfpPerG": 6.55,
-        "diffPerG": 0.8,
+        "diffPerG": 0.79,
         "weeks": [
           {
             "week": 1,
@@ -68869,7 +68905,7 @@
           {
             "week": 3,
             "fp": 14.6,
-            "xfp": 9.7,
+            "xfp": 9.8,
             "opps": 5
           },
           {
@@ -68952,11 +68988,11 @@
         "targets": 2,
         "carries": 92,
         "fp": 46.6,
-        "xfp": 51.8,
-        "diff": -5.2,
+        "xfp": 51.9,
+        "diff": -5.3,
         "fpPerG": 3.33,
-        "xfpPerG": 3.7,
-        "diffPerG": -0.37,
+        "xfpPerG": 3.71,
+        "diffPerG": -0.38,
         "weeks": [
           {
             "week": 1,
@@ -68979,7 +69015,7 @@
           {
             "week": 5,
             "fp": 6.9,
-            "xfp": 5.1,
+            "xfp": 5.2,
             "opps": 7
           },
           {
@@ -69027,7 +69063,7 @@
           {
             "week": 14,
             "fp": 1.1,
-            "xfp": 2.5,
+            "xfp": 2.6,
             "opps": 5
           },
           {
@@ -69050,8 +69086,8 @@
         "targets": 68,
         "carries": 1,
         "fp": 130.3,
-        "xfp": 116.2,
-        "diff": 14.1,
+        "xfp": 116.3,
+        "diff": 14,
         "fpPerG": 8.69,
         "xfpPerG": 7.75,
         "diffPerG": 0.94,
@@ -69071,7 +69107,7 @@
           {
             "week": 3,
             "fp": 4.8,
-            "xfp": 11.8,
+            "xfp": 11.7,
             "opps": 5
           },
           {
@@ -69154,11 +69190,11 @@
         "targets": 40,
         "carries": 0,
         "fp": 92.6,
-        "xfp": 72.8,
-        "diff": 19.8,
+        "xfp": 72.9,
+        "diff": 19.7,
         "fpPerG": 7.72,
         "xfpPerG": 6.07,
-        "diffPerG": 1.65,
+        "diffPerG": 1.64,
         "weeks": [
           {
             "week": 1,
@@ -69240,11 +69276,11 @@
         "targets": 62,
         "carries": 0,
         "fp": 130.4,
-        "xfp": 107,
-        "diff": 23.4,
+        "xfp": 107.1,
+        "diff": 23.3,
         "fpPerG": 8.69,
-        "xfpPerG": 7.13,
-        "diffPerG": 1.56,
+        "xfpPerG": 7.14,
+        "diffPerG": 1.55,
         "weeks": [
           {
             "week": 1,
@@ -69273,7 +69309,7 @@
           {
             "week": 5,
             "fp": 13.4,
-            "xfp": 10.8,
+            "xfp": 10.9,
             "opps": 4
           },
           {
@@ -69344,11 +69380,11 @@
         "targets": 57,
         "carries": 12,
         "fp": 110.2,
-        "xfp": 112.8,
-        "diff": -2.6,
+        "xfp": 112.9,
+        "diff": -2.7,
         "fpPerG": 7.35,
-        "xfpPerG": 7.52,
-        "diffPerG": -0.17,
+        "xfpPerG": 7.53,
+        "diffPerG": -0.18,
         "weeks": [
           {
             "week": 1,
@@ -69365,7 +69401,7 @@
           {
             "week": 3,
             "fp": 11.9,
-            "xfp": 16.9,
+            "xfp": 17,
             "opps": 9
           },
           {
@@ -69463,7 +69499,7 @@
           {
             "week": 2,
             "fp": 12.6,
-            "xfp": 6.3,
+            "xfp": 6.4,
             "opps": 4
           },
           {
@@ -69522,11 +69558,11 @@
         "targets": 78,
         "carries": 311,
         "fp": 412.1,
-        "xfp": 332.3,
-        "diff": 79.8,
+        "xfp": 333,
+        "diff": 79.1,
         "fpPerG": 29.44,
-        "xfpPerG": 23.74,
-        "diffPerG": 5.7,
+        "xfpPerG": 23.78,
+        "diffPerG": 5.65,
         "weeks": [
           {
             "week": 1,
@@ -69537,13 +69573,13 @@
           {
             "week": 2,
             "fp": 23.3,
-            "xfp": 22.2,
+            "xfp": 22.3,
             "opps": 24
           },
           {
             "week": 3,
             "fp": 41.4,
-            "xfp": 26.6,
+            "xfp": 26.7,
             "opps": 28
           },
           {
@@ -69555,13 +69591,13 @@
           {
             "week": 5,
             "fp": 37.7,
-            "xfp": 32.2,
+            "xfp": 32.3,
             "opps": 31
           },
           {
             "week": 7,
             "fp": 19.3,
-            "xfp": 23.8,
+            "xfp": 23.9,
             "opps": 35
           },
           {
@@ -69573,7 +69609,7 @@
           {
             "week": 9,
             "fp": 13.4,
-            "xfp": 15.4,
+            "xfp": 15.5,
             "opps": 21
           },
           {
@@ -69597,13 +69633,13 @@
           {
             "week": 13,
             "fp": 23.5,
-            "xfp": 17.8,
+            "xfp": 17.9,
             "opps": 22
           },
           {
             "week": 15,
             "fp": 30.2,
-            "xfp": 18.9,
+            "xfp": 19,
             "opps": 30
           },
           {
@@ -69620,11 +69656,11 @@
         "targets": 141,
         "carries": 2,
         "fp": 279.9,
-        "xfp": 250.8,
-        "diff": 29.1,
+        "xfp": 250.9,
+        "diff": 29,
         "fpPerG": 18.66,
-        "xfpPerG": 16.72,
-        "diffPerG": 1.94,
+        "xfpPerG": 16.73,
+        "diffPerG": 1.93,
         "weeks": [
           {
             "week": 1,
@@ -69641,7 +69677,7 @@
           {
             "week": 3,
             "fp": 11.9,
-            "xfp": 14.5,
+            "xfp": 14.6,
             "opps": 8
           },
           {
@@ -69701,7 +69737,7 @@
           {
             "week": 14,
             "fp": 25.2,
-            "xfp": 27,
+            "xfp": 27.1,
             "opps": 13
           },
           {
@@ -69724,11 +69760,11 @@
         "targets": 33,
         "carries": 121,
         "fp": 104.2,
-        "xfp": 131.1,
-        "diff": -26.9,
+        "xfp": 131.3,
+        "diff": -27.1,
         "fpPerG": 10.42,
-        "xfpPerG": 13.11,
-        "diffPerG": -2.69,
+        "xfpPerG": 13.13,
+        "diffPerG": -2.71,
         "weeks": [
           {
             "week": 1,
@@ -69751,7 +69787,7 @@
           {
             "week": 10,
             "fp": 6.4,
-            "xfp": 10.8,
+            "xfp": 10.9,
             "opps": 13
           },
           {
@@ -69763,19 +69799,19 @@
           {
             "week": 12,
             "fp": 11.9,
-            "xfp": 25.3,
+            "xfp": 25.4,
             "opps": 20
           },
           {
             "week": 13,
             "fp": 13.4,
-            "xfp": 10,
+            "xfp": 10.1,
             "opps": 18
           },
           {
             "week": 14,
             "fp": 14.9,
-            "xfp": 11.6,
+            "xfp": 11.7,
             "opps": 13
           },
           {
@@ -69798,16 +69834,16 @@
         "targets": 80,
         "carries": 0,
         "fp": 140.9,
-        "xfp": 148.1,
-        "diff": -7.2,
+        "xfp": 148.2,
+        "diff": -7.3,
         "fpPerG": 10.06,
-        "xfpPerG": 10.58,
-        "diffPerG": -0.51,
+        "xfpPerG": 10.59,
+        "diffPerG": -0.52,
         "weeks": [
           {
             "week": 1,
             "fp": 19.9,
-            "xfp": 15.5,
+            "xfp": 15.6,
             "opps": 9
           },
           {
@@ -69837,13 +69873,13 @@
           {
             "week": 6,
             "fp": 7.2,
-            "xfp": 10.6,
+            "xfp": 10.5,
             "opps": 6
           },
           {
             "week": 7,
             "fp": 16.4,
-            "xfp": 9.6,
+            "xfp": 9.7,
             "opps": 5
           },
           {
@@ -69867,7 +69903,7 @@
           {
             "week": 12,
             "fp": 11.7,
-            "xfp": 20.7,
+            "xfp": 20.8,
             "opps": 8
           },
           {
@@ -69899,7 +69935,7 @@
         "xfp": 25.6,
         "diff": -6.8,
         "fpPerG": 2.69,
-        "xfpPerG": 3.65,
+        "xfpPerG": 3.66,
         "diffPerG": -0.97,
         "weeks": [
           {
@@ -69952,16 +69988,16 @@
         "targets": 35,
         "carries": 0,
         "fp": 63.7,
-        "xfp": 65.6,
-        "diff": -1.9,
+        "xfp": 65.7,
+        "diff": -2,
         "fpPerG": 5.31,
-        "xfpPerG": 5.47,
-        "diffPerG": -0.16,
+        "xfpPerG": 5.48,
+        "diffPerG": -0.17,
         "weeks": [
           {
             "week": 1,
             "fp": 13.3,
-            "xfp": 13.9,
+            "xfp": 14,
             "opps": 8
           },
           {
@@ -69991,7 +70027,7 @@
           {
             "week": 9,
             "fp": 2.2,
-            "xfp": 4.9,
+            "xfp": 5,
             "opps": 2
           },
           {
@@ -70038,16 +70074,16 @@
         "targets": 13,
         "carries": 64,
         "fp": 42.4,
-        "xfp": 63.6,
-        "diff": -21.2,
+        "xfp": 63.7,
+        "diff": -21.3,
         "fpPerG": 6.06,
-        "xfpPerG": 9.09,
-        "diffPerG": -3.03,
+        "xfpPerG": 9.1,
+        "diffPerG": -3.05,
         "weeks": [
           {
             "week": 1,
             "fp": 9,
-            "xfp": 5.1,
+            "xfp": 5.2,
             "opps": 9
           },
           {
@@ -70077,7 +70113,7 @@
           {
             "week": 7,
             "fp": 5.8,
-            "xfp": 13.4,
+            "xfp": 13.5,
             "opps": 13
           },
           {
@@ -70094,11 +70130,11 @@
         "targets": 87,
         "carries": 1,
         "fp": 142.2,
-        "xfp": 152.3,
-        "diff": -10.1,
+        "xfp": 152.4,
+        "diff": -10.2,
         "fpPerG": 9.48,
-        "xfpPerG": 10.15,
-        "diffPerG": -0.67,
+        "xfpPerG": 10.16,
+        "diffPerG": -0.68,
         "weeks": [
           {
             "week": 1,
@@ -70115,7 +70151,7 @@
           {
             "week": 3,
             "fp": 7.4,
-            "xfp": 8.1,
+            "xfp": 8.2,
             "opps": 4
           },
           {
@@ -70133,7 +70169,7 @@
           {
             "week": 7,
             "fp": 2.8,
-            "xfp": 3.7,
+            "xfp": 3.6,
             "opps": 2
           },
           {
@@ -70181,7 +70217,7 @@
           {
             "week": 15,
             "fp": 6.3,
-            "xfp": 11.6,
+            "xfp": 11.7,
             "opps": 8
           },
           {
@@ -70201,7 +70237,7 @@
         "xfp": 72.6,
         "diff": -17.3,
         "fpPerG": 4.25,
-        "xfpPerG": 5.58,
+        "xfpPerG": 5.59,
         "diffPerG": -1.33,
         "weeks": [
           {
@@ -70249,7 +70285,7 @@
           {
             "week": 10,
             "fp": 9.9,
-            "xfp": 11.2,
+            "xfp": 11.3,
             "opps": 5
           },
           {
@@ -70290,16 +70326,16 @@
         "targets": 92,
         "carries": 5,
         "fp": 211.8,
-        "xfp": 174.7,
-        "diff": 37.1,
+        "xfp": 174.9,
+        "diff": 36.9,
         "fpPerG": 14.12,
-        "xfpPerG": 11.65,
-        "diffPerG": 2.47,
+        "xfpPerG": 11.66,
+        "diffPerG": 2.46,
         "weeks": [
           {
             "week": 1,
             "fp": 8.5,
-            "xfp": 16.4,
+            "xfp": 16.3,
             "opps": 9
           },
           {
@@ -70335,7 +70371,7 @@
           {
             "week": 8,
             "fp": 17,
-            "xfp": 11.9,
+            "xfp": 12,
             "opps": 6
           },
           {
@@ -70359,7 +70395,7 @@
           {
             "week": 12,
             "fp": 13.1,
-            "xfp": 16.3,
+            "xfp": 16.4,
             "opps": 10
           },
           {
@@ -70394,11 +70430,11 @@
         "targets": 64,
         "carries": 0,
         "fp": 122.7,
-        "xfp": 114.3,
-        "diff": 8.4,
+        "xfp": 114.4,
+        "diff": 8.3,
         "fpPerG": 8.76,
-        "xfpPerG": 8.16,
-        "diffPerG": 0.6,
+        "xfpPerG": 8.17,
+        "diffPerG": 0.59,
         "weeks": [
           {
             "week": 1,
@@ -70415,7 +70451,7 @@
           {
             "week": 3,
             "fp": 25.3,
-            "xfp": 15.7,
+            "xfp": 15.8,
             "opps": 8
           },
           {
@@ -70439,7 +70475,7 @@
           {
             "week": 7,
             "fp": 1.7,
-            "xfp": 4.2,
+            "xfp": 4.3,
             "opps": 3
           },
           {
@@ -70495,8 +70531,8 @@
         "xfp": 62.5,
         "diff": -6.5,
         "fpPerG": 4,
-        "xfpPerG": 4.46,
-        "diffPerG": -0.46,
+        "xfpPerG": 4.47,
+        "diffPerG": -0.47,
         "weeks": [
           {
             "week": 1,
@@ -70590,22 +70626,22 @@
         "targets": 142,
         "carries": 0,
         "fp": 252.3,
-        "xfp": 250,
-        "diff": 2.3,
+        "xfp": 249.6,
+        "diff": 2.7,
         "fpPerG": 16.82,
-        "xfpPerG": 16.67,
-        "diffPerG": 0.15,
+        "xfpPerG": 16.64,
+        "diffPerG": 0.18,
         "weeks": [
           {
             "week": 1,
             "fp": 28.2,
-            "xfp": 21.5,
+            "xfp": 21.4,
             "opps": 13
           },
           {
             "week": 2,
             "fp": 22.6,
-            "xfp": 17.7,
+            "xfp": 17.6,
             "opps": 10
           },
           {
@@ -70635,7 +70671,7 @@
           {
             "week": 7,
             "fp": 11.6,
-            "xfp": 16.3,
+            "xfp": 16.2,
             "opps": 10
           },
           {
@@ -70653,13 +70689,13 @@
           {
             "week": 11,
             "fp": 19.2,
-            "xfp": 26,
+            "xfp": 25.9,
             "opps": 15
           },
           {
             "week": 12,
             "fp": 19.9,
-            "xfp": 20.6,
+            "xfp": 20.5,
             "opps": 11
           },
           {
@@ -70733,7 +70769,7 @@
           {
             "week": 6,
             "fp": 8.9,
-            "xfp": 8.1,
+            "xfp": 8.2,
             "opps": 4
           },
           {
@@ -70762,11 +70798,11 @@
         "targets": 35,
         "carries": 153,
         "fp": 114.8,
-        "xfp": 152.7,
-        "diff": -37.9,
+        "xfp": 153.1,
+        "diff": -38.3,
         "fpPerG": 11.48,
-        "xfpPerG": 15.27,
-        "diffPerG": -3.79,
+        "xfpPerG": 15.31,
+        "diffPerG": -3.83,
         "weeks": [
           {
             "week": 1,
@@ -70777,7 +70813,7 @@
           {
             "week": 2,
             "fp": 14.2,
-            "xfp": 14.7,
+            "xfp": 14.8,
             "opps": 21
           },
           {
@@ -70789,7 +70825,7 @@
           {
             "week": 9,
             "fp": 11.7,
-            "xfp": 13.2,
+            "xfp": 13.3,
             "opps": 19
           },
           {
@@ -70801,7 +70837,7 @@
           {
             "week": 11,
             "fp": 19,
-            "xfp": 17.3,
+            "xfp": 17.4,
             "opps": 23
           },
           {
@@ -70825,7 +70861,7 @@
           {
             "week": 16,
             "fp": 10,
-            "xfp": 18.7,
+            "xfp": 18.8,
             "opps": 24
           }
         ]
@@ -70836,10 +70872,10 @@
         "targets": 49,
         "carries": 1,
         "fp": 93.2,
-        "xfp": 84,
-        "diff": 9.2,
+        "xfp": 84.1,
+        "diff": 9.1,
         "fpPerG": 6.21,
-        "xfpPerG": 5.6,
+        "xfpPerG": 5.61,
         "diffPerG": 0.61,
         "weeks": [
           {
@@ -70940,8 +70976,8 @@
         "targets": 111,
         "carries": 0,
         "fp": 204.5,
-        "xfp": 201.1,
-        "diff": 3.4,
+        "xfp": 201.2,
+        "diff": 3.3,
         "fpPerG": 14.61,
         "xfpPerG": 14.37,
         "diffPerG": 0.24,
@@ -71041,8 +71077,8 @@
         "xfp": 56.4,
         "diff": 29.7,
         "fpPerG": 12.3,
-        "xfpPerG": 8.05,
-        "diffPerG": 4.25,
+        "xfpPerG": 8.06,
+        "diffPerG": 4.24,
         "weeks": [
           {
             "week": 1,
@@ -71094,11 +71130,11 @@
         "targets": 52,
         "carries": 282,
         "fp": 240.4,
-        "xfp": 255.5,
-        "diff": -15.1,
+        "xfp": 255.9,
+        "diff": -15.5,
         "fpPerG": 16.03,
-        "xfpPerG": 17.03,
-        "diffPerG": -1,
+        "xfpPerG": 17.06,
+        "diffPerG": -1.04,
         "weeks": [
           {
             "week": 1,
@@ -71109,7 +71145,7 @@
           {
             "week": 2,
             "fp": 7.5,
-            "xfp": 11.3,
+            "xfp": 11.4,
             "opps": 15
           },
           {
@@ -71121,7 +71157,7 @@
           {
             "week": 4,
             "fp": 13,
-            "xfp": 23.8,
+            "xfp": 23.9,
             "opps": 20
           },
           {
@@ -71139,7 +71175,7 @@
           {
             "week": 7,
             "fp": 36.5,
-            "xfp": 24,
+            "xfp": 24.1,
             "opps": 28
           },
           {
@@ -71237,7 +71273,7 @@
           {
             "week": 8,
             "fp": 18.1,
-            "xfp": 12.7,
+            "xfp": 12.6,
             "opps": 6
           },
           {
@@ -71249,7 +71285,7 @@
           {
             "week": 11,
             "fp": 13.3,
-            "xfp": 11.1,
+            "xfp": 11.2,
             "opps": 8
           },
           {
@@ -71266,11 +71302,11 @@
         "targets": 54,
         "carries": 1,
         "fp": 83.3,
-        "xfp": 90,
-        "diff": -6.7,
+        "xfp": 90.1,
+        "diff": -6.8,
         "fpPerG": 9.26,
-        "xfpPerG": 10,
-        "diffPerG": -0.75,
+        "xfpPerG": 10.02,
+        "diffPerG": -0.76,
         "weeks": [
           {
             "week": 1,
@@ -71403,7 +71439,7 @@
           {
             "week": 14,
             "fp": 23.2,
-            "xfp": 21.2,
+            "xfp": 21.1,
             "opps": 11
           },
           {
@@ -71420,8 +71456,8 @@
         "targets": 30,
         "carries": 0,
         "fp": 36.6,
-        "xfp": 48.1,
-        "diff": -11.5,
+        "xfp": 48.2,
+        "diff": -11.6,
         "fpPerG": 2.44,
         "xfpPerG": 3.21,
         "diffPerG": -0.77,
@@ -71453,7 +71489,7 @@
           {
             "week": 5,
             "fp": 1.5,
-            "xfp": 3.3,
+            "xfp": 3.2,
             "opps": 2
           },
           {
@@ -71507,7 +71543,7 @@
           {
             "week": 15,
             "fp": 1.9,
-            "xfp": 3.3,
+            "xfp": 3.2,
             "opps": 2
           },
           {
@@ -71524,8 +71560,8 @@
         "targets": 45,
         "carries": 0,
         "fp": 89.8,
-        "xfp": 79.6,
-        "diff": 10.2,
+        "xfp": 79.5,
+        "diff": 10.3,
         "fpPerG": 7.48,
         "xfpPerG": 6.63,
         "diffPerG": 0.85,
@@ -71545,7 +71581,7 @@
           {
             "week": 6,
             "fp": 7.3,
-            "xfp": 11.5,
+            "xfp": 11.4,
             "opps": 6
           },
           {
@@ -71593,7 +71629,7 @@
           {
             "week": 15,
             "fp": 13.7,
-            "xfp": 7.1,
+            "xfp": 7.2,
             "opps": 3
           },
           {
@@ -71610,11 +71646,11 @@
         "targets": 18,
         "carries": 22,
         "fp": 32.9,
-        "xfp": 35.7,
-        "diff": -2.8,
+        "xfp": 35.8,
+        "diff": -2.9,
         "fpPerG": 4.7,
-        "xfpPerG": 5.09,
-        "diffPerG": -0.39,
+        "xfpPerG": 5.11,
+        "diffPerG": -0.41,
         "weeks": [
           {
             "week": 1,
@@ -71625,7 +71661,7 @@
           {
             "week": 2,
             "fp": 9,
-            "xfp": 6.5,
+            "xfp": 6.6,
             "opps": 9
           },
           {
@@ -71666,11 +71702,11 @@
         "targets": 59,
         "carries": 0,
         "fp": 79.8,
-        "xfp": 101.7,
-        "diff": -21.9,
+        "xfp": 101.8,
+        "diff": -22,
         "fpPerG": 5.7,
-        "xfpPerG": 7.26,
-        "diffPerG": -1.56,
+        "xfpPerG": 7.27,
+        "diffPerG": -1.57,
         "weeks": [
           {
             "week": 1,
@@ -71687,7 +71723,7 @@
           {
             "week": 3,
             "fp": 3.4,
-            "xfp": 8.1,
+            "xfp": 8.2,
             "opps": 4
           },
           {
@@ -71764,11 +71800,11 @@
         "targets": 35,
         "carries": 217,
         "fp": 177.3,
-        "xfp": 182.4,
-        "diff": -5.1,
+        "xfp": 182.7,
+        "diff": -5.4,
         "fpPerG": 11.82,
-        "xfpPerG": 12.16,
-        "diffPerG": -0.34,
+        "xfpPerG": 12.18,
+        "diffPerG": -0.36,
         "weeks": [
           {
             "week": 1,
@@ -71839,7 +71875,7 @@
           {
             "week": 12,
             "fp": 8.4,
-            "xfp": 10.1,
+            "xfp": 10.2,
             "opps": 15
           },
           {
@@ -71851,13 +71887,13 @@
           {
             "week": 15,
             "fp": 18.6,
-            "xfp": 23.5,
+            "xfp": 23.6,
             "opps": 27
           },
           {
             "week": 16,
             "fp": 20,
-            "xfp": 14.2,
+            "xfp": 14.3,
             "opps": 21
           }
         ]
@@ -71872,7 +71908,7 @@
         "diff": 14.9,
         "fpPerG": 5.47,
         "xfpPerG": 4.12,
-        "diffPerG": 1.35,
+        "diffPerG": 1.36,
         "weeks": [
           {
             "week": 1,
@@ -71948,11 +71984,11 @@
         "targets": 57,
         "carries": 0,
         "fp": 91.9,
-        "xfp": 106.7,
-        "diff": -14.8,
+        "xfp": 106.6,
+        "diff": -14.7,
         "fpPerG": 9.19,
-        "xfpPerG": 10.67,
-        "diffPerG": -1.48,
+        "xfpPerG": 10.66,
+        "diffPerG": -1.47,
         "weeks": [
           {
             "week": 1,
@@ -71993,7 +72029,7 @@
           {
             "week": 11,
             "fp": 5,
-            "xfp": 6.4,
+            "xfp": 6.3,
             "opps": 3
           },
           {
@@ -72005,7 +72041,7 @@
           {
             "week": 14,
             "fp": 7.1,
-            "xfp": 12.4,
+            "xfp": 12.5,
             "opps": 6
           },
           {
@@ -72022,11 +72058,11 @@
         "targets": 61,
         "carries": 1,
         "fp": 114,
-        "xfp": 114.7,
-        "diff": -0.7,
+        "xfp": 114.8,
+        "diff": -0.8,
         "fpPerG": 7.6,
-        "xfpPerG": 7.65,
-        "diffPerG": -0.05,
+        "xfpPerG": 7.66,
+        "diffPerG": -0.06,
         "weeks": [
           {
             "week": 1,
@@ -72126,11 +72162,11 @@
         "targets": 93,
         "carries": 7,
         "fp": 175.6,
-        "xfp": 159.3,
-        "diff": 16.3,
+        "xfp": 159.4,
+        "diff": 16.2,
         "fpPerG": 25.09,
-        "xfpPerG": 22.76,
-        "diffPerG": 2.33,
+        "xfpPerG": 22.78,
+        "diffPerG": 2.31,
         "weeks": [
           {
             "week": 1,
@@ -72147,13 +72183,13 @@
           {
             "week": 5,
             "fp": 37.7,
-            "xfp": 43.1,
+            "xfp": 43.2,
             "opps": 26
           },
           {
             "week": 6,
             "fp": 14,
-            "xfp": 10.7,
+            "xfp": 10.8,
             "opps": 7
           },
           {
@@ -72171,7 +72207,7 @@
           {
             "week": 9,
             "fp": 37,
-            "xfp": 33,
+            "xfp": 33.1,
             "opps": 21
           }
         ]
@@ -72182,22 +72218,22 @@
         "targets": 71,
         "carries": 171,
         "fp": 215.3,
-        "xfp": 221.8,
-        "diff": -6.5,
+        "xfp": 222.2,
+        "diff": -6.9,
         "fpPerG": 14.35,
-        "xfpPerG": 14.78,
-        "diffPerG": -0.43,
+        "xfpPerG": 14.81,
+        "diffPerG": -0.46,
         "weeks": [
           {
             "week": 1,
             "fp": 15.5,
-            "xfp": 14.4,
+            "xfp": 14.5,
             "opps": 14
           },
           {
             "week": 2,
             "fp": 17.7,
-            "xfp": 11,
+            "xfp": 11.1,
             "opps": 14
           },
           {
@@ -72209,7 +72245,7 @@
           {
             "week": 4,
             "fp": 36.7,
-            "xfp": 31.5,
+            "xfp": 31.6,
             "opps": 29
           },
           {
@@ -72221,7 +72257,7 @@
           {
             "week": 6,
             "fp": 9.7,
-            "xfp": 14,
+            "xfp": 14.1,
             "opps": 16
           },
           {
@@ -72251,7 +72287,7 @@
           {
             "week": 12,
             "fp": 16.5,
-            "xfp": 14.5,
+            "xfp": 14.6,
             "opps": 17
           },
           {
@@ -72286,11 +72322,11 @@
         "targets": 84,
         "carries": 196,
         "fp": 322.6,
-        "xfp": 276,
-        "diff": 46.6,
+        "xfp": 276.4,
+        "diff": 46.2,
         "fpPerG": 21.51,
-        "xfpPerG": 18.4,
-        "diffPerG": 3.1,
+        "xfpPerG": 18.43,
+        "diffPerG": 3.08,
         "weeks": [
           {
             "week": 1,
@@ -72301,7 +72337,7 @@
           {
             "week": 2,
             "fp": 22.6,
-            "xfp": 19.2,
+            "xfp": 19.3,
             "opps": 14
           },
           {
@@ -72325,7 +72361,7 @@
           {
             "week": 6,
             "fp": 32.7,
-            "xfp": 30.2,
+            "xfp": 30.3,
             "opps": 26
           },
           {
@@ -72349,7 +72385,7 @@
           {
             "week": 11,
             "fp": 14.2,
-            "xfp": 11.2,
+            "xfp": 11.3,
             "opps": 15
           },
           {
@@ -72373,7 +72409,7 @@
           {
             "week": 15,
             "fp": 28.2,
-            "xfp": 17.9,
+            "xfp": 18,
             "opps": 22
           },
           {
@@ -72390,11 +72426,11 @@
         "targets": 92,
         "carries": 0,
         "fp": 205.9,
-        "xfp": 174.3,
-        "diff": 31.6,
+        "xfp": 174.5,
+        "diff": 31.4,
         "fpPerG": 13.73,
-        "xfpPerG": 11.62,
-        "diffPerG": 2.11,
+        "xfpPerG": 11.64,
+        "diffPerG": 2.09,
         "weeks": [
           {
             "week": 1,
@@ -72429,7 +72465,7 @@
           {
             "week": 6,
             "fp": 17.9,
-            "xfp": 19.8,
+            "xfp": 19.9,
             "opps": 8
           },
           {
@@ -72453,13 +72489,13 @@
           {
             "week": 11,
             "fp": 18.4,
-            "xfp": 6.5,
+            "xfp": 6.6,
             "opps": 3
           },
           {
             "week": 12,
             "fp": 13.5,
-            "xfp": 16.4,
+            "xfp": 16.5,
             "opps": 8
           },
           {
@@ -72494,10 +72530,10 @@
         "targets": 70,
         "carries": 0,
         "fp": 157.6,
-        "xfp": 133.1,
-        "diff": 24.5,
+        "xfp": 133.2,
+        "diff": 24.4,
         "fpPerG": 14.33,
-        "xfpPerG": 12.1,
+        "xfpPerG": 12.11,
         "diffPerG": 2.22,
         "weeks": [
           {
@@ -72527,7 +72563,7 @@
           {
             "week": 5,
             "fp": 24.3,
-            "xfp": 20.1,
+            "xfp": 20.2,
             "opps": 10
           },
           {
@@ -72551,7 +72587,7 @@
           {
             "week": 13,
             "fp": 9.4,
-            "xfp": 15,
+            "xfp": 15.1,
             "opps": 6
           },
           {
@@ -72563,7 +72599,7 @@
           {
             "week": 15,
             "fp": 15.6,
-            "xfp": 12.2,
+            "xfp": 12.1,
             "opps": 7
           }
         ]
@@ -72574,11 +72610,11 @@
         "targets": 48,
         "carries": 21,
         "fp": 122.6,
-        "xfp": 85.9,
-        "diff": 36.7,
+        "xfp": 86,
+        "diff": 36.6,
         "fpPerG": 12.26,
-        "xfpPerG": 8.59,
-        "diffPerG": 3.67,
+        "xfpPerG": 8.6,
+        "diffPerG": 3.66,
         "weeks": [
           {
             "week": 1,
@@ -72607,7 +72643,7 @@
           {
             "week": 5,
             "fp": 4.5,
-            "xfp": 5,
+            "xfp": 5.1,
             "opps": 5
           },
           {
@@ -72625,7 +72661,7 @@
           {
             "week": 12,
             "fp": 16.9,
-            "xfp": 14.2,
+            "xfp": 14.3,
             "opps": 13
           },
           {
@@ -72637,7 +72673,7 @@
           {
             "week": 15,
             "fp": 9.5,
-            "xfp": 7.9,
+            "xfp": 8,
             "opps": 6
           }
         ]
@@ -72648,11 +72684,11 @@
         "targets": 12,
         "carries": 112,
         "fp": 84.6,
-        "xfp": 88.6,
-        "diff": -4,
+        "xfp": 88.8,
+        "diff": -4.2,
         "fpPerG": 5.64,
-        "xfpPerG": 5.91,
-        "diffPerG": -0.27,
+        "xfpPerG": 5.92,
+        "diffPerG": -0.28,
         "weeks": [
           {
             "week": 1,
@@ -72669,7 +72705,7 @@
           {
             "week": 3,
             "fp": 1.7,
-            "xfp": 3.8,
+            "xfp": 3.9,
             "opps": 5
           },
           {
@@ -72687,7 +72723,7 @@
           {
             "week": 6,
             "fp": 4.7,
-            "xfp": 5.7,
+            "xfp": 5.8,
             "opps": 9
           },
           {
@@ -72735,7 +72771,7 @@
           {
             "week": 15,
             "fp": 9.1,
-            "xfp": 11.2,
+            "xfp": 11.3,
             "opps": 10
           },
           {
@@ -72802,11 +72838,11 @@
         "targets": 33,
         "carries": 205,
         "fp": 208,
-        "xfp": 182.4,
-        "diff": 25.6,
+        "xfp": 182.7,
+        "diff": 25.3,
         "fpPerG": 13.87,
-        "xfpPerG": 12.16,
-        "diffPerG": 1.71,
+        "xfpPerG": 12.18,
+        "diffPerG": 1.69,
         "weeks": [
           {
             "week": 1,
@@ -72853,7 +72889,7 @@
           {
             "week": 8,
             "fp": 13.3,
-            "xfp": 6.7,
+            "xfp": 6.8,
             "opps": 12
           },
           {
@@ -72871,7 +72907,7 @@
           {
             "week": 12,
             "fp": 28.5,
-            "xfp": 27.9,
+            "xfp": 28,
             "opps": 35
           },
           {
@@ -72883,7 +72919,7 @@
           {
             "week": 14,
             "fp": 12.1,
-            "xfp": 7.5,
+            "xfp": 7.6,
             "opps": 12
           },
           {
@@ -72895,7 +72931,7 @@
           {
             "week": 16,
             "fp": 15.5,
-            "xfp": 14,
+            "xfp": 14.1,
             "opps": 17
           }
         ]
@@ -72933,13 +72969,13 @@
           {
             "week": 4,
             "fp": 7.2,
-            "xfp": 16.7,
+            "xfp": 16.6,
             "opps": 9
           },
           {
             "week": 5,
             "fp": 22.1,
-            "xfp": 16.7,
+            "xfp": 16.8,
             "opps": 7
           },
           {
@@ -72956,16 +72992,16 @@
         "targets": 52,
         "carries": 0,
         "fp": 77.9,
-        "xfp": 83.5,
-        "diff": -5.6,
+        "xfp": 83.6,
+        "diff": -5.7,
         "fpPerG": 5.99,
         "xfpPerG": 6.43,
-        "diffPerG": -0.43,
+        "diffPerG": -0.44,
         "weeks": [
           {
             "week": 1,
             "fp": 1.6,
-            "xfp": 3.3,
+            "xfp": 3.2,
             "opps": 2
           },
           {
@@ -73001,7 +73037,7 @@
           {
             "week": 9,
             "fp": 5.3,
-            "xfp": 5.5,
+            "xfp": 5.6,
             "opps": 4
           },
           {
@@ -73125,8 +73161,8 @@
         "xfp": 106.3,
         "diff": -12.7,
         "fpPerG": 6.69,
-        "xfpPerG": 7.59,
-        "diffPerG": -0.9,
+        "xfpPerG": 7.6,
+        "diffPerG": -0.91,
         "weeks": [
           {
             "week": 1,
@@ -73143,7 +73179,7 @@
           {
             "week": 4,
             "fp": 11.7,
-            "xfp": 9.8,
+            "xfp": 9.7,
             "opps": 6
           },
           {
@@ -73185,7 +73221,7 @@
           {
             "week": 12,
             "fp": 2.4,
-            "xfp": 5.1,
+            "xfp": 5.2,
             "opps": 3
           },
           {
@@ -73197,7 +73233,7 @@
           {
             "week": 14,
             "fp": 6.7,
-            "xfp": 15.4,
+            "xfp": 15.5,
             "opps": 9
           },
           {
@@ -73223,8 +73259,8 @@
         "xfp": 11.7,
         "diff": -0.2,
         "fpPerG": 5.75,
-        "xfpPerG": 5.84,
-        "diffPerG": -0.09,
+        "xfpPerG": 5.85,
+        "diffPerG": -0.1,
         "weeks": [
           {
             "week": 1,
@@ -73246,8 +73282,8 @@
         "targets": 61,
         "carries": 1,
         "fp": 101.4,
-        "xfp": 107.2,
-        "diff": -5.8,
+        "xfp": 107.3,
+        "diff": -5.9,
         "fpPerG": 7.24,
         "xfpPerG": 7.66,
         "diffPerG": -0.42,
@@ -73344,11 +73380,11 @@
         "targets": 41,
         "carries": 247,
         "fp": 242.4,
-        "xfp": 220.6,
-        "diff": 21.8,
+        "xfp": 221.2,
+        "diff": 21.2,
         "fpPerG": 18.65,
-        "xfpPerG": 16.97,
-        "diffPerG": 1.67,
+        "xfpPerG": 17.01,
+        "diffPerG": 1.63,
         "weeks": [
           {
             "week": 1,
@@ -73395,7 +73431,7 @@
           {
             "week": 8,
             "fp": 23,
-            "xfp": 16,
+            "xfp": 16.1,
             "opps": 27
           },
           {
@@ -73413,19 +73449,19 @@
           {
             "week": 12,
             "fp": 29.7,
-            "xfp": 12.7,
+            "xfp": 12.8,
             "opps": 17
           },
           {
             "week": 13,
             "fp": 20.8,
-            "xfp": 27.3,
+            "xfp": 27.4,
             "opps": 33
           },
           {
             "week": 14,
             "fp": 9.8,
-            "xfp": 16.5,
+            "xfp": 16.6,
             "opps": 21
           }
         ]
@@ -73439,7 +73475,7 @@
         "xfp": 165.8,
         "diff": -17,
         "fpPerG": 11.45,
-        "xfpPerG": 12.75,
+        "xfpPerG": 12.76,
         "diffPerG": -1.31,
         "weeks": [
           {
@@ -73469,7 +73505,7 @@
           {
             "week": 5,
             "fp": 17.2,
-            "xfp": 16.3,
+            "xfp": 16.4,
             "opps": 10
           },
           {
@@ -73487,7 +73523,7 @@
           {
             "week": 11,
             "fp": 3.8,
-            "xfp": 8.7,
+            "xfp": 8.6,
             "opps": 5
           },
           {
@@ -73499,7 +73535,7 @@
           {
             "week": 13,
             "fp": 10.7,
-            "xfp": 12.1,
+            "xfp": 12.2,
             "opps": 7
           },
           {
@@ -73579,7 +73615,7 @@
           {
             "week": 9,
             "fp": 9.6,
-            "xfp": 9,
+            "xfp": 8.9,
             "opps": 5
           },
           {
@@ -73629,7 +73665,7 @@
         "xfp": 99.6,
         "diff": -12.3,
         "fpPerG": 6.24,
-        "xfpPerG": 7.11,
+        "xfpPerG": 7.12,
         "diffPerG": -0.88,
         "weeks": [
           {
@@ -73713,7 +73749,7 @@
           {
             "week": 16,
             "fp": 8.8,
-            "xfp": 10.1,
+            "xfp": 10,
             "opps": 6
           }
         ]
@@ -73724,11 +73760,11 @@
         "targets": 30,
         "carries": 67,
         "fp": 79.8,
-        "xfp": 82.7,
-        "diff": -2.9,
+        "xfp": 82.8,
+        "diff": -3,
         "fpPerG": 7.25,
-        "xfpPerG": 7.52,
-        "diffPerG": -0.26,
+        "xfpPerG": 7.53,
+        "diffPerG": -0.27,
         "weeks": [
           {
             "week": 1,
@@ -73781,7 +73817,7 @@
           {
             "week": 9,
             "fp": 10.6,
-            "xfp": 9.9,
+            "xfp": 10,
             "opps": 8
           },
           {
@@ -73800,20 +73836,20 @@
       },
       "00-0038597": {
         "team": "CIN",
-        "games": 14,
-        "targets": 77,
-        "carries": 165,
-        "fp": 188.7,
-        "xfp": 211.6,
-        "diff": -22.9,
-        "fpPerG": 13.48,
-        "xfpPerG": 15.12,
+        "games": 15,
+        "targets": 83,
+        "carries": 169,
+        "fp": 197.9,
+        "xfp": 222.5,
+        "diff": -24.6,
+        "fpPerG": 13.19,
+        "xfpPerG": 14.83,
         "diffPerG": -1.64,
         "weeks": [
           {
             "week": 1,
             "fp": 18.8,
-            "xfp": 23.1,
+            "xfp": 23.2,
             "opps": 22
           },
           {
@@ -73843,7 +73879,7 @@
           {
             "week": 7,
             "fp": 9.8,
-            "xfp": 13,
+            "xfp": 13.1,
             "opps": 16
           },
           {
@@ -73861,7 +73897,7 @@
           {
             "week": 10,
             "fp": 28.3,
-            "xfp": 23.9,
+            "xfp": 24,
             "opps": 19
           },
           {
@@ -73879,7 +73915,7 @@
           {
             "week": 13,
             "fp": 10.3,
-            "xfp": 9.3,
+            "xfp": 9.4,
             "opps": 9
           },
           {
@@ -73893,20 +73929,26 @@
             "fp": 11.1,
             "xfp": 10.5,
             "opps": 16
+          },
+          {
+            "week": 17,
+            "fp": 9.2,
+            "xfp": 10.5,
+            "opps": 10
           }
         ]
       },
       "00-0036900": {
         "team": "CIN",
-        "games": 15,
-        "targets": 153,
+        "games": 16,
+        "targets": 173,
         "carries": 0,
-        "fp": 289.7,
-        "xfp": 276.8,
-        "diff": 12.9,
-        "fpPerG": 19.31,
-        "xfpPerG": 18.45,
-        "diffPerG": 0.86,
+        "fp": 338.2,
+        "xfp": 318,
+        "diff": 20.2,
+        "fpPerG": 21.14,
+        "xfpPerG": 19.88,
+        "diffPerG": 1.26,
         "weeks": [
           {
             "week": 1,
@@ -73923,7 +73965,7 @@
           {
             "week": 3,
             "fp": 24.8,
-            "xfp": 20.9,
+            "xfp": 21,
             "opps": 12
           },
           {
@@ -73935,19 +73977,19 @@
           {
             "week": 5,
             "fp": 19.7,
-            "xfp": 20.1,
+            "xfp": 20.2,
             "opps": 10
           },
           {
             "week": 7,
             "fp": 17.2,
-            "xfp": 14.2,
+            "xfp": 14.1,
             "opps": 7
           },
           {
             "week": 8,
             "fp": 31.1,
-            "xfp": 29.1,
+            "xfp": 29,
             "opps": 16
           },
           {
@@ -73971,13 +74013,13 @@
           {
             "week": 12,
             "fp": 2.5,
-            "xfp": 11.2,
+            "xfp": 11.1,
             "opps": 5
           },
           {
             "week": 13,
             "fp": 29.2,
-            "xfp": 42.5,
+            "xfp": 42.6,
             "opps": 23
           },
           {
@@ -73989,7 +74031,7 @@
           {
             "week": 15,
             "fp": 27.1,
-            "xfp": 27.5,
+            "xfp": 27.4,
             "opps": 16
           },
           {
@@ -73997,6 +74039,12 @@
             "fp": 14,
             "xfp": 9.7,
             "opps": 5
+          },
+          {
+            "week": 17,
+            "fp": 48.5,
+            "xfp": 41.2,
+            "opps": 20
           }
         ]
       },
@@ -74081,7 +74129,7 @@
           {
             "week": 14,
             "fp": 21.5,
-            "xfp": 14.9,
+            "xfp": 15,
             "opps": 9
           },
           {
@@ -74100,15 +74148,15 @@
       },
       "00-0034829": {
         "team": "CIN",
-        "games": 14,
-        "targets": 46,
+        "games": 15,
+        "targets": 50,
         "carries": 0,
-        "fp": 113.1,
-        "xfp": 95.6,
-        "diff": 17.5,
-        "fpPerG": 8.08,
-        "xfpPerG": 6.83,
-        "diffPerG": 1.25,
+        "fp": 118.6,
+        "xfp": 102.2,
+        "diff": 16.4,
+        "fpPerG": 7.91,
+        "xfpPerG": 6.81,
+        "diffPerG": 1.1,
         "weeks": [
           {
             "week": 1,
@@ -74155,7 +74203,7 @@
           {
             "week": 10,
             "fp": 1.9,
-            "xfp": 4.9,
+            "xfp": 5,
             "opps": 2
           },
           {
@@ -74185,7 +74233,7 @@
           {
             "week": 15,
             "fp": 0,
-            "xfp": 6.2,
+            "xfp": 6.3,
             "opps": 2
           },
           {
@@ -74193,20 +74241,26 @@
             "fp": 8.1,
             "xfp": 6.7,
             "opps": 3
+          },
+          {
+            "week": 17,
+            "fp": 5.5,
+            "xfp": 6.4,
+            "opps": 4
           }
         ]
       },
       "00-0036410": {
         "team": "CIN",
-        "games": 13,
-        "targets": 92,
+        "games": 14,
+        "targets": 105,
         "carries": 0,
-        "fp": 220.2,
-        "xfp": 171.1,
-        "diff": 49.1,
-        "fpPerG": 16.94,
-        "xfpPerG": 13.16,
-        "diffPerG": 3.78,
+        "fp": 237.8,
+        "xfp": 195.3,
+        "diff": 42.5,
+        "fpPerG": 16.99,
+        "xfpPerG": 13.95,
+        "diffPerG": 3.03,
         "weeks": [
           {
             "week": 1,
@@ -74223,7 +74277,7 @@
           {
             "week": 3,
             "fp": 21,
-            "xfp": 13.1,
+            "xfp": 13,
             "opps": 7
           },
           {
@@ -74241,7 +74295,7 @@
           {
             "week": 7,
             "fp": 26.8,
-            "xfp": 13.9,
+            "xfp": 13.8,
             "opps": 7
           },
           {
@@ -74259,7 +74313,7 @@
           {
             "week": 10,
             "fp": 11.6,
-            "xfp": 9.9,
+            "xfp": 10,
             "opps": 6
           },
           {
@@ -74285,20 +74339,26 @@
             "fp": 7.3,
             "xfp": 5.3,
             "opps": 2
+          },
+          {
+            "week": 17,
+            "fp": 17.6,
+            "xfp": 24.3,
+            "opps": 13
           }
         ]
       },
       "00-0033526": {
         "team": "CIN",
-        "games": 15,
-        "targets": 26,
-        "carries": 108,
-        "fp": 124.9,
-        "xfp": 116.5,
-        "diff": 8.4,
-        "fpPerG": 8.33,
-        "xfpPerG": 7.77,
-        "diffPerG": 0.56,
+        "games": 16,
+        "targets": 30,
+        "carries": 116,
+        "fp": 131.4,
+        "xfp": 126.7,
+        "diff": 4.7,
+        "fpPerG": 8.21,
+        "xfpPerG": 7.92,
+        "diffPerG": 0.29,
         "weeks": [
           {
             "week": 1,
@@ -74339,7 +74399,7 @@
           {
             "week": 8,
             "fp": 2.9,
-            "xfp": 4.2,
+            "xfp": 4.3,
             "opps": 5
           },
           {
@@ -74387,22 +74447,28 @@
           {
             "week": 16,
             "fp": 31.6,
-            "xfp": 23.6,
+            "xfp": 23.7,
             "opps": 24
+          },
+          {
+            "week": 17,
+            "fp": 6.5,
+            "xfp": 9.9,
+            "opps": 12
           }
         ]
       },
       "00-0035631": {
         "team": "CIN",
-        "games": 10,
-        "targets": 21,
+        "games": 11,
+        "targets": 23,
         "carries": 0,
-        "fp": 41,
-        "xfp": 32.3,
-        "diff": 8.7,
-        "fpPerG": 4.1,
-        "xfpPerG": 3.23,
-        "diffPerG": 0.87,
+        "fp": 43.4,
+        "xfp": 35.2,
+        "diff": 8.2,
+        "fpPerG": 3.95,
+        "xfpPerG": 3.2,
+        "diffPerG": 0.75,
         "weeks": [
           {
             "week": 1,
@@ -74431,7 +74497,7 @@
           {
             "week": 10,
             "fp": 10.5,
-            "xfp": 5.9,
+            "xfp": 6,
             "opps": 3
           },
           {
@@ -74463,20 +74529,26 @@
             "fp": 4,
             "xfp": 3.2,
             "opps": 2
+          },
+          {
+            "week": 17,
+            "fp": 2.4,
+            "xfp": 2.8,
+            "opps": 2
           }
         ]
       },
       "00-0040785": {
         "team": "CIN",
-        "games": 15,
-        "targets": 36,
+        "games": 16,
+        "targets": 38,
         "carries": 5,
-        "fp": 63.9,
-        "xfp": 61.9,
-        "diff": 2,
-        "fpPerG": 4.26,
-        "xfpPerG": 4.13,
-        "diffPerG": 0.13,
+        "fp": 65.9,
+        "xfp": 65.4,
+        "diff": 0.5,
+        "fpPerG": 4.12,
+        "xfpPerG": 4.09,
+        "diffPerG": 0.03,
         "weeks": [
           {
             "week": 1,
@@ -74511,7 +74583,7 @@
           {
             "week": 7,
             "fp": 0,
-            "xfp": 4.9,
+            "xfp": 5,
             "opps": 2
           },
           {
@@ -74566,6 +74638,12 @@
             "week": 16,
             "fp": 1.5,
             "xfp": 2.3,
+            "opps": 2
+          },
+          {
+            "week": 17,
+            "fp": 2,
+            "xfp": 3.5,
             "opps": 2
           }
         ]
@@ -74674,11 +74752,11 @@
         "targets": 17,
         "carries": 158,
         "fp": 127.2,
-        "xfp": 125.6,
-        "diff": 1.6,
+        "xfp": 125.8,
+        "diff": 1.4,
         "fpPerG": 11.56,
-        "xfpPerG": 11.42,
-        "diffPerG": 0.15,
+        "xfpPerG": 11.44,
+        "diffPerG": 0.12,
         "weeks": [
           {
             "week": 1,
@@ -74695,7 +74773,7 @@
           {
             "week": 3,
             "fp": 5.3,
-            "xfp": 11.6,
+            "xfp": 11.7,
             "opps": 20
           },
           {
@@ -74713,7 +74791,7 @@
           {
             "week": 11,
             "fp": 15.7,
-            "xfp": 12.6,
+            "xfp": 12.7,
             "opps": 16
           },
           {
@@ -74731,7 +74809,7 @@
           {
             "week": 14,
             "fp": 14.4,
-            "xfp": 16.2,
+            "xfp": 16.3,
             "opps": 18
           },
           {
@@ -74754,11 +74832,11 @@
         "targets": 30,
         "carries": 74,
         "fp": 92.6,
-        "xfp": 93.3,
-        "diff": -0.7,
+        "xfp": 93.5,
+        "diff": -0.9,
         "fpPerG": 7.72,
-        "xfpPerG": 7.78,
-        "diffPerG": -0.06,
+        "xfpPerG": 7.79,
+        "diffPerG": -0.07,
         "weeks": [
           {
             "week": 1,
@@ -74799,7 +74877,7 @@
           {
             "week": 9,
             "fp": 8.9,
-            "xfp": 7.5,
+            "xfp": 7.6,
             "opps": 10
           },
           {
@@ -74811,7 +74889,7 @@
           {
             "week": 12,
             "fp": 2.6,
-            "xfp": 5.1,
+            "xfp": 5.2,
             "opps": 6
           },
           {
@@ -74843,8 +74921,8 @@
         "xfp": 50.3,
         "diff": -6.3,
         "fpPerG": 8.8,
-        "xfpPerG": 10.07,
-        "diffPerG": -1.27,
+        "xfpPerG": 10.05,
+        "diffPerG": -1.25,
         "weeks": [
           {
             "week": 1,
@@ -74855,7 +74933,7 @@
           {
             "week": 2,
             "fp": 7,
-            "xfp": 20.2,
+            "xfp": 20.1,
             "opps": 9
           },
           {
@@ -74899,7 +74977,7 @@
           {
             "week": 2,
             "fp": 21.7,
-            "xfp": 14.4,
+            "xfp": 14.3,
             "opps": 6
           },
           {
@@ -74982,11 +75060,11 @@
         "targets": 15,
         "carries": 125,
         "fp": 110.4,
-        "xfp": 99.7,
-        "diff": 10.7,
+        "xfp": 99.9,
+        "diff": 10.5,
         "fpPerG": 9.2,
-        "xfpPerG": 8.31,
-        "diffPerG": 0.89,
+        "xfpPerG": 8.32,
+        "diffPerG": 0.88,
         "weeks": [
           {
             "week": 1,
@@ -75033,7 +75111,7 @@
           {
             "week": 11,
             "fp": 13.5,
-            "xfp": 8.9,
+            "xfp": 9,
             "opps": 17
           },
           {
@@ -75057,7 +75135,7 @@
           {
             "week": 15,
             "fp": 7.6,
-            "xfp": 8.4,
+            "xfp": 8.5,
             "opps": 13
           }
         ]
@@ -75077,7 +75155,7 @@
           {
             "week": 1,
             "fp": 2.5,
-            "xfp": 5.5,
+            "xfp": 5.6,
             "opps": 4
           },
           {
@@ -75137,7 +75215,7 @@
           {
             "week": 12,
             "fp": 16.1,
-            "xfp": 10.9,
+            "xfp": 10.8,
             "opps": 6
           },
           {
@@ -75161,7 +75239,7 @@
           {
             "week": 16,
             "fp": 7.4,
-            "xfp": 10.6,
+            "xfp": 10.7,
             "opps": 7
           }
         ]
@@ -75172,11 +75250,11 @@
         "targets": 32,
         "carries": 0,
         "fp": 53.4,
-        "xfp": 57.4,
-        "diff": -4,
+        "xfp": 57.5,
+        "diff": -4.1,
         "fpPerG": 8.9,
-        "xfpPerG": 9.57,
-        "diffPerG": -0.67,
+        "xfpPerG": 9.58,
+        "diffPerG": -0.68,
         "weeks": [
           {
             "week": 1,
@@ -75199,7 +75277,7 @@
           {
             "week": 4,
             "fp": 4.8,
-            "xfp": 7.7,
+            "xfp": 7.8,
             "opps": 5
           },
           {
@@ -75222,11 +75300,11 @@
         "targets": 93,
         "carries": 0,
         "fp": 164.4,
-        "xfp": 166.6,
-        "diff": -2.2,
+        "xfp": 166.5,
+        "diff": -2.1,
         "fpPerG": 16.44,
-        "xfpPerG": 16.66,
-        "diffPerG": -0.22,
+        "xfpPerG": 16.65,
+        "diffPerG": -0.21,
         "weeks": [
           {
             "week": 1,
@@ -75237,7 +75315,7 @@
           {
             "week": 2,
             "fp": 27.7,
-            "xfp": 27.1,
+            "xfp": 27,
             "opps": 13
           },
           {
@@ -75261,13 +75339,13 @@
           {
             "week": 12,
             "fp": 43,
-            "xfp": 26.6,
+            "xfp": 26.5,
             "opps": 14
           },
           {
             "week": 13,
             "fp": 16,
-            "xfp": 16,
+            "xfp": 16.1,
             "opps": 8
           },
           {
@@ -75296,11 +75374,11 @@
         "targets": 48,
         "carries": 1,
         "fp": 87.6,
-        "xfp": 75,
-        "diff": 12.6,
+        "xfp": 75.1,
+        "diff": 12.5,
         "fpPerG": 8.76,
-        "xfpPerG": 7.5,
-        "diffPerG": 1.26,
+        "xfpPerG": 7.51,
+        "diffPerG": 1.25,
         "weeks": [
           {
             "week": 1,
@@ -75403,7 +75481,7 @@
           {
             "week": 8,
             "fp": 5.2,
-            "xfp": 9.4,
+            "xfp": 9.5,
             "opps": 4
           },
           {
@@ -75427,13 +75505,13 @@
           {
             "week": 12,
             "fp": 6.8,
-            "xfp": 10.9,
+            "xfp": 11,
             "opps": 7
           },
           {
             "week": 13,
             "fp": 3.2,
-            "xfp": 10.9,
+            "xfp": 10.8,
             "opps": 6
           },
           {
@@ -75462,16 +75540,16 @@
         "targets": 7,
         "carries": 46,
         "fp": 34.6,
-        "xfp": 37.9,
-        "diff": -3.3,
+        "xfp": 38,
+        "diff": -3.4,
         "fpPerG": 4.94,
-        "xfpPerG": 5.42,
-        "diffPerG": -0.48,
+        "xfpPerG": 5.43,
+        "diffPerG": -0.49,
         "weeks": [
           {
             "week": 1,
             "fp": 0.3,
-            "xfp": 0.6,
+            "xfp": 0.7,
             "opps": 1
           },
           {
@@ -75610,11 +75688,11 @@
         "targets": 12,
         "carries": 45,
         "fp": 30.1,
-        "xfp": 46.6,
-        "diff": -16.5,
+        "xfp": 46.7,
+        "diff": -16.6,
         "fpPerG": 3.34,
-        "xfpPerG": 5.17,
-        "diffPerG": -1.83,
+        "xfpPerG": 5.19,
+        "diffPerG": -1.84,
         "weeks": [
           {
             "week": 1,
@@ -75678,11 +75756,11 @@
         "targets": 5,
         "carries": 45,
         "fp": 30,
-        "xfp": 33.3,
-        "diff": -3.3,
+        "xfp": 33.4,
+        "diff": -3.4,
         "fpPerG": 3.33,
-        "xfpPerG": 3.7,
-        "diffPerG": -0.37,
+        "xfpPerG": 3.71,
+        "diffPerG": -0.38,
         "weeks": [
           {
             "week": 1,
@@ -75723,7 +75801,7 @@
           {
             "week": 14,
             "fp": 7.5,
-            "xfp": 10.5,
+            "xfp": 10.6,
             "opps": 17
           },
           {
@@ -75735,7 +75813,7 @@
           {
             "week": 16,
             "fp": 8.5,
-            "xfp": 3.8,
+            "xfp": 3.9,
             "opps": 7
           }
         ]
@@ -75746,11 +75824,11 @@
         "targets": 31,
         "carries": 3,
         "fp": 51.6,
-        "xfp": 54,
-        "diff": -2.4,
+        "xfp": 54.1,
+        "diff": -2.5,
         "fpPerG": 5.16,
-        "xfpPerG": 5.4,
-        "diffPerG": -0.24,
+        "xfpPerG": 5.41,
+        "diffPerG": -0.25,
         "weeks": [
           {
             "week": 2,
@@ -75785,13 +75863,13 @@
           {
             "week": 7,
             "fp": 2.7,
-            "xfp": 4.9,
+            "xfp": 4.8,
             "opps": 3
           },
           {
             "week": 13,
             "fp": 4.2,
-            "xfp": 10.7,
+            "xfp": 10.8,
             "opps": 7
           },
           {
@@ -75820,11 +75898,11 @@
         "targets": 7,
         "carries": 67,
         "fp": 35.1,
-        "xfp": 51.7,
-        "diff": -16.6,
+        "xfp": 51.8,
+        "diff": -16.7,
         "fpPerG": 3.51,
-        "xfpPerG": 5.17,
-        "diffPerG": -1.66,
+        "xfpPerG": 5.18,
+        "diffPerG": -1.67,
         "weeks": [
           {
             "week": 2,
@@ -75986,11 +76064,11 @@
         "targets": 38,
         "carries": 138,
         "fp": 166.6,
-        "xfp": 147.6,
-        "diff": 19,
+        "xfp": 147.8,
+        "diff": 18.8,
         "fpPerG": 16.66,
-        "xfpPerG": 14.76,
-        "diffPerG": 1.9,
+        "xfpPerG": 14.78,
+        "diffPerG": 1.88,
         "weeks": [
           {
             "week": 2,
@@ -76025,7 +76103,7 @@
           {
             "week": 12,
             "fp": 15.2,
-            "xfp": 20.8,
+            "xfp": 20.9,
             "opps": 25
           },
           {
@@ -76037,13 +76115,13 @@
           {
             "week": 14,
             "fp": 10.9,
-            "xfp": 10.2,
+            "xfp": 10.3,
             "opps": 15
           },
           {
             "week": 15,
             "fp": 18.2,
-            "xfp": 12.9,
+            "xfp": 13,
             "opps": 14
           },
           {
@@ -76060,8 +76138,8 @@
         "targets": 7,
         "carries": 15,
         "fp": 18.4,
-        "xfp": 18.4,
-        "diff": 0,
+        "xfp": 18.5,
+        "diff": -0.1,
         "fpPerG": 2.63,
         "xfpPerG": 2.64,
         "diffPerG": -0.01,
@@ -76202,11 +76280,11 @@
         "targets": 31,
         "carries": 177,
         "fp": 143.5,
-        "xfp": 157.3,
-        "diff": -13.8,
+        "xfp": 157.6,
+        "diff": -14.1,
         "fpPerG": 11.96,
-        "xfpPerG": 13.11,
-        "diffPerG": -1.15,
+        "xfpPerG": 13.13,
+        "diffPerG": -1.17,
         "weeks": [
           {
             "week": 2,
@@ -76292,7 +76370,7 @@
         "diff": 5.9,
         "fpPerG": 4.54,
         "xfpPerG": 4,
-        "diffPerG": 0.54,
+        "diffPerG": 0.53,
         "weeks": [
           {
             "week": 2,
@@ -76345,7 +76423,7 @@
           {
             "week": 14,
             "fp": 9.1,
-            "xfp": 6.9,
+            "xfp": 7,
             "opps": 4
           },
           {
@@ -76425,7 +76503,7 @@
           {
             "week": 16,
             "fp": 3.5,
-            "xfp": 2.8,
+            "xfp": 2.7,
             "opps": 2
           }
         ]
@@ -76510,11 +76588,11 @@
         "targets": 44,
         "carries": 57,
         "fp": 114.8,
-        "xfp": 108,
-        "diff": 6.8,
+        "xfp": 108.1,
+        "diff": 6.7,
         "fpPerG": 8.2,
-        "xfpPerG": 7.71,
-        "diffPerG": 0.49,
+        "xfpPerG": 7.72,
+        "diffPerG": 0.48,
         "weeks": [
           {
             "week": 2,
@@ -76567,7 +76645,7 @@
           {
             "week": 11,
             "fp": 7.2,
-            "xfp": 5.6,
+            "xfp": 5.7,
             "opps": 3
           },
           {
@@ -76608,11 +76686,11 @@
         "targets": 1,
         "carries": 31,
         "fp": 11.4,
-        "xfp": 22.5,
-        "diff": -11.1,
+        "xfp": 22.6,
+        "diff": -11.2,
         "fpPerG": 2.28,
-        "xfpPerG": 4.5,
-        "diffPerG": -2.22,
+        "xfpPerG": 4.52,
+        "diffPerG": -2.24,
         "weeks": [
           {
             "week": 2,
@@ -76691,7 +76769,7 @@
           {
             "week": 10,
             "fp": 4.1,
-            "xfp": 4.7,
+            "xfp": 4.6,
             "opps": 2
           },
           {
@@ -76759,7 +76837,7 @@
           {
             "week": 6,
             "fp": 0,
-            "xfp": 4.4,
+            "xfp": 4.5,
             "opps": 2
           },
           {
@@ -76806,8 +76884,8 @@
         "targets": 47,
         "carries": 0,
         "fp": 82.5,
-        "xfp": 83,
-        "diff": -0.5,
+        "xfp": 83.1,
+        "diff": -0.6,
         "fpPerG": 7.5,
         "xfpPerG": 7.55,
         "diffPerG": -0.05,
@@ -76821,7 +76899,7 @@
           {
             "week": 4,
             "fp": 18.3,
-            "xfp": 15.8,
+            "xfp": 15.9,
             "opps": 7
           },
           {
@@ -76890,7 +76968,7 @@
         "diff": -2,
         "fpPerG": 5.77,
         "xfpPerG": 6.1,
-        "diffPerG": -0.33,
+        "diffPerG": -0.34,
         "weeks": [
           {
             "week": 2,
@@ -76919,7 +76997,7 @@
           {
             "week": 6,
             "fp": 5,
-            "xfp": 4.8,
+            "xfp": 4.9,
             "opps": 8
           },
           {
@@ -76936,11 +77014,11 @@
         "targets": 78,
         "carries": 3,
         "fp": 110.4,
-        "xfp": 127.8,
-        "diff": -17.4,
+        "xfp": 127.9,
+        "diff": -17.5,
         "fpPerG": 7.89,
         "xfpPerG": 9.13,
-        "diffPerG": -1.24,
+        "diffPerG": -1.25,
         "weeks": [
           {
             "week": 2,
@@ -76975,7 +77053,7 @@
           {
             "week": 7,
             "fp": 5.7,
-            "xfp": 7.7,
+            "xfp": 7.8,
             "opps": 5
           },
           {
@@ -76993,7 +77071,7 @@
           {
             "week": 11,
             "fp": 10,
-            "xfp": 21.2,
+            "xfp": 21.1,
             "opps": 10
           },
           {
@@ -77011,7 +77089,7 @@
           {
             "week": 14,
             "fp": 5.6,
-            "xfp": 6.1,
+            "xfp": 6.2,
             "opps": 4
           },
           {
@@ -77034,11 +77112,11 @@
         "targets": 21,
         "carries": 1,
         "fp": 41.3,
-        "xfp": 43.3,
-        "diff": -2,
+        "xfp": 43.1,
+        "diff": -1.8,
         "fpPerG": 3.44,
-        "xfpPerG": 3.61,
-        "diffPerG": -0.17,
+        "xfpPerG": 3.59,
+        "diffPerG": -0.15,
         "weeks": [
           {
             "week": 2,
@@ -77124,7 +77202,7 @@
         "diff": 4,
         "fpPerG": 5.03,
         "xfpPerG": 4.66,
-        "diffPerG": 0.37,
+        "diffPerG": 0.36,
         "weeks": [
           {
             "week": 2,
@@ -77135,7 +77213,7 @@
           {
             "week": 3,
             "fp": 1.1,
-            "xfp": 4.9,
+            "xfp": 5,
             "opps": 2
           },
           {
@@ -77200,11 +77278,11 @@
         "targets": 13,
         "carries": 54,
         "fp": 42.7,
-        "xfp": 58.1,
-        "diff": -15.4,
+        "xfp": 58.2,
+        "diff": -15.5,
         "fpPerG": 4.74,
-        "xfpPerG": 6.45,
-        "diffPerG": -1.71,
+        "xfpPerG": 6.46,
+        "diffPerG": -1.72,
         "weeks": [
           {
             "week": 2,
@@ -77251,7 +77329,7 @@
           {
             "week": 12,
             "fp": 5.4,
-            "xfp": 4.5,
+            "xfp": 4.6,
             "opps": 8
           },
           {
@@ -77268,11 +77346,11 @@
         "targets": 38,
         "carries": 0,
         "fp": 82.8,
-        "xfp": 73.8,
-        "diff": 9,
+        "xfp": 73.7,
+        "diff": 9.1,
         "fpPerG": 6.9,
-        "xfpPerG": 6.15,
-        "diffPerG": 0.75,
+        "xfpPerG": 6.14,
+        "diffPerG": 0.76,
         "weeks": [
           {
             "week": 2,
@@ -77283,13 +77361,13 @@
           {
             "week": 3,
             "fp": 9.3,
-            "xfp": 4.4,
+            "xfp": 4.5,
             "opps": 2
           },
           {
             "week": 4,
             "fp": 11.7,
-            "xfp": 7.3,
+            "xfp": 7.2,
             "opps": 3
           },
           {
@@ -77331,7 +77409,7 @@
           {
             "week": 13,
             "fp": 9.6,
-            "xfp": 5.9,
+            "xfp": 5.8,
             "opps": 3
           },
           {
@@ -77369,7 +77447,7 @@
           {
             "week": 4,
             "fp": 9.9,
-            "xfp": 4.9,
+            "xfp": 5,
             "opps": 2
           },
           {
@@ -77411,7 +77489,7 @@
           {
             "week": 12,
             "fp": 0,
-            "xfp": 7.7,
+            "xfp": 7.8,
             "opps": 3
           },
           {
@@ -77492,15 +77570,15 @@
       },
       "00-0040887": {
         "team": "BAL",
-        "games": 8,
-        "targets": 23,
+        "games": 9,
+        "targets": 24,
         "carries": 0,
-        "fp": 56.4,
-        "xfp": 40.7,
-        "diff": 15.7,
-        "fpPerG": 7.05,
-        "xfpPerG": 5.08,
-        "diffPerG": 1.97,
+        "fp": 59.5,
+        "xfp": 42.5,
+        "diff": 17,
+        "fpPerG": 6.61,
+        "xfpPerG": 4.72,
+        "diffPerG": 1.89,
         "weeks": [
           {
             "week": 3,
@@ -77517,7 +77595,7 @@
           {
             "week": 6,
             "fp": 14.4,
-            "xfp": 10.1,
+            "xfp": 10.2,
             "opps": 5
           },
           {
@@ -77549,6 +77627,12 @@
             "fp": 18.5,
             "xfp": 9.9,
             "opps": 4
+          },
+          {
+            "week": 17,
+            "fp": 3.1,
+            "xfp": 1.7,
+            "opps": 1
           }
         ]
       },
@@ -77558,11 +77642,11 @@
         "targets": 9,
         "carries": 47,
         "fp": 26.2,
-        "xfp": 40.1,
-        "diff": -13.9,
+        "xfp": 40.2,
+        "diff": -14,
         "fpPerG": 3.74,
-        "xfpPerG": 5.72,
-        "diffPerG": -1.98,
+        "xfpPerG": 5.75,
+        "diffPerG": -2,
         "weeks": [
           {
             "week": 3,
@@ -77579,7 +77663,7 @@
           {
             "week": 6,
             "fp": 1.9,
-            "xfp": 7.4,
+            "xfp": 7.5,
             "opps": 5
           },
           {
@@ -77700,11 +77784,11 @@
         "targets": 25,
         "carries": 50,
         "fp": 61.5,
-        "xfp": 61.5,
-        "diff": 0,
+        "xfp": 61.7,
+        "diff": -0.2,
         "fpPerG": 6.83,
-        "xfpPerG": 6.84,
-        "diffPerG": 0,
+        "xfpPerG": 6.85,
+        "diffPerG": -0.02,
         "weeks": [
           {
             "week": 3,
@@ -77715,7 +77799,7 @@
           {
             "week": 4,
             "fp": 11.6,
-            "xfp": 6.7,
+            "xfp": 6.8,
             "opps": 8
           },
           {
@@ -77733,7 +77817,7 @@
           {
             "week": 8,
             "fp": 5,
-            "xfp": 6.8,
+            "xfp": 6.9,
             "opps": 10
           },
           {
@@ -77745,7 +77829,7 @@
           {
             "week": 10,
             "fp": 3.4,
-            "xfp": 3.6,
+            "xfp": 3.7,
             "opps": 4
           },
           {
@@ -77768,16 +77852,16 @@
         "targets": 38,
         "carries": 12,
         "fp": 69.9,
-        "xfp": 67.1,
-        "diff": 2.8,
+        "xfp": 67.3,
+        "diff": 2.6,
         "fpPerG": 5.38,
-        "xfpPerG": 5.16,
-        "diffPerG": 0.21,
+        "xfpPerG": 5.17,
+        "diffPerG": 0.2,
         "weeks": [
           {
             "week": 3,
             "fp": 9,
-            "xfp": 5.5,
+            "xfp": 5.6,
             "opps": 4
           },
           {
@@ -77819,7 +77903,7 @@
           {
             "week": 11,
             "fp": 12.7,
-            "xfp": 13.9,
+            "xfp": 14,
             "opps": 9
           },
           {
@@ -77837,7 +77921,7 @@
           {
             "week": 14,
             "fp": 1.1,
-            "xfp": 2.5,
+            "xfp": 2.4,
             "opps": 2
           },
           {
@@ -77849,7 +77933,7 @@
           {
             "week": 16,
             "fp": 5.3,
-            "xfp": 7.7,
+            "xfp": 7.8,
             "opps": 6
           }
         ]
@@ -77860,16 +77944,16 @@
         "targets": 98,
         "carries": 2,
         "fp": 201.3,
-        "xfp": 176.9,
-        "diff": 24.4,
+        "xfp": 177.1,
+        "diff": 24.2,
         "fpPerG": 18.3,
-        "xfpPerG": 16.08,
-        "diffPerG": 2.22,
+        "xfpPerG": 16.1,
+        "diffPerG": 2.2,
         "weeks": [
           {
             "week": 3,
             "fp": 27.6,
-            "xfp": 28.8,
+            "xfp": 28.9,
             "opps": 14
           },
           {
@@ -77893,7 +77977,7 @@
           {
             "week": 7,
             "fp": 13.3,
-            "xfp": 12.5,
+            "xfp": 12.6,
             "opps": 8
           },
           {
@@ -78109,7 +78193,7 @@
           {
             "week": 9,
             "fp": 1.5,
-            "xfp": 3.6,
+            "xfp": 3.7,
             "opps": 3
           },
           {
@@ -78144,11 +78228,11 @@
         "targets": 7,
         "carries": 70,
         "fp": 67.5,
-        "xfp": 61.6,
-        "diff": 5.9,
+        "xfp": 61.7,
+        "diff": 5.8,
         "fpPerG": 9.64,
-        "xfpPerG": 8.8,
-        "diffPerG": 0.84,
+        "xfpPerG": 8.81,
+        "diffPerG": 0.83,
         "weeks": [
           {
             "week": 4,
@@ -78189,7 +78273,7 @@
           {
             "week": 16,
             "fp": 21.9,
-            "xfp": 24.6,
+            "xfp": 24.7,
             "opps": 34
           }
         ]
@@ -78200,11 +78284,11 @@
         "targets": 26,
         "carries": 64,
         "fp": 61.6,
-        "xfp": 73.4,
-        "diff": -11.8,
+        "xfp": 73.5,
+        "diff": -11.9,
         "fpPerG": 5.13,
-        "xfpPerG": 6.12,
-        "diffPerG": -0.98,
+        "xfpPerG": 6.13,
+        "diffPerG": -0.99,
         "weeks": [
           {
             "week": 4,
@@ -78251,7 +78335,7 @@
           {
             "week": 12,
             "fp": 5.9,
-            "xfp": 10.3,
+            "xfp": 10.2,
             "opps": 10
           },
           {
@@ -78286,11 +78370,11 @@
         "targets": 11,
         "carries": 29,
         "fp": 32.7,
-        "xfp": 42.7,
-        "diff": -10,
+        "xfp": 42.8,
+        "diff": -10.1,
         "fpPerG": 6.54,
-        "xfpPerG": 8.53,
-        "diffPerG": -1.99,
+        "xfpPerG": 8.55,
+        "diffPerG": -2.01,
         "weeks": [
           {
             "week": 4,
@@ -78333,8 +78417,8 @@
         "xfp": 32.1,
         "diff": -10.1,
         "fpPerG": 5.5,
-        "xfpPerG": 8.02,
-        "diffPerG": -2.52,
+        "xfpPerG": 8.04,
+        "diffPerG": -2.54,
         "weeks": [
           {
             "week": 5,
@@ -78368,16 +78452,16 @@
         "targets": 6,
         "carries": 15,
         "fp": 16.2,
-        "xfp": 16.3,
-        "diff": -0.1,
+        "xfp": 16.4,
+        "diff": -0.2,
         "fpPerG": 4.05,
-        "xfpPerG": 4.07,
-        "diffPerG": -0.02,
+        "xfpPerG": 4.09,
+        "diffPerG": -0.04,
         "weeks": [
           {
             "week": 5,
             "fp": 2.7,
-            "xfp": 3.6,
+            "xfp": 3.7,
             "opps": 4
           },
           {
@@ -78406,11 +78490,11 @@
         "targets": 32,
         "carries": 0,
         "fp": 57.2,
-        "xfp": 64.8,
-        "diff": -7.6,
+        "xfp": 64.7,
+        "diff": -7.5,
         "fpPerG": 9.53,
-        "xfpPerG": 10.8,
-        "diffPerG": -1.26,
+        "xfpPerG": 10.79,
+        "diffPerG": -1.25,
         "weeks": [
           {
             "week": 5,
@@ -78427,13 +78511,13 @@
           {
             "week": 9,
             "fp": 3.5,
-            "xfp": 8.9,
+            "xfp": 9,
             "opps": 4
           },
           {
             "week": 13,
             "fp": 25.4,
-            "xfp": 9.3,
+            "xfp": 9.2,
             "opps": 5
           },
           {
@@ -78445,7 +78529,7 @@
           {
             "week": 16,
             "fp": 4.5,
-            "xfp": 16.6,
+            "xfp": 16.5,
             "opps": 7
           }
         ]
@@ -78459,8 +78543,8 @@
         "xfp": 43.2,
         "diff": -13.2,
         "fpPerG": 10,
-        "xfpPerG": 14.4,
-        "diffPerG": -4.4,
+        "xfpPerG": 14.42,
+        "diffPerG": -4.42,
         "weeks": [
           {
             "week": 5,
@@ -78471,13 +78555,13 @@
           {
             "week": 6,
             "fp": 15,
-            "xfp": 16.8,
+            "xfp": 16.9,
             "opps": 17
           },
           {
             "week": 7,
             "fp": 11.8,
-            "xfp": 13.5,
+            "xfp": 13.6,
             "opps": 15
           }
         ]
@@ -78491,8 +78575,8 @@
         "xfp": 62.7,
         "diff": 20.5,
         "fpPerG": 10.4,
-        "xfpPerG": 7.83,
-        "diffPerG": 2.57,
+        "xfpPerG": 7.84,
+        "diffPerG": 2.56,
         "weeks": [
           {
             "week": 6,
@@ -78553,7 +78637,7 @@
         "xfp": 21,
         "diff": -8.4,
         "fpPerG": 1.57,
-        "xfpPerG": 2.62,
+        "xfpPerG": 2.63,
         "diffPerG": -1.05,
         "weeks": [
           {
@@ -78589,7 +78673,7 @@
           {
             "week": 11,
             "fp": 4.6,
-            "xfp": 4.8,
+            "xfp": 4.9,
             "opps": 7
           },
           {
@@ -78612,11 +78696,11 @@
         "targets": 38,
         "carries": 14,
         "fp": 86.1,
-        "xfp": 72,
-        "diff": 14.1,
+        "xfp": 72.1,
+        "diff": 14,
         "fpPerG": 8.61,
-        "xfpPerG": 7.2,
-        "diffPerG": 1.41,
+        "xfpPerG": 7.21,
+        "diffPerG": 1.4,
         "weeks": [
           {
             "week": 6,
@@ -78686,11 +78770,11 @@
         "targets": 5,
         "carries": 23,
         "fp": 20.6,
-        "xfp": 18.7,
-        "diff": 1.9,
+        "xfp": 18.8,
+        "diff": 1.8,
         "fpPerG": 6.87,
-        "xfpPerG": 6.24,
-        "diffPerG": 0.62,
+        "xfpPerG": 6.26,
+        "diffPerG": 0.61,
         "weeks": [
           {
             "week": 6,
@@ -78768,11 +78852,11 @@
         "targets": 43,
         "carries": 53,
         "fp": 88.2,
-        "xfp": 90.5,
-        "diff": -2.3,
+        "xfp": 90.7,
+        "diff": -2.5,
         "fpPerG": 9.8,
-        "xfpPerG": 10.05,
-        "diffPerG": -0.25,
+        "xfpPerG": 10.07,
+        "diffPerG": -0.27,
         "weeks": [
           {
             "week": 7,
@@ -78783,13 +78867,13 @@
           {
             "week": 8,
             "fp": 12.9,
-            "xfp": 10.5,
+            "xfp": 10.6,
             "opps": 8
           },
           {
             "week": 9,
             "fp": 7.8,
-            "xfp": 12.6,
+            "xfp": 12.7,
             "opps": 14
           },
           {
@@ -78836,11 +78920,11 @@
         "targets": 14,
         "carries": 17,
         "fp": 19.7,
-        "xfp": 27.8,
-        "diff": -8.1,
+        "xfp": 27.9,
+        "diff": -8.2,
         "fpPerG": 6.57,
-        "xfpPerG": 9.26,
-        "diffPerG": -2.7,
+        "xfpPerG": 9.29,
+        "diffPerG": -2.72,
         "weeks": [
           {
             "week": 7,
@@ -78868,11 +78952,11 @@
         "targets": 26,
         "carries": 111,
         "fp": 95.7,
-        "xfp": 115.6,
-        "diff": -19.9,
+        "xfp": 115.8,
+        "diff": -20.1,
         "fpPerG": 13.67,
-        "xfpPerG": 16.51,
-        "diffPerG": -2.84,
+        "xfpPerG": 16.55,
+        "diffPerG": -2.88,
         "weeks": [
           {
             "week": 7,
@@ -78889,13 +78973,13 @@
           {
             "week": 9,
             "fp": 0.5,
-            "xfp": 2.8,
+            "xfp": 2.9,
             "opps": 4
           },
           {
             "week": 13,
             "fp": 10.7,
-            "xfp": 15.2,
+            "xfp": 15.3,
             "opps": 22
           },
           {
@@ -78924,8 +79008,8 @@
         "targets": 39,
         "carries": 3,
         "fp": 71.5,
-        "xfp": 66.6,
-        "diff": 4.9,
+        "xfp": 66.5,
+        "diff": 5,
         "fpPerG": 8.94,
         "xfpPerG": 8.32,
         "diffPerG": 0.62,
@@ -78939,13 +79023,13 @@
           {
             "week": 9,
             "fp": 20.5,
-            "xfp": 16.3,
+            "xfp": 16.4,
             "opps": 9
           },
           {
             "week": 10,
             "fp": 5.1,
-            "xfp": 6.6,
+            "xfp": 6.7,
             "opps": 5
           },
           {
@@ -78963,7 +79047,7 @@
           {
             "week": 13,
             "fp": 6.5,
-            "xfp": 8.3,
+            "xfp": 8.2,
             "opps": 5
           },
           {
@@ -78986,11 +79070,11 @@
         "targets": 17,
         "carries": 7,
         "fp": 24.9,
-        "xfp": 28,
-        "diff": -3.1,
+        "xfp": 28.1,
+        "diff": -3.2,
         "fpPerG": 3.56,
         "xfpPerG": 4.01,
-        "diffPerG": -0.45,
+        "diffPerG": -0.46,
         "weeks": [
           {
             "week": 7,
@@ -79104,11 +79188,11 @@
         "targets": 15,
         "carries": 113,
         "fp": 86,
-        "xfp": 95.3,
-        "diff": -9.3,
+        "xfp": 95.5,
+        "diff": -9.5,
         "fpPerG": 12.29,
-        "xfpPerG": 13.62,
-        "diffPerG": -1.33,
+        "xfpPerG": 13.65,
+        "diffPerG": -1.36,
         "weeks": [
           {
             "week": 8,
@@ -79131,19 +79215,19 @@
           {
             "week": 12,
             "fp": 10,
-            "xfp": 11.2,
+            "xfp": 11.3,
             "opps": 18
           },
           {
             "week": 13,
             "fp": 26.5,
-            "xfp": 28.5,
+            "xfp": 28.6,
             "opps": 25
           },
           {
             "week": 14,
             "fp": 16.9,
-            "xfp": 14.5,
+            "xfp": 14.6,
             "opps": 20
           },
           {
@@ -79160,11 +79244,11 @@
         "targets": 49,
         "carries": 1,
         "fp": 74.6,
-        "xfp": 80,
-        "diff": -5.4,
+        "xfp": 80.1,
+        "diff": -5.5,
         "fpPerG": 9.33,
-        "xfpPerG": 10,
-        "diffPerG": -0.68,
+        "xfpPerG": 10.01,
+        "diffPerG": -0.69,
         "weeks": [
           {
             "week": 9,
@@ -79175,7 +79259,7 @@
           {
             "week": 10,
             "fp": 19,
-            "xfp": 19.7,
+            "xfp": 19.8,
             "opps": 13
           },
           {
@@ -79255,7 +79339,7 @@
           {
             "week": 14,
             "fp": 11.4,
-            "xfp": 10.1,
+            "xfp": 10.2,
             "opps": 5
           },
           {
@@ -79278,16 +79362,16 @@
         "targets": 3,
         "carries": 18,
         "fp": 17.5,
-        "xfp": 14,
-        "diff": 3.5,
+        "xfp": 14.1,
+        "diff": 3.4,
         "fpPerG": 4.38,
         "xfpPerG": 3.51,
-        "diffPerG": 0.87,
+        "diffPerG": 0.86,
         "weeks": [
           {
             "week": 9,
             "fp": 2.5,
-            "xfp": 2.9,
+            "xfp": 3,
             "opps": 5
           },
           {
@@ -79316,8 +79400,8 @@
         "targets": 37,
         "carries": 0,
         "fp": 48.7,
-        "xfp": 58.1,
-        "diff": -9.4,
+        "xfp": 58.2,
+        "diff": -9.5,
         "fpPerG": 6.96,
         "xfpPerG": 8.31,
         "diffPerG": -1.35,
@@ -79349,13 +79433,13 @@
           {
             "week": 14,
             "fp": 5.9,
-            "xfp": 7.3,
+            "xfp": 7.4,
             "opps": 5
           },
           {
             "week": 15,
             "fp": 14.6,
-            "xfp": 14.1,
+            "xfp": 14.2,
             "opps": 10
           },
           {
